@@ -1,0 +1,13 @@
+MATH 5136, Fall 2008.
+
+Complete by    These exercises 
+-----------    -----------------
+Mon Aug 25     Sec 1.2: 1bdf, 2ab, 3a, 11ab, 12ab
+Wed Sep  3     Sec 2.3: 16, 22;  2.4: 2ab 
+Mon Sep  8     Sec 3.2:  6, 15
+Mon Sep 15     Sec 4.3:  7, 11, 12, 24, 25
+Mon Oct  6     Sec 6.2:  7, 8;  6.3: 1, 2
+Mon Oct 13     Sec 8.2:  5, 7;  8.4: 8
+
+
+

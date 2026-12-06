@@ -1,0 +1,385 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN"><html><head><title>Maple Instructions</title>
+	
+	<meta name="generator" content="BBEdit 5.0"></head>
+
+<body background="mapleinst03_files/paper.gif">
+<h2>
+Instructions for Use of Maple in Mathematics 251
+</h2>
+The computer program <strong>Maple</strong> is a powerful tool which
+can
+help
+you
+solve a wide range of mathematical problems: it can differentiate, integrate,
+and
+otherwise manipulate mathematical formulas, perform arithmetic calculations,
+plot curves and surfaces in two and three dimensions, solve differential
+equations, and carry out a variety of other useful mathematical operations.
+At Rutgers, Maple is available on the student computer <b> eden</b>.  The
+instructions in this handout are for a special version of Maple, called <b>
+xmaple</b>, which is customized to run under the X-windows system.  This means
+that they apply when you are working on an x-terminal connected to eden. Maple
+is also available on the Windows PCs and Macintoshes in the public labs.
+Although the commands you use to do mathematics with Maple will be the same on
+all these machines, there are differences among computers, such as in the way
+that files are opened, saved, and printed.
+
+<h2><a name="Table of Contents">
+Table of Contents</a>
+</h2>
+<ul>
+<li><a href="#Getting%20started">Getting started</a>
+</li><li><a href="#Arithmetic">Arithmetic</a>
+</li><li><a href="#Algebra">Algebra</a>
+</li><li><a href="#User-defined%20Functions%20and%20Expressions">
+User-defined Functions and Expressions</a>
+</li><li><a href="#Plots">Plots</a>
+</li><li><a href="#Differentiation%20and%20Integration">
+Differentiation and Integration</a>
+</li><li><a href="#Maple%20Worksheets">Maple Worksheets</a>
+</li><li><a href="#Printing%20your%20Maple%20Worksheet">Printing your Maple Worksheet</a>
+</li><li><a href="#Saving%20your%20Maple%20Worksheet">Saving your Maple Worksheet</a>
+</li><li><a href="#Opening%20a%20Previously%20Saved%20Worksheet">Opening a Previously Saved
+Worksheet</a>
+</li><li><a href="#Ending%20your%20Maple%20Session">Ending your Maple Session</a>
+</li><li><a href="#Obtaining%20Copies%20of%20the%20Labs%20in%20Worksheet%20Form">Obtaining Copies
+of the Labs in Worksheet Form</a>
+</li><li><a href="#Useful%20Commands%20and%20Techniques">
+Useful Commands and Techniques</a>
+</li><li><a href="#Getting%20Help%20From%20Other%20Students">
+Getting Help From Other Students</a>
+</li></ul>
+
+<a name="Getting started">
+<h3> Getting started:</h3></a>
+<p>
+From an x-terminal in one of the public labs (e.g.,
+in ARC) you should log in to <b> eden</b>, then start Maple by typing the
+command <tt> xmaple &amp;</tt> (note that ``xmaple'' is in lower case; typing the
+&amp; allows you to continue using your xterm window for other purposes while
+Maple is running).  A Maple window will open.  At the top of the Maple window
+is the <i> Menu Bar</i>, consisting of a row of <i> menu buttons</i> (<b>
+File, Edit</b> etc.). Underneath the row of menu buttons is the <i> Tool
+Bar</i>, most of which are shortcuts to menu commands.  Directly below the
+<i> Tool Bar</i> is the <i> Context Bar</i>, which consists of more
+buttons which are shortcuts to menu commands.  If you place the mouse pointer
+on any of these buttons and hold down the left mouse button, a rough idea of
+what the button does will appear at the bottom of your Maple window.  Finally,
+below the <i> Context Bar</i> is a window with the label <i> Untitled
+(1)</i>.  You can now give an instruction to Maple by placing the mouse
+pointer in this window (just to the right of the prompt &gt;), typing a Maple
+command, and then typing a carriage return.  Maple carries out the command and
+prints a response.  For example, if you type <tt> 1 + 1;</tt>, Maple will
+respond with <b> 2</b>.  Note that you must type a semicolon after each Maple
+command, to indicate that you have finished entering the command.
+</p>
+<p>
+Since you will not be given a Maple manual, you should learn to use Maple by
+using the built in <b> Help</b> facility.  To get help on a particular topic,
+such as the <tt> plot</tt> command, type, after the prompt &gt;, the command <tt>
+?plot;</tt>.  A window will open describing the basic structure of the
+command and giving examples of its use.  To close this window when you have
+finished with it, click the left mouse button on the rectangle in the upper
+left corner of the window and then drag the mouse pointer down, releasing the
+button when <b> Close</b> is highlighted.  Another way to invoke <b> Help</b>
+is to place the mouse pointer on the word <b> Help</b> at the far right of the
+Menu Bar, click the left mouse button, and drag the mouse pointer down,
+releasing the button when the desired item (such as <b> Topic Search</b>) is
+highlighted.  We shall refer to this process as <i> choosing</i> <b> Topic
+Search</b> from the <b> Help</b> menu.  Fill in the <b> Topic</b> box, click
+the left mouse button on the item and you want, and then click on <b> OK</b>.
+</p>
+<p>
+To continue, you will need to know some basic commands and syntax of Maple.
+
+</p><p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+<hr>
+
+<a name="Arithmetic">
+<h3> Arithmetic:</h3></a>
+<p>
+The operations addition, subtraction, multiplication, division, and
+exponentiation are indicated by <tt> +, -, *, /, ^</tt> respectively.  All
+grouping of expressions is done with the left and right parentheses ( and ).
+The product xy must be written <tt> x*y</tt>, not <tt> xy</tt> or <tt> x
+y</tt>; if you type <tt> xy</tt>, Maple assumes you are referring to a
+variable called ``xy''.  Thus, to enter the expression <br>
+(2 x +y <sup align="">2</sup>)/(2 x + e <sup align="">x</sup>) +1
+into Maple, you type:
+</p>
+<p>
+<tt> (2*x +y^2)/(2*x + exp(x)) + 1;</tt>
+</p>
+<p>
+Note that the exponential function is built into Maple and is
+referred to as <tt> exp</tt>.  Similarly, Maple knows the functions <tt>
+log</tt>, <tt> sin</tt>, <tt> cos</tt>, <tt> tan</tt>, and many more standard
+functions.
+</p>
+<p>
+When operating on integers, Maple does exact arithmetic, rather than using
+decimal approximations.  To get a decimal approximation, use the Maple command
+<tt> evalf</tt>.  The Maple command <tt> evalf(4/7,20);</tt> produces a 20
+digit approximation to 4/7.  Typing only <tt> evalf(4/7);</tt> will produce
+a 10 digit approximation--as will typing <tt> 4.0/7.0;</tt>.
+</p>
+<p>
+</p><p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+
+<a name="Algebra">
+<h3> Algebra:</h3></a>
+<p>
+To help you do algebraic manipulations, Maple has
+the commands <tt> expand</tt>, <tt> factor</tt>, and <tt> simplify</tt>, which
+you can learn about by using the <b> Help</b> facility.  You can also solve
+algebraic equations by using the commands <tt> solve</tt> and <tt> fsolve</tt>.
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+
+<a name="User-defined Functions and Expressions">
+<h3> User-defined Functions and Expressions:</h3></a>
+<p>
+In Maple, <tt> x^2 - 2*x +3</tt> is an <b> expression</b>.  You can assign a
+name to this expression for future use by typing <tt> g:= x^2 - 2*x +3;</tt>.
+Expressions can contain several variables, as in <tt> h:= y*t - sin(y)</tt>.
+To evaluate an expression at a particular value, use the Maple command <tt>
+subs</tt>.  For example, <tt> subs(x=2,g);</tt> will produce the value
+3. (Maple also has a construct called a <b> function</b>, with the syntax <tt>
+f:=x -&gt; x^2 - 2*x +3;</tt>.  We won't use these, but you might see them in
+examples on <b> Help</b> screens.)
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+
+<a name="Plots">
+<h3> Plots:</h3></a>
+<p>
+The basic plotting command in Maple is <tt> plot</tt>.
+This command has many forms--for example, several functions can be plotted at
+once--so you should look carefully at the examples given at the end of its
+<b> Help</b> page to get some idea of its flexibility.  There are many other
+plotting commands in Maple; in this course we will use primarily <tt>
+plot3d</tt> and <tt> implicitplot</tt>.  To use some of the plotting commands
+you must first issue the command <tt> with(plots);</tt>.  For example, this
+is necessary in order to use the command <tt> implicitplot</tt>.  It is
+frequently useful to enlarge the size of a plot.  To do this, place the mouse
+pointer in the region occupied by the plot and click the left mouse button.
+This places a box around the plot and changes the Menu Bar and Control Bar so
+that new options are offered to manipulate the plot. The plot is resized by
+placing the mouse pointer at one of the small dots along the edge of the box
+and dragging the pointer.  To enter additional commands, move the mouse down
+to the next prompt &gt; and click the left mouse button.  When viewing three
+dimensional plots, it is useful to view the plot from different viewpoints.
+First, place a box around the plot by moving the mouse pointer in the region
+occupied by the plot and clicking the left mouse button. Now, place the mouse
+pointer inside the box and while holding down the left mouse button, move the
+mouse pointer to different positions. A cube will appear which rotates as the
+mouse pointer moves.  When you are at the desired viewpoint, hold down the
+right mouse button and choose <b> Redraw</b>.  Explore the effects of using
+the <b> Axes</b> and other commands on the <b> Menu</b> Bar. (Note that each
+time a change is made, you must also use <b> Redraw</b>.)
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+<hr>
+
+<a name="Differentiation and Integration">
+<h3> Differentiation and Integration:</h3></a>
+<p>
+In addition to performing
+basic calculations and evaluating standard functions, Maple can also
+differentiate and integrate functions.  The <tt> diff</tt> command
+differentiates expressions. For example, <tt> diff(x*sin(x), x);</tt>
+differentiates x sin(x) with respect to x, and either <tt> diff(x*sin(x),
+x, x);</tt> or <tt> diff(x*sin(x),x$2);</tt> gives the second derivative.  If
+you have typed <tt> g:=x^2*y;</tt>, then <tt> diff(g,x);</tt> is the first
+partial derivative of x<sup align="">2</sup> y with respect to x and
+<tt> diff(g,x,y);</tt> is
+the mixed second partial derivative.
+</p>
+<p>
+The command for both definite and indefinite integration is <tt> int</tt>.  If
+Maple cannot evaluate a definite integral exactly, numerical integration may
+be used. Type <tt> ?int</tt> and <tt> ?int[numerical]</tt> for details on
+integration in Maple.
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+
+<a name="Maple Worksheets">
+</a><h3><a name="Maple Worksheets"> Maple Worksheets:</a></h3><a></a>
+<p>
+The window which appears when you start
+Maple is called a <b> Maple worksheet.</b> To complete each computer assignment
+in Mathematics 251 you are asked to turn in an edited printout of your work;
+such a printout can be obtained by editing, and then printing, your
+worksheet.  The printout should include only the numerical, symbolic, and
+graphical output of Maple which is appropriate for the solution of the
+problems assigned, plus text material in which labels are provided for
+graphical output and explanations added.  Maple includes various editing
+capabilities which should enable you to produce neat and coherent output,
+and which we now describe. 
+</p>
+<p>
+To remove an unwanted portion of your Maple worksheet (e.g., a region
+containing commands that you typed incorrectly or that were not directly
+relevant to the solution of the exercises), select the region to be deleted by
+clicking the left mouse button at the beginning, then dragging the mouse
+across to the end of the portion of the worksheet you wish to delete. The
+region should now be highlighted. Then choose <b> Cut</b> from the <b> Edit</b>
+menu.  To copy a region to a new location, select the region as above, but now
+choose <b> Copy</b> from the <b> Edit</b> menu. Then click the left mouse
+button in the position in which you wish to insert your selected region and
+choose <b> Paste</b> from the <b> Edit</b> menu.
+</p>
+<p>
+To insert text, such as a label for a plot, into your worksheet, click the
+mouse at the beginning or end of the plot and choose <b> Text Input</b> from
+the <b> Insert</b> menu.  Now type your label.  To continue using your
+worksheet, move the mouse pointer down to the next prompt &gt; and click the left
+mouse button. If there is no prompt, insert one by clicking on the prompt
+symbol &gt; in the Tool Bar Menu.
+</p>
+<p>
+Sometimes it is useful to be able to place a comment after a Maple command,
+rather than insert text elsewhere in the worksheet.  To do this,
+enter the sharp symbol #.  Everything typed on a line following this symbol
+will be considered by Maple to be a comment, and therefore not executed.
+</p>
+<p>
+To make your worksheet less cluttered, it is a good idea to have Maple
+suppress the output of various commands, e.g., the command <tt>
+with(plots)</tt> or a command given to assign a name to a plot.  To do this,
+end the command with a colon (:), instead of a semicolon (;).
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+<hr>
+
+<a name="Printing your Maple Worksheet">
+<h3> Printing your Maple Worksheet:</h3></a>
+<p>
+To print your Maple worksheet, choose <b> Print</b> from the <b> File</b> menu
+or click on the print button in the <b> Tool Bar</b> (this is the fourth
+button from the left).  A panel will appear with the options ``Output to
+File'' and ``Print Command'' at the top.  Clicking on ``Print Command''
+directs your output to the printer, while clicking on ``Output to File''
+places your output in a file, whose name is given in the adjacent box (the
+default is <i> untitled.ps</i>).  If you wish to change this name, click in
+the box and type in a new name.  Since the file will be a postscript file, the
+file name should have the form <i> something.ps</i>.  When you have finished
+making your choices, click on the ``Print'' button.
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+
+<a name="Saving your Maple Worksheet">
+<h3> Saving your Maple Worksheet:</h3></a>
+<p>
+If your work is interrupted, you can save your work so that you can later
+resume where you left off. To save your Maple worksheet, choose <b> Save
+As</b> from the <b> File</b> menu.  Then type the name of the file in which
+you wish to save your worksheet in the <b> Selection</b> box where the mouse
+pointer is.  (First delete the asterisk.)  The file name should have the form
+<i> something.mws</i>. After you have typed the filename, click on ``OK'' to
+save the file.  Once you have named the worksheet and saved it in a file, you
+can save further changes by choosing <b> Save</b> from the <b> File</b> menu.
+Maple automatically keeps track of the filename.
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+
+<a name="Opening a Previously Saved Worksheet">
+<h3> Opening a Previously Saved Worksheet:</h3></a>
+<p>
+To open a previously saved worksheet, choose <b> Open</b> from the <b> File</b>
+Menu.  Click on the name of the file you wish to open and then click on
+<b> OK</b>. If you wish to close one of your open worksheets, make it active
+by clicking in it, and then select <b> Close</b> from the <b> File</b> menu.
+Maple will prompt you to save the worksheet if you have changed it since
+the last save.
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+
+<a name="Ending your Maple Session">
+<h3> Ending your Maple Session:</h3></a>
+<p>
+To end your Maple session, choose <b> Exit</b> from the <b> File</b> menu.
+A box will open, reminding you that all unsaved work will be discarded.
+If you have saved what you need or wish to exit anyway, click on ``Exit.''
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+
+<a name="Obtaining Copies of the Labs in Worksheet Form">
+<h3> Obtaining Copies of the Labs in Worksheet Form:</h3></a>
+<p>
+In some of the labs, you will be asked to simply execute a string of Maple
+commands to learn what they do.  To avoid retyping these commands, you can
+first obtain a modified copy of the lab in worksheet form.  This modified
+copy will omit instructions and problems and contain only strings of
+Maple commands you are asked to execute.  Once you obtain this file, you
+can access it by following the instructions in the section
+<b> Opening a Previously Saved Worksheet:</b>  To obtain the file
+<i> lab0.mws</i>, for example, login to eden, and before starting up Maple,
+type <i> cp /eden/u8/falk/math251/lab0.mws lab0.mws</i>  If you look
+at the files in your home directory (by typing <i> ls</i>), you should
+see the file <i> lab0.mws</i>.  Now start up Maple and open the file
+<i> lab0.mws</i> .
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+<hr>
+
+<a name="Useful Commands and Techniques">
+<h3> Useful Commands and Techniques:</h3></a>
+<p>
+If Maple gets hung up in a calculation or is taking too long, click the mouse
+on the <b> stop</b> button in the <b> Tool Bar</b> menu (fifth button from the
+right).
+</p>
+<p>
+Any Maple command previously entered in your worksheet can be re-executed
+without retyping it in a new location.  Simply move the mouse to the position
+of the command you wish to execute and hit the <b> Return</b> key. 
+</p>
+<p>
+It is often useful to be able to refer later to the result of a
+computation--the output of some command--in a simple way.  To make this
+possible, simply assign the output of the command to a variable.  For
+example, if you enter <tt> a:= evalf(2*Pi);</tt> then you can later square the
+result of <tt> evalf(2*Pi);</tt> by typing <tt> a*a;</tt>. 
+</p>
+<p>
+You can assign a name to a plot just as described above for assigning a name
+to an expression.  Several previously named plots can then be displayed on the
+same graph by using the command <tt> display</tt>.  Type <tt>
+?plots[display]</tt> for details.
+</p>
+<p>
+If you assign the name <tt> a</tt> as above and then continue your Maple
+session, you may want to reassign the name <tt> a</tt> to another expression.
+To do so, first unassign <tt> a</tt> by typing <tt> a:='a';</tt>.  To clear
+all the assigned variables in a Maple session, type <tt> restart;</tt>.  One
+common problem is to try to use such a variable without unassigning it,
+forgetting that is has already been assigned a value.  A simple way to avoid
+this is to issue the <tt> restart </tt> command before beginning a new
+problem.  This will not change anything on your screen.
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+
+<a name="Getting Help From Other Students">
+<h3> Getting Help From Other Students:</h3></a>
+<p>
+The purpose of the Maple assignments is partly to learn about Maple, a very
+useful program for symbolic, numerical, and graphical computations, and partly
+to help you understand the material in the course.  Just as with other
+homework assignments, it is permissible and helpful to discuss the Maple labs
+with other students.  However, the Maple labs you are turning in are being
+graded and will be part of your final course grade.  It is therefore expected
+that the work you hand in is your own in the sense that you have personally
+input everything that appears on your Maple worksheet, using notation that you
+have determined, in a style and layout that is your own, and with text
+comments that reflect the way you finally understand what is being asked.
+In light of the above, it seems highly unlikely that any two students would
+turn in nearly identical assignments, and if such an event occurs, the
+students involved would be considered in violation of the policy on academic
+integrity and subject to university sanctions.
+</p>
+<p><a href="#Table%20of%20Contents">Return to the Table of Contents</a></p>
+<hr>
+<p>Last modified August 26, 1998 by
+<i>Richard S. Falk, falk@math.rutgers.edu</i></p>
+</body></html>

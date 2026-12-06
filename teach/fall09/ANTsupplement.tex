@@ -1,0 +1,48 @@
+\documentclass[10pt]{article}
+
+\usepackage{amsmath,amssymb}
+
+
+\newcommand{\qbin}[3]{\genfrac{[}{]}{0pt}{}{#1}{#2}_{#3}}
+
+\begin{document}
+
+Let $p(N, k, n-k)$ denote the number of partitions of $N$ into at most $k$ parts,
+ each part $\leq n-k$.
+  Recall that \[{ \qbin{n}{k}{q}} = \sum_{N=0}^{k(n-k)} p(N,k,n-k) q^N,\]
+i.e. $ \displaystyle{ \qbin{n}{k}{q}} $
+is the generating function for partitions with at most $k$ parts, each part at most $n-k$.   
+
+ Also, for $q=p^{\alpha}$, with $p$ prime and $\alpha\in\mathbb{Z}_+$,
+$\displaystyle{\qbin{n}{k}{q}}$ is the number of $k$-dimensional subspaces of
+$( \mathbb{F}_q )^n$, the $n$-dimensional vector space over the finite field with $q$
+elements.
+
+Here is how to find an explicit correspondence between a
+given partition of $N$ with at most $k$ parts, each part at most
+$n-k$:
+\begin{itemize}
+  \item Start with a partition $\pi:  \pi_1 + \pi_2 + \cdots + \pi_\ell$ of $N$,
+  where $\ell \leqq k$ and each $\pi_i \leqq n-k$.
+  \item Identify $\pi$ with the $k$-tuple $(\pi_1, \pi_2, \dots, \pi_k)$\\
+  where $\pi_{\ell+1} = \pi_{\ell+2} = \cdots = \pi_k = 0$ if $\ell<k$.
+  \item Form a $k\times n$ matrix $M$ as follows:
+  \begin{itemize}
+    \item Define the unit vector $\mathbf{e}_i$ to be the $k$-vector
+    consisting of all $0$'s except for a $1$ in the $i$th component.\\
+    For each $i=1,2,3,\dots, k$, insert  $\mathbf{e}_i$
+    into column $k-i+1+\pi_i$.
+    \item Each of the $k$ rows contain exactly one $1$.  Fill in $0$'s
+    in each entry in $M$ to the right of each $1$.
+    \item Mark each remaining entry with a $*$.  Notice that the 
+    collection of all $*$'s
+    correspond to the Ferrers diagram of $\pi$.
+    \item There are $q^N$ ways of replacing the $*$'s with elements of
+    $\mathbb F_q$.
+  \end{itemize}
+  \item For each of the $q^N$ possible ways to replace the $N$ $*$'s
+  with elements of $\mathbb F_q$, the rows of $M$ form a canonical
+  basis for a unique $k$-dimensional subspace of $( \mathbb{F}_q )^n$.
+\end{itemize}
+
+\end{document}
