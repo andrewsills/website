@@ -1,0 +1,20 @@
+<HTML>
+<Head>
+<Title>My Home Page</Title>
+</Head>
+<Body Background="" BGColor=#FFFFFF Text=#000000 Link=#0000FF VLink=#800080 ALink=#FF0000>
+<H1>My Home Page</H1>
+<Hr Width=100% Align=Center>
+<p>
+This is the information about me!
+<p>
+<hr width=100% align=center>
+<p>
+<!--! the information below must be on all personal pages. Do NOT delete this disclaimer. -->
+<font size=-3>The content of personal and other unofficial home pages is not sanctioned
+by Georgia Southern University and does not represent official information or opinions of the University. <a href=mailto:myemail@georgiasouthern.edu>My Name goes here</a> is solely responsible for the contents of this page.
+<p>
+Last updated = July 1, 1996
+</font>
+</Body>
+</HTML>
