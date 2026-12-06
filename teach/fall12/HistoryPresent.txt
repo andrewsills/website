@@ -1,0 +1,42 @@
+Mathematician     Student                Requested date of presentation 
+--------------    ---------------------  ------------------------------
+(B. Mandelbrot     Matthew Mededith--dropped class)
+S. Ramanujan      Derek Gramling          Dec. 3 
+L. Euler          Rachel Walker           week of Nov. 12
+R. Descartes      Toni Cook               week of Nov. 12 
+Archimedes        Hayley Spencer          week of Nov. 26 
+W. R. Hamilton    Michael Nguyen-Quan     after Thanksgiving
+Lagrange          Kevin Kipkemboi         Nov. 28 
+Fibonacci         Erica Bolton            week of Nov. 12
+B. Pascal         Dareeka Coleman         Nov. 12 
+E. Noether        Katherine Gregoire       Nov. 14
+Democritus        Sherry Landin           week of Nov. 12
+Wilfrid Gangbo    Brandi Edwards          first
+Bernoulli         Sade Trammell           week of Nov. 12
+???               Jaime Munoz             Dec. 3
+John F. Nash, Jr. Jarrod Chamblee         week of Nov. 26 
+Leibniz           Meredith Lamb           Oct. 31
+Riemann           Amanda Estrada          week of Dec. 3
+Gauss             Emily Williamson        week of Nov. 12
+(Gauss             Kaitlyn Long---dropped class)
+Aristarchus       Kristina Boone          Oct. 31
+Pierre de Fermat  Laine Hobbs             Oct. 31
+H. Poincare       Hannah Stevens          Oct. 29
+Isaac Newton      Zach Anderson           Assigned to Nov. 26 
+J. Ernest Wilkins Courtney Henerson       Oct. 29
+Zeno              Garry Brown             Oct. 31
+David Hilbert     Jeffrey Therrien        Nov. 28
+???               Marcus Green            Nov. 26 
+Art Benjamin      Andrew Scudellari       Nov. 28
+-------------------------------------------------
+Andrew Wiles      Anthony Picone          Assigned to Oct 29 
+
+
+Oct 29 Hannah:Poincare, Courtney:Wilkins, Brandi:Gangbo, Anthony:Wiles
+Oct 31 Kristina: Aristarchus, Garry:Zeno, Laine: Fermat, Meredith:Leibniz
+Nov 12 Erica:Fibonacci, Dareeka: Pascal, Rachel:Euler, Emily:Gauss
+Nov 14 Sherry: Democritus, Toni:Descartes, Sade:Bernoulli, Katherine:Noether
+Nov 26 Hayley: Archimedes, Zach:Newton, Jarrod: Nash, Marcus:??? 
+Nov 28 Kevin: Lagrange, Michael:Hamilton, Jeffrey: Hilbert, Andrew:Benjamin
+Dec 03 Jaime:???, Amanda:Riemann, Derek:Ramanujan
+

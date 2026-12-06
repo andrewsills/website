@@ -1,0 +1,66 @@
+Archimedes (Brandon) 
+Blackwell (Taquavia)
+Cardano (Bonnie)
+Cauchy (Ashley)
+Euler (Mandy P.)
+Fermat (Austin) 
+Fibonacci (Erin) 
+Galois (Tabitha)
+Gauss (Shnita) 
+Hamilton (Nikolas) 
+Hypatia (Amber)
+Lagrange (Anthony)
+Laplace (Bo)
+Legendre (Bobby)
+Leibnitz (Tiffany) 
+MacLaurin (Kerri) 
+Mandelbrot (Jonathan)
+Newton (Kelsey)  
+Noether (Danielle) 
+Pascal (Stephanie)
+Poincare (Will) 
+Pythagoras (Steven)
+Riemann (Jim R.) 
+Wiles (Alana) 
+
+==========================================
+PRESENTATION SCHEDULE:
+
+Nov  3 Bonnie-Cardano, Anthony-Lagrange; Jonathan-Mandelbrot.
+Nov  8 Amber-Hypatia; Erin-Fibonacci; Kerri-Macluarin.
+Nov 10 Bo-Laplace; Ashley-Cauchy; Alana-Wiles; Cierre-Euclid. 
+Nov 15 Brandon-Archimedes; Tiffany-Liebnitz; Bobby-Legendre; Matt-J. Bernoulli.
+Nov 17 Steven-Pythagoras; Stephanie-Pascal; Shnita-Gauss; Tabitha-Galois.
+Nov 29 Kelsey-Newton; Mandy-Euler; Hamilton-Nikolas; Taquavia-Blackwell.
+Dec  1 Austin-Fermat; Danielle-Noether; Will-Poincare; Jim R-Riemann.
+
+====================================================
+Facts for the final:
+
+Archimedes (Brandon) 2
+Bernoulli, J. (Matt) 1
+Blackwell (Taquavia) 4
+Cauchy (Ashley) 4
+Cardano (Bonnie) 1, 3
+Euclid (Cierre) 1, 4
+Euler (Mandy) 3  
+Fermat (Austin) 3
+Fibonacci (Erin) 2, 3
+Galois (Tabitha) 2
+Gauss (Shnita) 2, 3
+Hamilton (Nikolas) 3 
+Hypatia (Amber) 2, 3
+Lagrange (Anthony) 2
+Laplace (Bo) 2,3
+Legendre (Bobby) 3,4
+Liebniz (Tiffany) 1,2
+Maclaurin (Kerri) 1, 3
+Mandelbrot (Jonathan) 1,2
+Newton (Kelsey) 3,4 
+Noether (Danielle) 1, 2
+Pascal (Stephanie) 2, 3
+Poincare (Will)
+Pythagoras (Steven) 1
+Riemann (Jim) 
+Wiles (Alana) 2,3 
+
