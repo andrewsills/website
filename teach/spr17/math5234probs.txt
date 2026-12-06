@@ -1,0 +1,28 @@
+SUGGESTED EXERCISES
+
+Vanden Eynden book:
+
+Assigned  Exercises
+--------  ------------
+Jan 9     Chapter 0, 1-17 odd
+Jan 18    1.1: 1-13 odd, 15-18, 19, 21, 22, 25, 28, 31 
+Jan 20    1.2: 29, 30, 32, 33;  1.3: 1, 9, 11, 13, 16, 17
+Jan 23    1.4: 1-9 odd  1.5: 1-15 odd
+Jan 25    1.6: 18, 24, 32, 33, 42, 56 (Please write these up neatly and turn them in on Wednesday, February 1.)
+Feb 1     2.1: 11, 13, 17, 19, 21-23, 25, 34
+Feb 3     2.4: 25, 27, 31, 41, 42 
+          Continue with what we started in class, which may be restated 
+            as follows:
+          Suppose n = 10a + b. Then 7 | n iff 7 | (a-2b). 
+          (WARNING: This does not generalize to all congruence classes mod 7
+  as our other divibility rules did.  For example 15 = 1 (mod 7) but
+ 1 - 2 x 5 = -9 = 5 (mod 7). )
+Feb 20    3.5: 34, 42, 43;  3.6: 17; 4.1: 17, 19, 25, 27, 29;  4.2: 5,9,11
+Feb 24    4.3: 3, 5, 9
+Mar  3    5.3: 3, 4, 5, 7, 11, 15;  5.4: 15, 18, 23, 25, 27, 35 
+
+
+Andrews' book:
+
+Feb 24    7-1: 1, 6
+

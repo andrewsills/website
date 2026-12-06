@@ -1,0 +1,85 @@
+SUGGESTED EXERCISES
+
+Vanden Eynden book:
+
+Assigned  Exercises
+--------  ------------
+Jan 13    Chapter 0, 1-17 odd
+Jan 22    1.1: 1-13 odd, 15-18, 19, 21, 22, 25, 28, 31 
+          1.2: 29, 30, 32, 33;  1.3: 1, 9, 11, 13, 16, 17
+Jan 29    1.4: 1-9 odd
+Feb  3    1.5: 1-15 odd, 31, 32, 37, 39
+          How many relations are there on a set of 3 elements?
+          Of these, how many are reflexive?
+          How many of these relations are functions?
+          
+          DEF: A relation R from X to Y is called a function if for all x in X,
+           there exists y in Y such that (x,y) is in R, AND
+           for all x in X and y, z in Y, if (x,y) and (x,z) are in R, then y = z. 
+
+          (Note that if (x,y) is in a relation called "f", and f is a
+           function, we normally write "y = f(x). ") 
+         
+          Let m be a positive integer. 
+          Consider the following relation on the set of integers:
+          a is related to b if m divides a - b.  (This is the same as
+          "a is congruent to b (mod m).")  Show that congruence mod m
+          is an equivalence relation on the set of integers, i.e. prove 
+          that the relation is reflexive, symmetric, and transitive.
+
+Feb 5     1.6: 18, 24, 32 (done in class 2/5), 33, 42, 56
+Feb 12    2.1: 11, 13, 17, 19, 21-23, 25, 34
+          2.2: 1, 13
+          1.  Let d(n) denote the number of divisors of n.  Let p and q denote
+          distinct primes.  (I don't know how to type Greek letters here, so
+          I am using 'd' in place of the 'tau' we are using in class.) 
+            a) Prove that d(p^a) = 1 + a, for any nonnegative integer a.
+            b) Prove that d(pq) =  4. 
+            c) Prove that d(p^a q^b) = (1+a)(1+b) for any nonnegative integers
+                 a and b.
+          2.  DEFINITION: A positive integer n is called
+          HIGHLY COMPOSITE if every positive integer less than n has fewer
+          divisors than n does.
+            a) Find the first six highly composite numbers.  (The first HCN 
+                 is 1, and the second is 2.)   
+            b) Prove that every highly composite number > 1 is even.
+
+Feb 24    Read 3.1, 3.2, 3.5; 3.5: 1-8, 21, 23, 25, 30, 42, 43
+
+Mar 4     4.1: 17, 19, 25, 27, 29
+
+Mar 9     13-18, (see also Andrews book below) 
+
+
+Andrews book:
+---------------
+Feb 26    3-4: 1, 2, 4, 5, 6, 8;  
+
+          Also,
+          find the generating function for the sequence of perfect squares
+          (0, 1, 4, 9, 16, 25, ...), i.e. derive a rational function in x
+          that has the following power series expansion:
+
+          
+         ---
+         \     2  n
+         /    n  x
+         ---
+        n>= 0 
+
+
+Mar 9  4-2: 1, 2;  7-1:  15, 16.  
+       For #16, note the definitions on pages 93 and 97:
+       DEF 7-1:  If h is the smallest positive integer h such that
+       a^h is congruent to 1 (mod m), then we way that a belongs to the
+       exponent h modulo m.  
+       (For those who have studied some group theory, 
+       this is equivalent to saying that the element
+       a is of order h in the group Z mod m.)
+
+       On page 97, Andrews lets N(h) denote the numnber of integers 
+       among {1,2,3,...,p-1} that belong to h modulo p.  For those with
+       some group theory background, N(h) counts the number of elements
+       of order h in the reduced residue system modulo n.
+
+

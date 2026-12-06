@@ -1,0 +1,72 @@
+MATH 5234 NUMBER THEORY SPRING 2016
+
+Problems to work:
+
+Date
+Assigned   Exercies
+-----------------------------------------------------------------
+Jan 13     Chapter 1 (What is number theory?): 1, 2, 3, 4
+Jan 20     Chapter 2 (Pythagorean triples): 1, 2, 5
+Jan 22     Chapter 2: 3, 6, 7
+Jan 27     Chapter 3 (PTs and unit circle): 2, 4
+Jan 29     Chapter 5 (Divisibility and GCD): 1, 4
+Feb 3      Chapter 6 (Linear Eqns and the GCD): 1, 2
+Feb 5      Chapter 7 : 1, 2, 4, 5(a)
+Feb 12     Chapter 8 (Congruences): 1-5
+Feb 15     Chapter 8: 6
+Feb 19     Chapter 9: (Congruences, Powers, and flt): 1-4
+Feb 26     Chapter 11: 1, 2, 3
+Feb 29     Chapter 11: 5, 6, 7 (done in class), 9, 11
+Mar  7     Chapter 27: 1, 2, 3
+Mar 25     1. Integrate the geometric series 1+x+x^2 +... = 1/(1-x) with
+              respect to x, and obtain a generating function for the
+              resulting sequence of coefficients.
+           2. Differentiate
+                x + 2x^2 + 3x^3 + ... = x/(1-x)^2 with respect to x and
+              observe the generating function obtained for the resulting
+              sequence of coefficients.
+           3. Use the information obtained in part 2 to find the generating
+              function for the sequence of triangular numbers T_n, 
+              where T_n = n(n+1)/2.
+Mar 28     TO TURN IN ON FRIDAY, APRIL 1.  (No April fool!)
+           Define a sequence P(0) = 0, P(1) = 1, P(n+1) = 2 P(n) + P(n-1)
+           for n > 0.  Using the techniques demonstrated in the last two 
+           classes, express the generating function for P(n) as a rational
+           function of x.  Then derive a Binet-like direct formula for
+           P(n) (using a partial fraction decomposition of the generating
+           function of P(n) and geometric series expansions).
+
+Apr  1    1. Find the generating function for the sequence { (-1)^n }, where
+             n = 0,1,2,3, ...
+          2. Let pod(n) denote the number of partitions of n, wherein any given
+             odd number may appear as a part at most once (and even parts may
+             appear without restriction).  For instance, pod(7) = 7   
+             because the partitions of 7 enumerated here are 
+                    7, 6+1, 5+2, 4+3, 4+2+1, 3+2+2, 2+2+2+1.
+             Express the generating function of pod(n) as an infinite product.
+          3. Let a(n) denote the number of partitions of n into parts not
+             congruent to 2 (mod 4).  For instance a(7) = 7 because the 
+             partitons of 7 enumerated here are
+                   7, 5+1+1, 4+3, 4+1+1+1, 3+3+1, 3+1+1+1+1, 1+1+1+1+1+1+1.
+
+             Express the generating function of a(n) as an infinite product.
+
+          4. Let pod(n) and a(n) be defined as in the preceeding exercises.
+             Prove that pod(n) = a(n) for all n.
+
+          5. In class we showed that for all n, 
+             s(n) = t(n), 
+             where s(n) = the number of
+             partitions of n into distinct nonmultiples of 3 and t(n) = the
+             number of partitions of n into parts congruent to 1 or 5 (mod 6).
+             Let u(n) denote the number of partitions of n into odd parts 
+             where no integer may appear more than two times as a part in any
+             partition.  Prove that s(n) = u(n).  Hint: use the elementary
+             algebraic identity (1-z)(1+z+z^2) = 1-z^3 to form a variant on
+             the "Euler trick."
+ 
+Apr 15     Prove that the number of compositions of n into odd parts equals
+           the nth Fibonacci number.
+
+Apr 18     Chapter 28: 1-7
+ 

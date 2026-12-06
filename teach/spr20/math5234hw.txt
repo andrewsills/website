@@ -1,0 +1,108 @@
+
+HOMEWORK to be done and 
+turned in during the online portion of the course.
+***********************************************************
+ASSIGNMENT OF MARCH 30, 2020: Chinese Remainder Theorem
+ 
+1. Watch the video lecture for the Chinese remainder theorem.
+https://youtu.be/LdWsWvZhF50
+
+
+2. Read Section 5-3 Andrews and section 4.2 in Vanden Eynden.
+
+3. Andrews, pp. 70-71.  Please do problems 1(c), (e), and (f).
+
+4. Solve the congruence
+
+5 x ≡ 12 (mod 17199)
+
+using the Chinese remainder theorem.
+(See, Andrews p. 67, Example 5-6, to see how to get started.)
+
+6. Use the Chinese remainder theorem to solve the Car Talk Puzzler problem at
+
+https://www.cartalk.com/radio/puzzler/tommys-eggy-escapade
+
+Note 1: a solution that does not rely on the CRT is given there at the bottom of the page, but I'd like you to work it out using CRT.
+Note 2: the moduli given in the problem are NOT all relatively prime to each 
+other.  Thus you must first find an equivalent system in which all moduli ARE relatively prime.
+
+
+Please send me your solutions via email attachment to asills@georgiasouthern.edu 
+with subject line "Number Theory HW 1."
+First choice: attachment as a single PDF file.
+Second choice: snap a photo of each page using your smart phone, and attach to the email.
+Extra credit: instead of the above, LaTeX your solutions, and attach the resulting PDF!
+If none of the above are possible, email me and we'll figure out an alternative.
+
+REMEMBER: You are allowed, even encouraged, to discuss homework problems together (while practicing the required social distancing).  Students must write up and submit solutions individually, and should reflect the student's understanding. (Learning how to do a problem with the help of another is GOOD.  Copying down something someone else showed you without understanding what you are writing is BAD.)  Each problem should acknowledge any collaboration with other student(s) and/or sources used to help you solve.  Please contact the instructor for hints and help as necessary.
+
+Due Monday, April 6, 2020 at 2:30 PM. 
+***************************************************
+
+ASSIGNMENT OF APRIL 1, 2020: Fermat's little theorem and Euler's generalization
+
+1. Read Section 5-2 of Andrews and Section 4.3 of Vanden Eynden
+
+2. Watch the lecture video presented by Dr. Robert Schnedier of UGA:
+https://youtu.be/wgP8XN1g9-w
+
+3. Work Andrews 5-2 exercises 1, 2, 5.
+
+4. Work Vanden Eynden problems for section 4.3: 25, 29.
+
+5. Please send me your solutions via email attachment to 
+asills@georgiasouthern.edu 
+with subject line "Number Theory HW 2."
+(Note the detailed instructions for the previous assignment.)
+
+Due Friday, April 10, 2:30 PM
+****************************************************************** 
+
+ASSIGNMENT OF APRIL 6, 2020: Wilson's theorem and quadratic residues
+
+1. Watch the video on Wilson's theorem (https://youtu.be/_do_54fFBr0).
+2. Read Section 4.3 in Vanden Eynden.
+
+3. Do problems: Vanden Eynden 4.3, p. 138: 26, 27, 28, 43, 44.
+
+4. Watch video on Quadratic Residues and the Legendre Symbol
+(https://youtu.be/6AQDHblfyT8).
+
+5. Read pages 113--118 in Andrews, and section 5.3 in Vanden Eynden.
+
+6. Write out a full proof of all five parts of Vanden Eynden's Theorem 5.7.
+
+7. For an odd prime p, derive a full characterization of the Legendre symbol (2/p), analogous to part 5 of Theorem 5.7 in Vanden Eyden.
+
+Due Wednesday, April 15, 2020 at 2:30 PM.  
+Please turn in via email to asills@georgiasouthern.edu
+with subject line "NT HW 3".
+****************************************************************************
+QUADRATIC RECIPROCITY 
+1. Watch the video on the proof of quadratic reciprocity (https://www.youtube.com/watch?v=X63MWZIN3gM&t=5s)
+
+2. Watch the video on the numerical example that uses quadratic reciprocity (https://youtu.be/4-8kdbLYom8)
+
+3. Read Vanden Eynden Section 5.4 and Andrews Sections 9-3 & 9-4.
+
+4. Use the properties of Legendre symbols and quadratic reciprocity to solve problems in Vanden Eynden 5.4, 23, 24, 25, 26, 37.
+
+5. Optional video: Agdolade Patrick Akande, a student in the UGa Number Theory class,
+has posted a video lecture on Quadratic Residues and Applications 
+(including some cryptography!). 
+https://www.youtube.com/watch?v=ud9hPfH4oB0&feature=youtu.be
+
+Due Monday, April 20, 2020 at 2:30 PM
+Please turn in via email to asills@georgiasouthern.edu
+with subject line "NT HW 4".
+************************************************************************
+
+Due Monday, May 4 at 5 PM: final assessment. 
+Please see Folio for associated video lectures, reading, and assigned 
+problems.  If you have any trouble with access, please send email to
+asills@georgiasouthern.edu.  
+
+************************************************************************
+
+
