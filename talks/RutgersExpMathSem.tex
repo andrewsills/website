@@ -1,0 +1,500 @@
+\documentclass[serpaggi,pdf,colorBG,slideColor]{prosper}
+%\documentclass[nuancegris,pdf,colorBG,slideColor]{prosper}
+
+%\DeclareUnicodeCharacter{05DE}{\hebmem}
+  % HEBREW LETTER MEM
+  % adobe glyph name: afii57678, mem, memhebrew
+  % atarist[0xCE/206]
+
+%\usepackage{lscape}
+%\usepackage{amsfonts}
+
+\usepackage{graphicx}
+
+ \usepackage{amssymb}
+ \usepackage{amsmath}
+ \usepackage{amsthm}
+ \usepackage{graphics}
+ \usepackage{qtree}
+ 
+% \usepackage{ecltree}
+%\usepackage{epic}
+    
+
+%\newtheorem{thm}{Theorem}
+%\newtheorem{trans}{Transformation}
+
+%\numberwithin{equation}{section}
+%\numberwithin{thm}{section}
+
+%\newcommand{\binomial}[2]{ \genfrac{(}{)}{0pt}{}{#1}{#2} }
+
+\newcommand{\twobytwo}[4]
+    {\left[\begin{array}{rr} #1 & #2 \\ #3 & #4 \end{array} \right] }
+
+\newcommand{\ft}{\Psi}
+\newcommand{\tf}{\Theta}
+\newcommand{\ts}{\psi}
+\newcommand{\s}{\varphi}
+
+
+\newcommand{\sfrak}{\mathfrak{s}}
+\newcommand{\g}{\mathfrak{g}}
+\newcommand{\x}{\mathbf{x}}
+\newcommand{\y}{\mathbf{y}}
+\newcommand{\B}{\mathbf{b}}
+\newcommand{\w}{\mathbf{w}}
+
+\title{Maximizing the Wiener Index}
+\author{Andrew Sills}
+\institution{Georgia Southern University}
+
+\begin{document}
+\maketitle
+
+
+
+\begin{slide}{Joint Work with HUA WANG}
+\begin{center}
+\includegraphics[scale=1.5]{hwang.eps}
+\end{center}
+\end{slide}
+
+%\overlays{6}{
+%\begin{slide}{Standard Terms}
+%\begin{itemstep}
+ % \item A \emph{graph} $G = (V,E)$
+%  \item A \emph{graph} $G$ is an ordered pair $G=(V,E)$ comprising a set $V$
+ % of \emph{vertices} and a set $E$ of edges, each of which is  a 2-element subset of $V$.
+ % \item Two vertices joined by an edge are said to be \emph{adjacent}.
+ % \item A \emph{walk} of length $r$ is a sequence of $r+1$ vertices $v_0, v_1, \dots, v_r\in V$,
+ % such that $v_{i-1}$ and $v_i$ are adjacent for all $i=1,\dots,r$.
+  %\item A \emph{path} is a walk without repeated vertices.
+  %\item A \emph{cycle} is a walk which begins and ends at the same vertex, but otherwise
+ % has no repeated vertices.
+ % \item A graph is \emph{connected} if there is a path connecting every pair of vertices.
+ % \item A \emph{tree} is a connected graph with no cycles.
+  %\item The \emph{degree} of a vertex $v$ is the number of edges incident to $v$.
+  %\item A \emph{leaf} is a vertex of degree $1$.
+  %\item The \emph{degree sequence} of a graph is the multiset of the degrees
+ % of all the vertices, arranged in nonincreasing order.
+ % \item Trees have $n$ vertices, and $n-k$ leaves.
+%\end{itemstep}
+%\end{slide}
+%}
+
+\overlays{5}{
+\begin{slide}{Standard Terms}
+\begin{itemstep}
+  \item A \emph{tree} is a connected graph with no cycles.
+%  \item An edge $e\in E$ is \emph{incident to} a vertex $v$ if $v\in e$. 
+  \item The \emph{degree} of a vertex $v$ is the number of edges incident to $v$.
+  \item A \emph{leaf} is a vertex of degree $1$.
+   \item Trees have $n$ vertices, and $n-k$ leaves.
+  \item The \emph{degree sequence} $\mathbf{d} = (d_1, d_2, \dots , d_n)$
+  of a graph is the $n$-vector of the degrees
+  of all the vertices, arranged 
+  \[ d_1 \geq d_2 \geq \cdots \geq d_k > 1 = d_{k+1} =d_{k+2}= \dots = d_n. \]
+\end{itemstep}
+\end{slide}
+}
+
+
+\overlays{2}{
+\begin{slide}{Non-standard Terms}
+\begin{itemstep}
+   \item The \emph{decremented degree sequence} 
+  \[ \mathbf{b} = (b_1, b_2, \dots , b_k) = (d_1-1, d_2-1, \dots, d_k-1) \]
+  of a graph is the $k$-vector of the degrees
+  of all the vertices, arranged 
+  \[ b_1 \geq b_2 \geq \cdots \geq b_k \geq 1. \]
+  \item The \emph{sequence of degrees} of a graph $G$ with 
+  vertex set $$\{ v_1, v_2, \dots, v_n \}$$ is the $n$-vector
+  $\Big( \deg(v_1), \deg(v_2), \dots, \deg(v_n) \Big) .$
+\end{itemstep}
+\end{slide}
+}
+
+\begin{slide}{Non-standard Terms}
+\begin{itemstep}
+\item The \emph{sequence of decremented degrees} of a graph $G$ with 
+ nonleaf vertices $$\{ v_1, v_2, \dots, v_k \}$$ is the $k$-vector
+  $\Big( \deg(v_1)-1, \deg(v_2)-1, \dots, \deg(v_k)-1 \Big) ,$
+  which is a permutation of the decremented degree sequence.
+\end{itemstep}
+\end{slide}
+
+
+\begin{slide}{Wiener Index}
+  The \emph{Wiener Index} $W(T)$ of a tree 
+ with vertex set $\{ v_1, v_2, \dots, v_n \}$ is given by
+  \[  W(T) := \sum_{1\leq i<j\leq n} d(v_i, v_j), \]
+ where $d(v_i, v_j)$ is the number of edges in the path from $v_i$ to $v_j$.
+\end{slide}
+
+\overlays{2}{
+\begin{slide}{Wiener Index}
+ \begin{itemstep}
+   \item[] Introduced by Harry Wiener as the \textbf{path number} $w$ in
+  \item[] ``Structural Determination of Paraffin Boiling Points,''\\
+   \emph{J. Am. Chem. Soc.}  \textbf{69} (1947) 17--20.
+   \end{itemstep}
+\end{slide}
+}
+
+%\begin{slide}{Wiener Index}
+%\includegraphics[scale=0.5]{WienerIndexPaper-1}
+%\end{slide}
+
+\overlays{2}{
+\begin{slide}{Harry Wiener, circa 1947}
+ \includegraphics[scale=0.6]{HW1947s.eps}
+ \FromSlide{2}\includegraphics[scale=0.8]{HWcard.eps}
+\end{slide}
+}
+
+\overlays{2}
+{
+\begin{slide}{Harry Wiener, circa 1980}
+ \includegraphics[scale=1.0]{HW1979s.eps}
+ \FromSlide{2} \includegraphics[scale=1.0]{HW1982s.eps}
+\end{slide}
+}
+
+
+
+\begin{slide}{The Problem}
+Among all trees with given degree sequence 
+\[ d_1 \geq d_2  \geq \cdots \geq d_k >1 =  d_{k+1} = d_{k+2} \cdots = d_n, \]
+find the one(s) with maximal Wiener index.
+\end{slide}
+
+\overlays{5}{
+\begin{slide}{Example}
+$d_1 = 3, d_2=2, d_3=2, d_4=d_5=d_6=1$
+
+\scriptsize
+\fromSlide{2}{
+\Tree [.2 1 [.3 [.2 1 ] 1 ] ] }
+%\Tree [.1 [3 [.2 [.2 1 ] ] 1 ] ]
+\fromSlide{3}{
+\Tree [.1 [.3 [.2 [.2 1 ] ] 1 ] ]}
+
+\fromSlide{4}{\hskip 3 cm 31 } \fromSlide{5}{\hskip 3 cm 32 }
+\end{slide}
+}
+
+
+\begin{slide}{Example}
+$ b_1 = 2, b_2=1, b_3=1$
+
+\scriptsize
+\fromSlide{2}{
+ \Tree [.2 1 [.3 [.2 1 ] 1 ] ] 
+}
+%\Tree [.1 [3 [.2 [.2 1 ] ] 1 ] ]
+\fromSlide{3}{
+\Tree [.1 [.3 [.2 [.2 1 ] ] 1 ] ]
+}
+
+\fromSlide{4}{\hskip 3 cm 31 } \fromSlide{5}{\hskip 3 cm 32 }
+\end{slide}
+
+\begin{slide}{Definition}
+   A \emph{caterpillar} is a tree which contains a central path $S$ (the ``spine'')
+in which every edge is contained in, or incident to, $S$.
+\end{slide}
+
+\begin{slide}{Theorem (R. Shi, 1993)}
+ If $T$ is a tree with the maximal Wiener index for a given degree sequence, then
+ $T$ is a caterpillar.
+\end{slide}
+
+\begin{slide}{Theorem}
+Let $T$ be a caterpillar with %degree sequence
+%\[ d_1 \geq d_2 \geq \dots \geq d_k > 1 = d_{k+1} = d_{k+2} = \cdots = d_n, \]
+nonleaf (spine) vertices $\{ v_1, v_2, \dots, v_k \}$ having ``sequence of degrees''
+\[ z_1, z_2, \dots, z_k\]
+(in that order).
+
+Then
+  \[ W(T) =  (n-1)^2 + \sum_{1\leq i < j \leq k} (j-i) (z_i - 1)(z_j - 1) .\]
+\end{slide}
+
+\begin{slide}{Theorem}
+Let $T$ be a caterpillar with %degree sequence
+%\[ d_1 \geq d_2 \geq \dots \geq d_k > 1 = d_{k+1} = d_{k+2} = \cdots = d_n, \]
+nonleaf (spine) vertices having degrees
+\[ 1+y_1,  1+y_2, \dots,  1+y_k\]
+in that order.
+
+Then
+  \[ W(T) =  (n-1)^2 + \sum_{1\leq i < j \leq k} (j-i) y_i y_j  \]
+\end{slide}
+
+\begin{slide}{The Problem}
+ \[ W(T) =  (n-1)^2 + \sum_{1\leq i < j \leq k} (j-i) y_i y_j . \]
+ Thus we seek a permutation $y_1, \dots, y_k$ of the $b_1, \dots, b_k$
+ which maximizes 
+\[  q(y_1, y_2, \dots, y_k):= \sum_{1\leq i < j \leq k} (j-i) y_i y_j ,\]
+where $b_i = d_i - 1$ for all $i$.
+
+\end{slide}
+
+%\begin{slide}{}
+%Xiao-Dong Zhang, Yong Liu and Min-Xian Han (2009)
+%fully characterized conditions on the $b_i$ that give rise to the
+%maximal Wiener index for $k\leq 6$.
+%\end{slide}
+
+\begin{slide}{$k=5$}
+\scriptsize
+\Tree [.{$b_1:= y_1$} [.{$b_2:=y_2$} [.{$b_3:=y_3$} [.{$b_4:=y_4$} {$b_5:=y_5$} ] [.{$b_4:=y_5$} {$b_5:=y_4$} ] ] 
+[.{$b_3:=y_5$} [.{$b_4:=y_3$} {$b_5:=y_4$} ] [.{$b_4:=y_4$} {$b_5:=y_3$} ] ] ] [.{$b_2:=y_5$} [.{$b_3:=y_2$} 
+[.{$b_4:=y_3$} {$b_5:=y_4$} ] [.{$b_4:=y_4$} {$b_5:=y_3$} ] ] [.{$b_3:=y_4$} 
+[.{$b_4:=y_2$} {$b_5:=y_3$} ] [.{$b_4:=y_3$} {$b_5:=y_2$} ] ] ] ]
+\end{slide}
+
+\overlays{4}{
+\begin{slide}{}
+  \begin{itemstep}
+   \item There are $2^{k-2}$ ``candidate permutations.''
+   \item They have a natural binary encoding from $0$ to $2^{k-2} - 1$,
+   \item Let $P_j = P_j^{(k)}(\mathbf{b})$ denote the $j$th such permutation,
+   \item[] e.g. in the case $k=5$, we have $P_{101} = P_5 = (b_1,b_3,b_5,b_4, b_2)$,
+   meaning $y_1=b_1, y_2=b_3, y_3=b_5, y_4=b_4, y_5=b_2.$
+    \end{itemstep}
+\end{slide}
+}
+
+\begin{slide}{}
+$P_{101} = P_5 = (b_1,b_3,b_5,b_4, b_2)$
+  \tiny{
+\Tree [.{$\red{b_1:= y_1}$} [.{$b_2:=y_2$} [.{$b_3:=y_3$} [.{$b_4:=y_4$} {$b_5:=y_5$\\P_{000}} ] [.{$b_4:=y_5$} {$b_5:=y_4$\\P_{001}} ] ] 
+[.{$b_3:=y_5$} [.{$b_4:=y_3$} {$b_5:=y_4$\\P_{010}} ] [.{$b_4:=y_4$} {$b_5:=y_3$\\P_{011}} ] ] ] [.{$\red{b_2:=y_5}$} [.{$\red{b_3:=y_2}$} 
+[.{$b_4:=y_3$} {$b_5:=y_4$\\P_{100}} ] [.{$\red{b_4:=y_4}$} {$\red{b_5:=y_3}$\\ \red{P_{101}}} ] ] [.{$b_3:=y_4$} 
+[.{$b_4:=y_2$} {$b_5:=y_3$\\P_{110}} ] [.{$b_4:=y_3$} {$b_5:=y_2$\\P_{111}} ] ] ] ]
+}
+\end{slide}
+
+
+\overlays{5}{
+\begin{slide}{Observations}
+Many candidates can be ``weeded out'' from consideration easily via
+``adjacent comparisons,'' e.g. for $k\geq 6$ we have
+\begin{itemstep}
+  \item  $ q(P_1) - q(P_0) = (b_1 + b_2 + \cdots + b_{k-2})(b_{k-1}- b_k) \geq 0 \implies 
+  q(P_1) \geq q(P_0)$
+  \item $ q(P_2) -q( P_1) = 2(b_1 + b_2 + \cdots + b_{k-3})(b_{k-2}-b_{k-1}) \geq 0 \implies
+   q(P_2)\geq q(P_1)$
+  \item $q(P_3) - q(P_2) = (b_1 + b_2 + \cdots  + b_{k-3} - b_{k-2})(b_{k-1} - b_k) \geq 0
+  \implies q(P_3) \geq q(P_2) $
+    \item $q(P_5) - q(P_4) = (b_1 + b_2 + \cdots  + b_{k-4} - b_{k-3}+b_{k-2})(b_{k-1} - b_k) \geq 0
+  \implies q(P_5) \geq q(P_4) $
+  \item $q(P_6) - q(P_5) = 2(b_1 + b_2 + \cdots + b_{k-4}-b_{k-3})(b_{k-2}-b_{k-1}) \geq 0 \implies q(P_6)\geq q( P_5)$
+
+ \end{itemstep} 
+  \end{slide}
+  }
+  
+  \overlays{3}{
+  \begin{slide}{Observations}
+  \dots others cannot, e.g.
+  \begin{itemstep}
+  \item $q(P_4) - q(P_3) = (b_1 + b_2 + \cdots + b_{k-4})(3 b_{k-3} - 3 b_{k-2} - b_{k-1} + b_k)$
+ \item $q(P_8) - q(P_7) = 2(b_1+b_2 + \cdots + b_{k-5})(2 b_{k-4} - 2b_{k-3} - b_{k-2} + b_k)$
+ \item $q(P_{12})-q(P_{11}) = (b_1 + b_2 + \cdots + b_{k-5} - b_{k-4}) (3 b_{k-3} - 3 b_{k-2} - b_{k-1} + b_k)$
+ \end{itemstep}
+  \end{slide}
+  }
+  
+ \overlays{2}{
+ \begin{slide}{Observations}
+ \begin{itemstep} 
+  \item The initial weed out is a subset of 
+    \[ \{ P_0, P_1, P_2, \dots, P_{\lfloor  \frac 23 \cdot 2^{k-2}\rfloor}  \} \] 
+   \item[] \dots of cardinality \[  \binom{k-2}{\lfloor \frac{k-2}{2} \rfloor}
+   +\binom{k-3}{\lfloor \frac{k-2}{2} \rfloor} .\]
+  \end{itemstep}
+\end{slide}
+}
+
+\overlays{6}{
+\begin{slide}{Observations}
+\begin{itemstep}
+  \item $\{ {\lfloor  \frac 23 \cdot 2^{k-2}\rfloor} \} $  is A000975 in OEIS.
+     \begin{itemstep}
+         \item \tiny{equals the minimal number of vertices to be selected in a vertex-cover of the balanced tree $B_{k-2}.$}
+         \item \tiny{equals the number whose (binary) Gray code consists entirely of $k-2$ one's.} 
+     \end{itemstep}
+  \item $\{ \binom{k-2}{\lfloor \frac{k-2}{2} \rfloor}
+   +\binom{k-3}{\lfloor \frac{k-2}{2} \rfloor} \} $ is A050168.
+      \begin{itemstep}
+         \item \tiny{equals the number of symmetric Dyck $(k-1)$-paths which either start UD or are prime i.e. do not return to ground level until the terminal point.}
+        % \item equals the number of symmetric Dyck $(k-1)$-paths that first return to ground level either right away or not until the very end.
+         % i.e., that remain Dyck paths when either the first two steps or the first and last steps are deleted.
+      \end{itemstep}
+ \item \includegraphics[scale=0.6]{njas.eps} Thank you, Neil Sloane!
+  \end{itemstep}
+\end{slide}
+}
+
+\begin{slide}{Observations}
+  Sometimes nonadjacent entries in the bottom of the binary tree also factor and
+  lead to a ``secondary weed out,'' e.g.
+  \[ q(P_{11}) - q(P_{7}) = 2 (b_{k-4} - b_{k-3})(2b_1 + 2b_2 +\cdots + 2 b_{k-5} - b_{k-2} + b_k )
+   \geq 0 . \]
+\end{slide}
+
+\overlays{8}{
+\begin{slide}{Maximality Characterizations For Small $k$}
+
+\begin{itemstep}
+ \item[]
+ \item[] Zhang, Liu and  Han;  \textit{MATCH: Communications in Mathematical and in Computer Chemistry}
+ \textbf{64} (2010), no. 3, 661--682.
+  \item $k=4$: $P_{11}$ always maximizes.
+  \item $k=5$: 
+     \begin{itemstep}
+        \item $P_{111}$ is  the unique maxizer if  $b_1 - b_2 - b_3 > 0$.
+        \item $P_{110}$ is  the unique maxizer if $b_1 - b_2 - b_3 < 0$.
+        \item $P_{110}$ and $P_{111}$ both maximize if $b_1 - b_2 - b_3 = 0$.
+       \end{itemstep}
+  \item $k=6$: 11 cases.
+\end{itemstep}
+\end{slide}
+}
+
+\begin{slide}{Maximality Characterizations for Small $k$}
+{\tiny 
+  \begin{itemstep}
+     \item $P_{1111}$ is the unique maxizer if $b_1 - b_2 - b_3 - b_4 > 0$.
+     \item $P_{1111}$ and $P_{1110}$ both maximize if $b_1 - b_2 - b_3 - b_4 = 0$.
+     \item $P_{1110}$ is the unique maxizer if $b_1 - b_2 - b_3 - b_4 < 0$ and $b_1 - b_2 - b_3>0$.
+     \item $P_{1110}$ and $P_{1101}$ both maximize if $b_1 - b_2 - b_3 = 0$.
+     \item $P_{1101}$ is the unique maximizer if $b_1 - b_2 - b_3 < 0$ and 
+     $b_1 - b_2 - b_3 + b_4 >0$ and $3b_1 - 3b_2 - b_5 + b_6 > 0$.
+     \item $P_{1101}$ and $P_{1100}$ both maximize if
+     $b_1 - b_2 -b_3 = 0$ and $3b_1 - 3b_2 - b_5 + b_6 > 0$.
+     \item $P_{1101}$ and $P_{1011}$ both maximize if
+     $3 b_1 - 3b_2 - b_5 + b_6 = 0$ and $b_1 - b_2 - b_3 + b_4> 0$.
+     \item $P_{1101}$, $P_{1100}$, and $P_{1011}$ all 
+     maximize if $3 b_1 - 3b_2 - b_5 + b_6 = 0$ and $b_1 - b_2 - b_3 + b_4= 0$.
+\end{itemstep}
+}
+\end{slide}
+
+ \begin{slide}{Maximality Characterizations for Small $k$}
+{\tiny 
+  \begin{itemstep}    
+     \item $P_{1100}$ is the unique maximizer if $3b_1 - 3b_2 - b_5 + b_6 \geq 0$ and
+     $b_1 - b_2 - b_3 + b_4 <0$; or if $3b_1 - 3b_2 - b_5 + b_6 \leq 0$ and 
+     $3b_3 - b_4 - b_5 + b_6>0$.
+     \item $P_{1011}$ is the unique maximizer if $b_1 - b_2 - b_3 + b_4 \geq 0$ and
+     $3b_1 - 3b_2 - b_5 + b_6 < 0$.
+     \item $P_{1011}$ and $P_{1100}$ both maximize if
+     $3b_1 - 3b_2 - b_5 + b_6 < 0$ and $3b_3 - 3b_4 - b_5 + b_6 = 0$.
+  \end{itemstep}
+  }
+\end{slide}
+
+
+\begin{slide}{Maximality Characterizations For Small $k$}
+  For $k=7$ there are over $1300$ cases.
+\end{slide}
+
+\overlays{3}{
+\begin{slide}{Further Observations}
+\begin{itemstep}
+   \item For $k<9$, the initial and secondary weed out show that the optimal permutation
+   cannot be on the left side of the binary tree, i.e. $y_2$ must equal $b_k$.
+   \item For $k = 9$,  there \emph{are} optimal permutations on the left side, i.e. where
+   $y_2 = b_2$.
+   \item Example: For decremented degree sequence $\mathbf{b} = (10,9,9,9,8,6,3,3,2)$,
+   the maximum Wiener index is 5884 which occurs at $P_{57}$.
+   \end{itemstep}
+\end{slide}
+}
+
+\overlays{3}{
+\begin{slide}{Further Observations}
+\begin{itemstep}
+   \item For $k=6$, the initial and secondary weed out show that the optimal permutation
+   must be among $\{ P_{11}, P_{12}, P_{13}, P_{13}, P_{15} \}$, and each of these
+   is indeed a maximizer for certain $\mathbf{b}$.
+   \item For $k=7$, the initial and secondary weed out show that the optimal permutation
+   must be among $\{ P_{22}, P_{23}, P_{24}, \dots,  P_{31} \}$.
+   \item \dots however $P_{23}$ cannot be optimal!
+   \end{itemstep}
+\end{slide}
+}
+
+\begin{slide}{Herb Wilf}
+\includegraphics[scale=0.8]{wilf2}
+\end{slide}
+
+
+\overlays{2}{
+\begin{slide}{An upper bound }
+   Notice that 
+   \[ W(T) = (n-1)^2 + q(\x), \]
+   where
+   \[ q(\x) = \frac 12 \sum_{i=1}^k \sum_{j=1}^k \left| i - j \right| x_i x_j , \]
+   given that \[ \x = (x_1, x_2, \dots, x_k )^t. \]
+   \FromSlide{2}{
+    We want to know which permutation $\y = (y_1, \dots, y_k)$ of $\B = (b_1, \dots, b_k)$
+ makes $q(\x)$ the largest.
+   }
+\end{slide}
+}
+
+
+
+
+\begin{slide}{An upper bound}
+Notice that 
+\[ q(\x) = \x^t A(k) \x, \]
+where $A(k)$ is the symmetric $k\times k$ matrix with $(i,j)$ entry
+\[ a_{ij} = \frac{\left| i - j \right|}{2}. \]
+\end{slide}
+
+\overlays{4}{
+\begin{slide}{An upper bound}
+\begin{itemstep}
+  \item The maximum value of $q(\x)$ on the unit sphere $|| \x ||^2 = 1 $ is $\lambda_{\max}$,
+  the largest eigenvalue of $A(k)$.
+  \item Let $\w $ be the eigenvector of length $|| \B ||$ associated with $\lambda_{\max}$.
+  \item The max value of $q(\x)$ on the sphere $|| \x ||^2 = || \B ||^2$ is thus
+  \[  q(\w) = \w^t A(k) \w = \w^t \lambda_{\max} \w  = \lambda_{\max} || \w ||^2
+  = \lambda_{\max} || \B ||^2.  \] 
+ \item So a na\"ive upper bound for the maximal Wiener index for all trees with 
+ decremented degree sequence $\B = (b_1, \dots, b_k)$ is
+ \[ (n-1)^2 + \lfloor \lambda_{\max} || \B ||^2 \rfloor. \] 
+  \end{itemstep}
+\end{slide}
+}
+
+\begin{slide}{An estimator}
+  In practice, a pretty good estimator for the maximal Wiener index for all trees with 
+  decremented degree sequence $\B$ seems to be
+  \[ \left(1+\sum_{i=1}^k b_i\right)^2 + \frac{k+1}{6} \left( (k-1)|| \B ||^2 - \frac{k^2}{2} \mathrm{Var}(\B) \right). \]
+\end{slide}
+
+\overlays{3}{
+\begin{slide}{An even better estimator}
+  \[ (n-1)^2 + q(P_{\lceil \frac 23 \cdot 2^{k-2} \rceil} ) \]
+
+\fromSlide{2}{  
+  For even $k$,
+ \[ P_{\lceil \frac 23 \cdot 2^{k-2} \rceil}  = (b_1, b_3, b_5, \dots, b_{k-3}, \ \ b_k, b_{k-1}, \ \
+   b_{k-2}, b_{k-4}, \dots, b_4, b_2) \]
+   }
+  
+  \fromSlide{3}{ 
+   For odd $k$,
+   \[ P_{\lceil \frac 23 \cdot 2^{k-2} \rceil}  = (b_1, b_3, b_5, \dots, b_{k-4}, \ \ b_{k-1},b_k, b_{k-2}, \ \
+   b_{k-3}, b_{k-5}, \dots, b_4, b_2) \]
+   }
+\end{slide}
+}
+\end{document}
