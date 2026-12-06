@@ -1,0 +1,392 @@
+\documentclass[11pt,twoside,letterpaper]{article} %% The same for {book}
+\usepackage{times,fancyhdr}
+%\usepackage[dvips]{graphicx}
+
+
+\sloppy
+
+
+%----------- [New Nova Template 7x10 Regular, 8.5 x 5.5] ---------------------
+\setlength{\topmargin}{-0.35in}
+\setlength{\textheight}{8.5in}   % 11.0 - 1.125 - 0.875
+\setlength{\textwidth}{5.5in}    %  8.5 - 1.375 - 1.125
+\setlength{\oddsidemargin}{0.5in}
+\setlength{\evensidemargin}{0.5in}
+\setlength{\headheight}{26pt}
+\setlength{\headsep}{8pt} 
+%-----------------------------------------------------------------------------
+
+
+%[Float at the top formula]
+%\makeatletter
+%\setlength\@fptop{0\p@}
+%\makeatother
+
+%++ Other useful packages to be used when needed ----------------------------------------------------
+%\usepackage{epsfig}
+%\usepackage{amssymb}
+\usepackage{amsmath}
+%\usepackage{amsfonts}
+%\usepackage{amsthm,amscd}
+%\usepackage{amsbsy}
+%\usepackage{latexsym}
+%\usepackage{bm}
+\usepackage{ulem}
+\usepackage{url} 	%% Nicely format and linebreak URLs in the bibliography (and elsewhere).
+\usepackage{layout}
+%\usepackage{pslatex}
+\usepackage{cite}
+\usepackage{fleqn} 		% displayed formulas flush left (default is centered).
+%\usepackage{makeidx}
+%\makeindex 						% Creates index at the end of the book (with makeidx).
+\usepackage{layout} % To see the current values of these dimensions, use the layout package, 
+											% which defines a \layout command.
+%\usepackage{epstopdf}	% Automatically converts EPS files to encapsulated PDF files (using ghostscript).
+\usepackage{color}
+\usepackage{hyperref}
+\usepackage[latin1]{inputenc}
+\usepackage[T1]{fontenc}
+%\raggedbottom                         %%% do NOT increase spaces between
+                                      %%% paragraphs in order to fill always
+                                      %%% the whole page
+\usepackage{poligraf} %% Color separation
+\usepackage[letter,cam,center]{crop} %% Printing crop-marks
+\usepackage{type1cm} 	%% Use scalable, PostScript Type 1 versions of the Computer Modern fonts.
+\usepackage{courier}	%% Replace the standard Computer Modern Typewriter font LaTeX uses
+										 	%% for monospace text with the PostScript font Adobe Courier.
+%\usepackage{lscape} 	% for landscape section
+%\input tcilatex 			%% for Sci Word files
+%++------------------------------------------------------------------------------
+
+
+
+
+% [Clears Header Style on the Last Empty Odd pages]
+\makeatletter 
+\def\cleardoublepage{\clearpage\if@twoside \ifodd\c@page\else% 
+    \hbox{}% 
+    \thispagestyle{empty}%
+    \newpage% 
+    \if@twocolumn\hbox{}\newpage\fi\fi\fi} 
+\makeatother 
+
+
+\renewcommand{\thesection}{\arabic{section}.}
+\renewcommand{\thesubsection}{\thesection\arabic{subsection}.}
+\renewcommand{\thesubsubsection}{\thesubsection\arabic{subsubsection}.}
+
+
+%\def\figurename{Figure}
+%\makeatletter
+%\renewcommand{\fnum@figure}[1]{\figurename~\thefigure.}
+%\makeatother
+
+
+%\def\tablename{Table}
+%\makeatletter
+%\renewcommand{\fnum@table}[1]{\tablename~\thetable.}
+%\makeatother
+
+
+
+\title{
+%{\begin{flushleft}
+%\vskip 0.45in
+%{\normalsize\bfseries\textit{Chapter~1}}
+%\end{flushleft}
+%\vskip 0.45in
+\bfseries\scshape Formulae for the Number of Partitions of $n$ into at most $m$ parts \\(Using the Quasi-Polynomial Ansatz)}
+%}
+
+
+\author{\bfseries\itshape Andrew V. Sills* \\Department of Mathematical Sciences, 
+Georgia Southern University\\Statesboro, GA, 30458-8093
+\and \bfseries\itshape Doron Zeilberger\thanks{E-mail address: ASills@GeorgiaSouthern.edu, zeilberg@math.rutgers.edu}\\
+Department of Mathematics, Hill Center- Busch Campus, Rutgers University, \\
+110 Frelinghuysen Rd, Piscataway, NJ 08854-8019, USA}
+
+\date{\today}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+\setcounter{page}{1}
+% ------- [First Page Running Head] - place it immediately after title! ------
+\thispagestyle{fancy}
+\fancyhead{}
+%\fancyhead[L]{In: Book Title \\ 
+%Editor: Editor Name, pp. {\thepage-\pageref{lastpage-01}}} % needs \label{lastpage-01} on the last page.
+%\fancyhead[R]{ISBN 0000000000  \\
+%\copyright~2007 Nova Science Publishers, Inc.}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+%------------------------------------------------------------------------------
+
+%\vspace{2in}
+
+%\noindent \textbf{PACS} 05.45-a, 52.35.Mw, 96.50.Fm.
+%\vspace{.08in} \noindent \textbf{Keywords:} Energy of vacuum state.
+
+%% Other situations:
+\noindent \textbf{Key Words}: integer partitions
+\vspace{.08in} \noindent {\textbf AMS Subject Classification:} 05A17, 11P81.
+
+
+
+
+
+
+%\label{lastpage-01}
+\begin{abstract} 
+\end{abstract}
+\pagebreak
+
+% ------------ [Running Heads - for odd and even pages] - please insert it only on page 2!
+\pagestyle{fancy}
+\fancyhead{}
+\fancyhead[EC]{A. V. Sills and D. Zeilberger}
+\fancyhead[EL,OR]{\thepage}
+\fancyhead[OC]{Formulae for the number of partitions of $n$ into at most $m$ parts}
+\fancyfoot{}
+\renewcommand\headrulewidth{0.5pt} 
+%------------------------------------------------------------------------------
+
+
+
+
+\section{Introduction}
+Recall that a {\it partition} of a non-negative integer $n$ is a non-increasing sequence
+of positive integers $\lambda_1 \dots \lambda_m$ that sum to $n$. For example
+the integer $5$ has the following seven partitions: $\{5, 41, 32,311, 221, 2111, 11111\}$.
+The {\bf bible} on partitions is George Andrews' {\it magnum opus} \cite{A1}.
+
+We denote by $p_m(n)$ the number of partitions of $n$ into at most $m$ parts.
+By a classic theorem~\cite[p. 8, Thm. 1.4]{A1}, $p_m(n)$ also equals the number of partitions of $n$ into parts that are at most $m$.
+There is an 
+extensive literature concerning formulae for $p_m(n)$,  including contributions
+by Cayley, Sylvester, Glaisher, and Gupta.
+ {For additional references and
+historical notes,
+see} of George Andrews' 
+fascinating article~\cite[\S3]{A2} {and Gupta's \textit{Tables}~\cite[pp. i--xxxix]{G}.
+For an exhaustive history through 1920, see Dickson~\cite[Ch. 3]{D}. }
+
+ More recently, George Andrews' student, Augustine O. Munagi, developed a beautiful theory
+of so-called $q$-partial fractions~\cite{M}, {where the denominators
+in the decomposition are always
+expressions of the form $(1-q^r)^s$, rather than powers of cyclotomic polynomials as is
+the case with the ordinary partial fraction decomposition.   Accordingly, formulae for
+$p_m(n)$ derived from the $q$-partial fraction decomposition of the generating function
+are most naturally expressed in terms of binomial coefficients.} 
+
+It is well-known and easy to see that for any $m$, $p_m(n)$ is a \textcolor{red}{sum of}
+ {\it quasi-polynomial\textcolor{red}{s of periods $1,2,3,\dots,m$}}.
+A {\it quasi-polynomial of period $r$} is a function
+{$f(n)$} on the integers
+such that there exist $r$ polynomials $P_1(n), P_2(n), \dots, P_r(n)$ such that
+$f(n)=P_i(n)$ if $n \equiv i\pmod{r}$. We represent such a quasi-polynomial as
+a list $[P_1(n), \dots, P_r(n)]$.
+
+\section{The \texttt{PARTITIONS} Maple package}
+
+The purpose of this short article is to announce, and briefly describe, a Maple package,
+{\tt PARTITIONS}, that {\it completely automatically}  discovers, and then proves,
+explicit expressions (as sums of quasi-polynomials) for $p_m(n)$ for any desired $m$. So far we only bothered
+to derive the formulae for $1 \leq m \leq 60$, but one can easily go far beyond.
+
+{\bf Not only that}, we can, more generally, derive (and prove!), completely automatically, 
+expressions, as sums of quasi-polynomials,
+for the number of ways of making change for $n$ cents in a country whose coins have
+denominations of any given set of positive integers.
+
+
+{\bf Not only that}, we can,  derive (and prove!), completely automatically, 
+expressions (as sums of quasi-polynomials)
+for $D_k(n)$, the number of partitions of $n$ whose {\it Durfee square} (alias {\it H-index})
+has size $k$, for any desired, (numeric) positive integer $k$. 
+(Recall that the size of the Durfee square of a partition $\lambda_1 \dots ...\lambda_m$
+is the  largest $k$ such that $\lambda_k \geq k$.)
+
+{\bf Not only that}, we (or rather our computers (and of course yours, if it has Maple and is loaded with our package))
+can derive {\bf asymptotic expressions}, to {\it any desired order}, for both $p_m(n)$ and $D_k(n)$.
+As far we we know the formula for $D_k(n)$ is brand-new, and the previous attempts for 
+the asymptotic formula for $p_m(n)$ by humans G.J. Rieger~\cite{R} and E.M. Wright~\cite{W} (of Hardy-and-Wright fame)
+only went as far as $O(n^{-2})$ and $O(n^{-4})$ respectively. We go all the way to $O(n^{-100})$!
+(and of course can easily go far beyond).
+
+{\bf Not only that}, 
+we implement George Andrews' ingenious way (\cite[sec. 3]{A2}) to convert any quasi-polynomial to
+a polynomial expression where one is also allowed to use the integer-part function
+{$\lfloor n \rfloor$.}  This enabled our computers to find Andrews-style expressions for
+$p_m(n)$ for $1 \leq m \leq 60$.
+
+All these feats (and more!) are achieved by  the {\bf Maple package} {\tt PARTITIONS}. In order to use it,
+you must have {\tt Maple}$^{TM}$ installed on your computer. Then download the file:
+
+{\tt http://www.math.rutgers.edu/\~{}zeilberg/tokhniot/PARTITIONS}
+
+and save it as {\tt PARTITIONS}. Then go into Maple, and type:
+
+{\tt read PARTITIONS}:
+
+and follow the on-line instructions. Let's just highlight the most important
+procedures.
+
+
+{\tt AS100(m,n)}: 
+shows the {\it pre-computed} first $100$ terms of the asymptotic
+expression, in $n$, of $p_m(n)$ for {\it symbolic} $m$.
+
+{\tt ASD80(k,n)}:
+shows the {\it pre-computed} first $80$ terms of the asymptotic
+expression, in $n$, of $D_k(n)$ for {\it symbolic} $k$.
+
+{\tt BuildDBpmn(n,M)}: inputs a symbol $n$ and a {positive} integer $M$
+and outputs a list of size $M$ whose $i$-th entry is an expression for $p_i(n)$ as a sum of $i$ quasi-polynomials
+
+{\tt DiscoverAS(m,n,k)}: discovers the asymptotic expansion to order k
+of $p_m(n)$ (the number of partitions of $n$ into at most $m$ parts) for large $n$ and fixed, but {\it symbolic}, $m$.
+
+{\tt DiscoverDAS(k,n,r)}: discovers the asymptotic expansion to order $r$
+of $D_k(n)$ (the number of partitions of $n$ whose Durfee square has size $k$)
+for large $n$ and fixed, but {\it symbolic} $k$.
+
+{\tt Durfee(k,n)}: discovers (rigorously!) the quasi-polynomial expression, in $n$, for $D_k(n)$,
+for any desired positive integer $k$. It is extremely fast for small $k$, but of course gets slower as $k$ gets larger.
+
+{\tt DurfeePC(k,n)} does the same thing (much faster, of course!) using the pre-computed expressions of {\tt Durfee(k,n);}
+for $k \leq 40$.
+
+{\tt EvalQPS(L,n,n0)}: evaluates the sum of the quasi-polynomials in the variable $n$ 
+given in the list $L$  at $n=n_0$.
+
+{\tt pmn(m,n)}: discovers (rigorously!) the quasi-polynomial expression, in $n$, for $p_m(n)$,
+for any desired positive integer $m$. It is extremely fast for small $m$, but of course gets slower as $m$ gets larger.
+
+
+{\tt pmnPC(m,n)}: does the same thing (much faster, of course!) using the pre-computed expressions of {\tt pmn(m,n);}
+for $m \leq 60$.
+
+
+{\tt pmnAndrews(m,n)}: discovers (rigorously!) the Andrews-style expression, in $n$, for $p_m(n)$
+for any desired positive integer $m$. Instead of using quasi-polynomials explicitly (that some humans
+find awkward), it uses the integer-part function {$\lfloor n \rfloor$}, denoted by {\tt trunc(n)} in Maple.
+
+{\tt pn(n)}:  the number of partitions of $n$, $p(n)$, using Euler's recurrence. It is useful for checking,
+since $p_n(n)=p(n)$.
+
+{\tt pSn(S,n,K)}: the more general problem where the parts are drawn from the list $S$ of positive integers.
+It outputs an explicit expression, as a sum of quasi-polynomials,
+for $p_S(n)$, the number of integer partitions of $n$ whose parts are drawn from the finite list of 
+positive integers $S$. $K$ is a guessing parameter, that should be made higher if the procedure returns {\tt FAIL}.
+
+{\tt pmnNum(m,n0)}: like {\tt pmn(m,n);} but for both {\it numeric} $m$ and $n0$. The output is a number.
+For $m \leq 60$ it is extremely fast, since it uses the {\it pre-computed} values of $p_m(n)$ gotten from
+{\tt pmnPC(m,n);}. For example to get the number of integer partitions of a googol ($10^{100}$) into at most
+$60$ parts, you would get, in $0.02$ seconds, the $5783$-digit integer, by simply typing 
+
+{\tt pmnNum(60,10**100);} \quad .
+
+One of us (DZ) posed this is a $100$-dollar challenge to the users of the very useful {\tt Mathoverflow} forum.
+This was taken-up, successfully,
+by user {\it joro}\cite{J}, whose computer did it correctly in about $2$ hours, using {\tt PARI}.
+User {\tt joro} generously suggested that instead of sending him a check, DZ should donate it
+in {\tt joro}'s honor, to a charity of DZ's choice, and the latter decided on the Wikipedia Foundation.
+
+{\bf Sample input and output} can be gotten from the ``front'' of this article:
+\hfill\break
+{\tt http://www.math.rutgers.edu/\~{}zeilberg/mamarim/mamarimhtml/pmn.html } \quad .
+
+
+\section{Methodology: Rigorous Guessing}
+
+{The idea of deriving formulae for $p_m(n)$ and
+$p_S(n)$ with the aid of the partial fraction decomposition of the generating function dates} back {at least} to Cayley {\cite{C}}.  
+We ask Maple to convert the generating function
+\[ {\sum_{n\geq 0} p_m(n) q^n = \frac{1}{(1-q)(1-q^2) \cdots (1-q^m)}}\]
+or in the case of $p_S(n)${, where $S=\{ s_1, s_2, \dots,s_j\}$,}
+ \[ {\sum_{n=0}^\infty p_S(n)q^n = \frac{1}{(1-q^{s_1})(1-q^{s_2}) \cdots (1-q^{s_j})} }\]
+into {partial fractions}.
+Then for each piece, Maple finds the first few terms of the Maclaurin expansion, and then fits
+the data with an appropriate quasi-polynomial using {\it undetermined} coefficients. 
+The output is the sum of these quasi-polynomials.
+See the source-code for more details.
+
+\textcolor{red}{
+For example, let us consider the case $m=4$.  We have Maple calculate that
+\begin{multline} \sum_{n\geq 0} p_4(n) q^n = \frac{1}{(1-q)(1-q^2)(1-q^3)(1-q^4)}
+\\= \frac{17/72}{1-q} + \frac{59/288}{(1-q)^2} + \frac{1/8}{(1-q)^3} + \frac{1/24}{(1-q)^4}
++ \frac{1/8}{1+q} + \frac{1/32}{(1+q)^2} + \frac{(1+q)/9}{1+q+q^2} \label{pfd}
+\end{multline}
+At this point we could, as Cayley did, expand each term as a series in $q$, collect like terms,
+and then the coefficient of $q^n$ will be a formula for $p_4(n)$, but why bother?
+From Sylvester and Glaisher, we know that 
+   \[ p_4(n) = \sum_{j=1}^4 W_j(n), \] where
+ each $W_j(n)$ is a quasi-polynomial $[P_{j1}(n), P_{j2}(n), \dots, P_{jj}(n)]$ of period $j$.
+Further, $W_j(n)$ is of degree $\lfloor \frac{m-j}{j} \rfloor$, and arises from those terms of~\eqref{pfd} with denominator
+a power of the $j$-th cyclotomic polynomial.  
+Instead, let us allow Maple to guess the correct quasi-polynomials:
+  We know \textit{a priori} that $W_1(n)$ is of the form $[ a_0 + a_1 n + a_2 n^2 + a_3 n^3]$
+and let Maple calculate the (beginning of the) Maclaurin series for the terms of~\eqref{pfd} that
+contribute to $W_1(n)$:
+  \[  \frac{17/72}{1-q} + \frac{59/288}{(1-q)^2} + \frac{1/8}{(1-q)^3} + \frac{1/24}{(1-q)^4}
+   = \frac{175}{288} + \frac{19}{16}q + \frac{581}{288} q^2 + \frac{113}{36}q^3 + O(q^4).\]
+  Thus,
+  \[ \left[ {\begin{array}{cccc} 1 & 0 & 0 & 0 \\
+                                                  1^0 & 1^1 & 1^2 & 1^3 \\
+                                                  2^0 & 2^1 & 2^2  & 2^3 \\
+                                                   3^0 & 3^1 & 3^2 & 3^3  \end{array}}\right]
+   \left[ \begin{array}{c} a_0 \\ a_1 \\ a_2 \\a_3 \end{array} \right] =
+   \left[ \begin{array}{c} {175}/{288} \\ {19}/{16} \\ {581}/{288} \\ {113}/{36} \end{array}\right],                                               
+  \] 
+ which immediately implies that 
+ \[ W_1(n) = \left[\frac{1}{144} n^3 + \frac{5}{48} n^2 + \frac{15}{32} n + \frac{175}{288}\right]. \]
+  Similarly, for $W_2(n)$, which must be of the form
+  \[ [a_1 + a_3 n, a_0 + a_2 n  ] , \] we find
+  \[ \frac{1/8}{1+q} + \frac{1/32}{(1+q)^2} = \frac{5}{32} - \frac{3}{16}q + \frac{7}{32}q^2 - \frac{1}{4} q^3 + O(q^4),\]
+  so that
+  \[ \left[ \begin{array}{cc} 1 & 0 \\ 1 & 2 \end{array} \right] 
+     \left[ \begin{array}{c} a_0 \\ a_2 \end{array}  \right] 
+    =\left[ \begin{array}{c}  5/32 \\ 7/32  \end{array}  \right]
+  \]
+ and
+  \[ \left[ \begin{array}{cc} 1 & 1 \\ 1 & 3 \end{array} \right] 
+     \left[ \begin{array}{c} a_1 \\ a_3 \end{array}  \right] 
+    =\left[ \begin{array}{c}  -3/16 \\ -1/4  \end{array}  \right],
+  \] and thus
+  \[ W_2(n) = \left[ -\frac{5}{32} - \frac{n}{32} ,  \frac{5}{32} + \frac{n}{32} \right] . \]
+  Analogous reasoning yields $W_3(n)=\left[ 0, -\frac19,\frac19\right]$ and 
+  $W_4(n)=\left[ 0,-\frac 18,0,\frac18 \right]$.
+}
+
+\textcolor{red}{
+{\section{Comparison with the Hardy-Ramanujan-Rademacher Formula}}
+}
+%{\bf References}
+\begin{thebibliography}{10}
+
+\bibitem{A1} George Andrews, {\it The Theory of Partitions}, Addison-Welsley, 1976. Reprinted
+by Cambridge University Press, 1984. First paperback edition, 1998.
+
+\bibitem{A2} George Andrews, {\it Partitions: at the interface of $q$-series and modular forms}, Ramanujan J. {\bf 7} (2003), 384-400.
+
+\bibitem{C} A. Cayley, {\it Researches on the partition of numbers}, Phil. Trans. Royal Soc. of London, {\bf 146} (1856), 127--140.
+
+\bibitem{D} L. E. Dickson, {\it History of the Theory of Numbers, vol. 2: Diophantine Analysis},
+Carnegie Institute, Washington, 1920.  Reissued by AMS Chelsea and Dover.
+
+\bibitem{J} ``{\tt joro}'', answer to Doron Zeilberger's $100$-dollar challenge,
+\hfill\break
+{\tt http://mathoverflow.net/questions/71092/how-many-integer-partitions-of-a-googol-10100-into-at-most-60-parts}
+
+\bibitem{G} Hansraj Gupta, {\it Tables of Partitions}, Royal Society Mathematical Tables, vol. 4,
+Cambridge University Press, 1958.
+
+\bibitem{M} Augustine O. Munagi, {\it Computation of q-partial fractions}, INTEGERS {\bf 7} (2007) \#A25.
+
+\bibitem{R} G.J. Rieger, {\it \"Uber Partitionen}, Math. Annalen {\bf 138} (1959), 356-362.
+
+\bibitem{W} E.M. Wright, {\it Partitions into $k$ parts}, Math. Annalen {\bf 142} (1961), 311-316.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,127 @@
+FALL 2016
+
+Date: Wednesday, September 7
+
+Time: 1:25-2:15
+
+Location: MP 3316
+
+Title: Minimal mass-energy dynamics for Solitons arising in Mathematical Physics 
+Speaker: Shijun Zheng, Georgia Southern University
+
+Abstract: It has been over decades for the study of dispersive evolutionary 
+models ranging from water waves to quantum particles and gases,
+where is applied the theory of Bose-Einstein statistics, Femi-Dirac statistics 
+or Maxwell-Boltzmann statistics.
+
+However the mathematical understanding of large time asymptotic behaviors of 
+those nonlinear waves are rather poor. 
+
+We present an overview of recent progress on the rigorous description of such 
+behaviors in term of long time existence and blowup, regularity as well as the 
+solitary waves. This reveals an integral portion of the grand conjecture, 
+the so-called Soliton Resolution Conjecture. 
+
+In particular, numerical results are presented for the excited states for 
+Gross-Pitaevskii equation (NLSE) with rotation.
+
+The initial data is taken to be the ground state, Gaussian or Thomas-Femi 2 
+in the observation.
+
+
+==============================================================================
+SPRING 2016
+
+Date: Friday, April 29
+
+Time: 2:30-3:20 PM
+
+Location: MP 2028
+
+Speaker: Alex Stokolos, Georgia Southern University
+
+Title: Stability in discrete autonomous dynamical systems
+
+Abstract: In this talk I will demonstrate how the standard college mathematics can do a great job in study of important problems in dynamical systems theory.
+ 
+***********************************************
+
+Date: Monday, April 18, 2016
+
+Time: 4:00-4:50 PM
+
+Location: MP 2028
+
+Speaker: Matthew Just, Georgia Southern University
+
+Title:  Numerical Estimates to Laplace's Equation Using Absorbing Markov Chains
+
+Abstract:
+
+Markov chains are used in a multitude of fields to model processes 
+that are either stochastic 
+by nature (such as the interaction of human or animal populations), 
+or deterministic systems with an incalculable number of constituents 
+in which a probabilistic interpretation of the system is more practical (
+such as the behavior of fluids). By using an absorbing Markov chain model, 
+solutions to Laplace's equation for a potential field subject to Dirichlet 
+conditions may be numerically estimated at a set of transient nodes by 
+simultaneously calculating the transition probabilities of transitions 
+from these free nodes to a set of absorbing nodes for which the potential 
+is known. A program is written in R to construct high-order numerical 
+estimations of an analytically solvable system from Electrostatics and 
+results are compared to test the accuracy of the absorbing Markov chain 
+model. The technique is then applied to a system with no analytic solutions 
+to demonstrate a practical application.
+**********************************************************************
+
+Date: Friday, April 8, 2016
+
+Time: 2:30-3:20 PM
+
+Location: MP 2028
+
+Speaker: Mark Edwards, Fuller E. Callaway Professor of Physics
+
+Title: Variational approximations of solutions of the nonlinear Schroedinger equation
+
+Abstract:
+I will talk about some of the problems we are solving that required solutions of the nonlinear Schroedinger equation with the cubic nonlinearity which is called the Gross-Pitaevskii equation (GPE) in our literature.  I will describe the so-called Lagrangian Variational Method and give some examples where we have used it to find solutions of the GPe non possible on the computer.
+
+
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * 
+
+Date: Monday, March 28, 2016
+
+Time: 4:00 PM
+
+Location: MP 2028
+
+Title: Identities of Rogers-Ramanujan Type
+
+Speaker: Andrew Sills, Georgia Southern University
+
+Abstract: Rodney Baxter (Australian National University) won the Boltzmann Medal in 1980 and the Lars Onsager Prize in 2006 "for his original and groundbreaking contributions to the field of exactly solved models in statistical mechanics, which continue to inspire profound developments in statistical physics and related fields."
+
+   Central to the mathematics involved in Baxter's solution to the hard-hexagon model are the Rogers-Ramanujan identities and identities of similar type.   I shall discuss the introductory aspects of these identities and their precursors in the work of Euler.
+
+
+
+* * * * * * * * * * * * * * * * * * * * * * * * * * *
+
+Friday, March 11, 2:30-3:20
+
+Maxim Durach, Physics Dept., Georgia Southern
+
+
+* * * * * * * * * * * * * * * * * * * * * * * * * * * *
+
+Monday, February 29, 4-4:50 
+
+Shijun Zheng, Math, Georgia Southern
+
+* * * * * * * * * * * * * * * * * * * * * * * * * * * *
+
+
+
+

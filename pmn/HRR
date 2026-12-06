@@ -1,0 +1,78 @@
+## HRR(n,T) returns (for numeric n) the floating point approximation of
+## the sum of the first T terms of the Hardy-Ramanujan-Rademacher formula
+## for p(n).
+HRR := proc (n, T) local k, x; 
+Re(evalf(add(sqrt(k)*kloosterman(k, n)*
+  subs(x = n, diff(sinh(Pi*sqrt(2/3)*lambda(x)/k)/lambda(x), x))/(Pi*sqrt(2)), 
+  k = 1 .. T))) 
+end proc:
+
+## HRRterms is like HRR, but returns the individual terms rather than the
+## sum.
+HRRterms := proc (n, T) local k, x, terms; 
+terms := [seq(sqrt(k)*kloosterman(k, n)*
+  subs(x = n, diff(sinh(Pi*sqrt(2/3)*lambda(x)/k)/lambda(x), x))/(Pi*sqrt(2)), 
+  k = 1 .. T)]; 
+terms := evalf(terms); 
+[seq(Re(op(k, terms)), k = 1 .. T)] 
+end proc:
+
+lambda := proc (n) sqrt(n-1/24) end proc:
+
+kloosterman := proc (k, n) local h; 
+add(omega(h, k)*exp(-(2*I)*Pi*h*n/k)*floor(1/gcd(h, k)), h = 0 .. k-1) 
+end proc:
+
+omega := proc (h, k) exp(I*Pi*dedekindsum(h, k)) end proc:
+
+dedekindsum := proc (h, k) local mu; 
+add((mu/k-floor(mu/k)-1/2)*(h*mu/k-floor(h*mu/k)-1/2), mu = 1 .. k-1) 
+end proc:
+
+## For numeric n, QPtrunc(n,T) returns the evaluation of the sum of the 
+## T quasipolynomials that contribute to the formula pmn(n,n).
+QPtrunc := proc (n, T) local resclasses, rcm, qpf, N, i; 
+if n < T then RETURN(`\`too many terms'`) fi;
+qpf := pmnPC(n, N); 
+resclasses := [seq(`mod`(n, i), i = 1 .. T)];
+# To be consistent with the paper, we need residue classes starting at 1,
+# rather than at 0 
+rcm := []; 
+for i to T do 
+  if op(i, resclasses) = 0 then rcm := [op(rcm), i] 
+    else rcm := [op(rcm), op(i, resclasses)] end if 
+od: 
+evalf(add(subs(N = n, op(rcm[i], op(i, qpf))), i = 1 .. T)) 
+end proc:
+
+## HRRerror(n,tolerance) finds the min number of terms of the HRR
+## series to approximate p(n) to within tolerance of the correct
+## value.  Output includes the original n, p(n), the error, and
+## the number of terms to achieve err. 
+HRRerror := proc (n, tolerance) local j, est, err, actual; 
+j := 0; 
+err := 10000000;
+actual:= combinat:-numbpart(n);  
+while tolerance < abs(err) do 
+  j := j+1; 
+  est := HRR(n, j); 
+  err := est-actual 
+od; 
+RETURN([n, actual, err, j]) 
+end proc:
+
+
+### QPtruncerror: similar to HRRerror, but uses the quasipolynomial
+### representation instead of the HRR formula
+QPtruncerror := proc (n, tolerance) 
+local j, est, err, actual; 
+j := 0; err := 10000000; 
+actual := combinat:-numbpart(n);
+while tolerance < abs(err) do j := j+1; 
+  est := QPtrunc(n, j); 
+  err := est-actual 
+od; 
+RETURN([n, actual, err, j]) 
+end proc:
+
+
