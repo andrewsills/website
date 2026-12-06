@@ -1,0 +1,71 @@
+\documentclass[10pt]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage{amssymb}
+
+\setlength{\textwidth}{6.3in}
+\setlength{\textheight}{8.5in}
+\setlength{\topmargin}{0pt}
+\setlength{\headsep}{12pt}
+\setlength{\headheight}{0pt}
+\setlength{\oddsidemargin}{0pt}
+\setlength{\evensidemargin}{0pt}
+
+\title{Calc 2: skills required for integration}
+
+
+\begin{document}
+\maketitle
+
+\section{Pre-requisite knowledge used extensively in Calc 2}
+\subsection{Algebra}
+All standard high-school algebraic techniques including factorization of polynomials,
+completion of the square, solution of (systems of) linear equations, conversion of
+powers and roots and their reciprocals into fractional exponents, long division of
+polynomials.
+
+\subsection{Trigonometry}
+\begin{itemize}
+  \item The definitions of all six trig functions and their inverses.
+ \item A variety of trigonometric identities, including
+ \[ \tan\theta = \frac{\sin\theta}{\cos\theta}, \qquad \sec\theta = \frac{1}{\cos\theta},
+\quad \mbox{etc.;} \]
+\[ \sin^2 \theta + \cos^2 \theta = 1,\quad\mbox{and its two companions}; \]
+\[ \sin 2\theta = 2 \sin\theta \cos\theta ; \]
+\[ \cos 2\theta = \cos^2\theta - \sin^2\theta = 2\cos^2 \theta - 1 = 1 - 2\sin^2\theta; \]
+\[ \sin^2\theta = \frac{1-\cos 2\theta}{2}, \quad\mbox{and} 
+\cos^2\theta = \frac{1+\cos 2\theta}{2}.  \]
+\end{itemize}
+
+\subsection{Calculus 1}
+\begin{enumerate}
+\item All the differentiation theorems, including sum rule, constant multiple rule,
+product rule, quotient rule, chain rule;
+\item the derivatives of the elementary functions including power functions,
+ all six trig functions
+and their inverses, logarithmic functions, and exponential functions;
+\item integration of functions that arise as the derivatives of the elementary
+functions mentioned in (2);
+\item integration of functions that can be simplified via a ``$u$-substitution.''
+\end{enumerate}
+
+\section{Integration techniques introduced in this course}
+\begin{itemize}
+  \item Integration by parts: $\displaystyle{\int u \ dv = uv - \int v \ du}$;
+  \item trigonometric substitution:
+    \begin{itemize}
+      \item replace $\sqrt{u^2 + a^2} = a \tan\theta$;
+      \item replace $\sqrt{u^2 - a^2} = a\sec\theta$;
+      \item replace $\sqrt{a^2 - u^2} = a\sin\theta$;
+    \end{itemize}
+  \item partial fractions;%:\\
+ % To integrate a rational function $f(x) / g(x)$, where $p(x)$ and $q(x)$ are 
+%nonzero polynomials, first note the degrees of $p$ and $q$.  If $\deg p(x) \geq 
+%\deg q(x)$, first perform polynomial long division and rewrite $f(x)/g(x)$ as
+%\[ Q(x) + \frac{R(x)}{g(x)}, \] where $Q(x)$ is the quotient and $R(x)$ is the
+%remainder.  If $\deg p(x) < \deg q(x)$, then $Q(x) = 0$, $R(x) = f(x)$.
+\item know which technique might be applicable to a given integral.
+\end{itemize}
+ 
+\end{document}

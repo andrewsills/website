@@ -1,0 +1,56 @@
+
+Date 
+assigned  Problems
+--------  ------------------------------------------------------------
+Aug 13    1.1: 1, 5, 9, 13, 17, 21, 25, 29, 33, 37, 41, 45, 55, 57 
+Aug 20    2.2: 1, 5, 9, 11, 13, 17, 23, 41, 45
+          2.3: 1, 5, 9, 13, 17, 21, 23
+          2.4: 1, 5, 9, 13, 17, 21, 29 
+Aug 27    3.1: 1, 5, 9, 11, 19, 21, 26, 27
+          3.2: 1, 3, 7, 11
+          3.3: 1, 3, 5, 7, 9
+Sep 05    2.5: 1, 5, 9, 11, 15, 19, 23, 31, 33
+Sep 10    2.6: 1, 6, 7, 9
+Sep 17    4.2: 5-15 odd, 21, 25, 27
+Sep 19    4.4: 1, 3, 5, 7, 21
+Sep 28    4.5: 17, 19, 21, 25, 27, 29, 37
+Oct 3     4.6: 1, 3, 11, 12, 13, 23, 24
+Oct 8     4.7: 1, 5, 9, 21, 25, 27
+Oct 15    4.8: 1, 5, 7, 15
+Oct 17    Find the values of Gamma(5), Gamma(7/2), Gamma(-1/2).
+Oct 19    
+Note the following Maclaurin series:
+           ---     n   2n+1
+           \   (-1)   x
+arctan x = /   -------------,   |x| ≤ 1 ; 
+           ---    2n+1
+           n≥0
+
+
+          ---     n 
+ln(1-x) = \      x 
+          /    ------,    |x| < 1  ; 
+          ---    n
+          n≥1
+
+
+         ---      n  2n+1
+sin(x) = \    (-1)  x
+         /    -------------,  for any real x.
+         ---   (2n+1)!
+         n≥0
+
+Show that each of these Macularin series is hypergeomtric by calculating the
+term ratio and noting that it is a power of x times a rational funciton of
+the summation variable n.
+
+
+
+Nov 2  6.2: 1 - 13 odd, plus problems sent via email
+Nov 5  6.2: 15-25 odd
+
+Nov 14 6.4: 1, 3, 7, 11, 13, 15, 25   
+Nov 16 6.4: 5, 9, 23, 29, 33
+ 
+ 
+
