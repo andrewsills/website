@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rogers&ndash;Ramanujan&ndash;Slater Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript" 
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+</head>
+<body>
+
+<p>
+<b> 
+<a href="IPS.html">Infinite Product Signature</a>
+</b> 6:210120<br>
+
+<a href="SN.html">Slater Number</a> S.6 (corrected)
+
+</p>
+<p> 
+<b>Product forms</b>
+$$ \Pi(q):=\frac{(-q,-q^2,q^3;q^3)_\infty}{(q;q)_\infty} 
+= \prod_{n=0}^\infty \frac{1}{(1-q^{6n+1})^2 (1-q^{6n+2})
+(1-q^{6n+4}) (1-q^{6n+5})^2 } 
+= \frac{f(q,q^2)}{f(-q)} = \frac{\varphi(-q^3)}{\varphi(-q)}
+= \frac{ \eta(2\tau) \eta^2(3\tau) }{ \eta^2(\tau) \eta(6\tau) } 
+.$$
+
+</p>
+<p>
+<b>Series forms</b>
+$$ \Sigma_1(q):= 
+\sum_{n=0}^\infty \frac{q^{n^2} (-1;q)_n}{(q;q)_n (q;q^2)_n}$$
+$$ = \Sigma_2(q):= 
+\sum_{n=0}^\infty \frac{q^{n^2}(-q;q)_n}{(q;q)_n (q;q^2)_{n+1}}
+=: \sum_{n=0}^\infty b(n) q^n $$ 
+$$ = 1+2 q+4 q^2+6 q^3+10 q^4+16 q^5+24 q^6+36 q^7+52 q^8+74 q^9+104 q^{10}+144 q^{11}+198
+   q^{12}+268 q^{13}+360 q^{14}+480 q^{15}+634 q^{16}+832 q^{17}+1084 q^{18}+1404
+   q^{19}+1808 q^{20}+2316 q^{21}+2952 q^{22}+3744 q^{23}+4728 q^{24}+5946 q^{25}+7448
+   q^{26}+9294 q^{27}+11556 q^{28}+14320 q^{29}+17688 q^{30}+21780 q^{31}+26740
+   q^{32}+32736 q^{33}+39968 q^{34}+48672 q^{35}+59122 q^{36}+71644 q^{37}+86616
+   q^{38}+104484 q^{39}+125768 q^{40}+151072 q^{41}+181104 q^{42}+216684 q^{43}+258768
+   q^{44}+308464 q^{45}+367056 q^{46}+436032 q^{47}+517110 q^{48}+612278 q^{49}+723828
+   q^{50}+854400 q^{51}+1007036 q^{52}+1185232 q^{53}+1393008 q^{54}+1634976
+   q^{55}+1916424 q^{56}+2243412 q^{57}+2622872 q^{58}+3062736 q^{59}+3572064
+   q^{60}+4161196 q^{61}+4841928 q^{62}+5627700 q^{63}+6533818 q^{64}+7577696
+   q^{65}+8779128 q^{66}+10160604 q^{67}+11747648 q^{68}+13569216 q^{69}+15658128
+   q^{70}+18051552 q^{71}+20791564 q^{72}+23925748 q^{73}+27507896 q^{74}+31598766
+   q^{75}+36266940 q^{76}+41589792 q^{77}+47654544 q^{78}+54559476 q^{79}+62415248
+   q^{80}+71346386 q^{81}+81492944 q^{82}+93012336 q^{83}+106081404 q^{84}+120898688
+   q^{85}+137686968 q^{86}+156696096 q^{87}+178206120 q^{88}+202530784
+   q^{89}+O\left(q^{90}\right)
+$$
+</p>
+
+<p><b>Identity</b> $\Sigma_1(q) = \Pi(q)$ is due to Ramanujan in his lost
+notebook (Andrews and Berndt 2009, p. 85, Entry 4.2.8).  
+The first attempted
+published proof is
+due to Slater, although the statement of the identity 
+(Slater 1952, p. 152, Eq. (6))
+and the associated Bailey pair used in the proof 
+(Slater 1951, p. 468, 2nd table, 1st entry, i.e. <a href="BP-H1c.html">H(1)
+</a>,  
+<a href="BP-TableH.html">cf. Table H</a>) both contain misprints.
+Identity $\Sigma_2(q) = \Pi(q)$ is due to Ramanujan in his lost 
+notebook (Andrews and Berndt 2009, p. 86, Entry 4.2.9).
+</p>
+
+<p><b>Bailey pair proofs</b> <br>
+For $\Sigma_1(q) = \Pi(q)$, insert 
+<a href="BaileyPairDef.html">Bailey pair</a> 
+<a href="BP-H1c.html">H(1) (corrected)</a>
+into the
+<a href="pBL.html">p-Bailey lemma</a> and apply the
+<a href="JTP.html">triple product identity</a>.
+<br><br>
+For $\Sigma_2(q) = \Pi(q)$, insert
+<a href="BaileyPairDef.html">Bailey pair</a>
+$\Big(\alpha_n(q,q), \beta_n(q,q)\Big)$ into the
+<a href="op2BL.html">second op-Bailey lemma</a>, where
+$\alpha_0(q,q) = -\alpha_2(q,q) = 1$, 
+\[ \alpha_{4r}(q,q) =  q^{4r^2-2r} \mbox{for $r>0$}, \] 
+\[ \alpha_{4r+1}(q,q) = -q^{4r^2 + 6r + 2}, \]
+\[ \alpha_{4r+2}(q,q) = -q^{4r^2 - 2r} \mbox{ for $r>0$}, \]
+\[ \alpha_{4r-1}(q,q) = q^{4r^2 + 2r} \mbox{ for $r>0$}, \]
+ and
+\[ \beta_n(q,q) = \frac{q^{n(n-1)/2}}{(q;q)_n (q^3;q^2)_n} . \]
+</p>
+<p>
+<b> Asymptotic formula for coefficient of $q^n$ </b>
+<br>
+ $$b(n) \sim \frac{1}{2^{5/4} 3^{3/4} n^{3/4}}
+\exp \left( \pi \sqrt{  \frac{2n}{3}} \right) $$ as $n\to\infty$. 
+</p>
+
+<p><b>Combinatorial interpretations of $b(n)$</b>
+<ul>
+  <li>the number of overpartitions of $n$ where no part (ordinary or
+overlined) is a multiple of $3$.</li> 
+</li>
+</ul>
+More available at <b>OEIS</b>
+<a href="https://oeis.org/A098151">A098151</a> 
+</p>
+
+
+<p>
+<b>References</b>
+<ul>
+ <li> G. E. Andrews and B. C. Berndt, <i>Ramanujan's Lost Notebook, Part II,</i>
+Springer, 2009. </li>
+<li> L. J. Slater, A new proof of Rogers's transformations of infinite series,
+Proc. London Math. Soc. (2) 53 (1951) 460&ndash;475
+<a href="https://doi.org/10.1112/plms/s2-53.6.460">DOI</a>
+</li> 
+
+<li> L. J. Slater, Further identities of the Rogers&ndash;Ramanujan type,
+Proc. London Math. Soc. (2) 54 (1952) 147&ndash;167
+<a href="https://doi.org/10.1112/plms/s2-54.2.147">DOI</a> 
+</li>
+</ul>
+</p>
+</body>
+</html>
+
+

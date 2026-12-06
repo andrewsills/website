@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Rogers&ndash;Ramanujan&ndash;Slater Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript" 
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+</head>
+<body>
+
+A <i>partition</i> of $n$ is a representation of $n$ as a sum of positive
+integers where the order of summands is not taken into account.  Each
+summand is called a <i>part</i> of the partition.  
+Usually, a convention is adopted wherein the parts are written in 
+weakly decreasing (or sometimes weakly increasing) order.  For example,
+the five partitions of $4$ are $4, 3+1, 2+2, 2+1+1, 1+1+1+1$.
+To emphasize that the parts are to be kept separate from each other the
+five partitions of $4$ are often written as $(4), (3,1), (2,2), (2,1,1),
+(1,1,1,1)$, or, if there is no chance of confusion, as $4, 31, 22, 211, 1111$,
+or employing superscripts to indicate repetitions: $4, 3\ 1, 2^2, 2\ 1^2, 1^4$.
+
+<br><br>
+The number of parts in a partition $\lambda$ is called the <i>length</i>,
+and may be denoted $\ell(\lambda)$.
+The <i>size</i> or <i>weight</i> of a partition $\lambda$,
+denoted $|\lambda|$, is the sum of the parts,
+i.e. the number being partitioned.
+<br><br>
+The number of times $i$ appears as a part in the partition $\lambda$
+is the <i>multiplicity</i> of $i$ in $\lambda$ and may be denoted
+$m_i(\lambda)$ (or simply $m_i$ if there is no chance of confusion).  
+The multiplicity-superscript representation of a partition
+is \[ \lambda = \langle 1^{m_1} 2^{m_2} 3^{m_3} \cdots \rangle, \]
+where $m_i$ is often omitted if $m_i=1$ and $i^{m_i}$ is omitted if
+$m_i = 0$. 
+
+<br>
+Notice that the sequence of multiplicities $( m_1, m_2, m_3, \dots )$
+completely determines the partition $\lambda$, with 
+\[ \ell(\lambda) = \sum_{i\geq 0} m_i \] and
+\[ |\lambda| = \sum_{i\geq 0} i m_i. \]
+In fact Fine (1988) <i>defines</i> partitions by their 
+corresponding multiplicity 
+sequences.
+<br>
+<br>
+<b>References</b>
+<ul>
+  <li> G. E. Andrews, <i>The Theory of Partitions</i>, Addison&ndash;Wesley,
+1976, Reissued Cambridge, 1998.</li>
+  <li> G. E. Andrews and K. Eriksson, <i>Integer Partitions</i>,
+Cambridge University Press, 2004</li>
+  <li> N. J. Fine, <i>Basic Hypergeometric Series and Applications</i>
+   Mathematical Surveys and Monographs, Vol. 27, Amer. Math. Soc., 1988.
+</li>
+</ul>
+
+</body>

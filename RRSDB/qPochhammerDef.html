@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Rogers&ndash;Ramanujan&ndash;Slater Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript" 
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+</head>
+<body>
+
+<b>Rising $q$ factorial, $q$-shifted factorial, $q$-Pochhammer symbol
+notation</b><br><br>
+For positive integers $n$,
+$$(a;q)_n := \prod_{k=0}^{n-1} (1-aq^k)$$ and
+\[ (a;q)_{-n} = \prod_{k=1}^n \frac{1}{1-aq^{-k}} 
+= \frac{(-1)^n q^{n(n+1)/2}}{a^n (q/a;q)_n}. \]
+<br>
+\[ (a;q)_0 := 1. \] <br>
+For $|q|<1$,
+$$(a;q)_\infty := \prod_{k=0}^\infty (1-aq^k).$$
+<br>
+For real $n$,
+$$(a;q)_n := \frac{(a;q)_\infty}{(aq^n;q)_\infty}.$$<br>
+
+For positive integer $r$ and $n \in \mathbb{Z} \cup \{ \infty \}$,
+$$(a_1, a_2, a_3, \dots, a_r; q)_n := \prod_{k=1}^r (a_k;q)_n.$$ 
+</body>

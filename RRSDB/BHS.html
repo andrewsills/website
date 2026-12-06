@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Rogers&ndash;Ramanujan&ndash;Slater Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript" 
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+</head>
+
+<body>
+
+<b></b>
+A <i>basic hypergeometric series</i> with base $q$ is (or <i>$q$-hypergeometric series</i>)
+ given by
+\[  { {}_{r}\phi_{s}
+    \left[ \genfrac{}{}{0pt}{}{a_1, a_2, \dots, a_r}
+{b_1, b_2, \dots, b_s} ; {q},{z} \right]}
+= \sum_{k=0}^\infty \frac{(a_1, a_2, \dots, a_r; q)_k }{(q;q)_k (b_1, b_2, \dots, b_s;q)_k}
+z^k \left( (-1)^k q^{k(k-1)/2} \right)^{1+s-r}, \]
+where $r$ and $s$ are nonnegative integers.
+<br>
+
+A basic hypergeometric series is <i>balanced</i> (or <i>Saalsch&uuml;tzian</i> in the older
+literature) if $r = s+1$ and $a_1 a_2 \cdots a_{s+1} = q b_1 b_2\cdots b_s$. <br>
+A basic hypergeometric series is <i>well-poised</i> if $r = s+1$ and there exists a
+permutation of the numerator parameters so that $a_1 q = a_2 b_1 = \cdots = a_{s+1} b_s$.
+If, in addition, $a_2 = -a_3 = q\sqrt{a}$, then it is called <i>very well-poised</i>. 
+<br>
+<b>References</b><br>
+<ul>
+<li> W.N. Bailey, Generalized Hypergeometric Series, Cambridge 
+Tracts in Mathematics and Mathematical Physics, No.32, 
+Cambridge University Press, Cambridge, 1935.
+</li>
+<li>
+G. Gasper and M. Rahman, Basic hypergeometric series (2nd ed.), 
+Encyclopedia of Mathematics and its Applications, vol. 96, 
+Cambridge University Press, ISBN 978-0-521-83357-8, MR 2128719, 2004.
+</li>
+<li>
+Lucy Joan Slater, Generalized Hypergeometric Functions, Cambridge 
+University Press, Cambridge, 1966.
+</li>
+</ul>
+
+
+
+
+</body>

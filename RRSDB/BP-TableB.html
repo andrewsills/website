@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Rogers&ndash;Ramanujan&ndash;Slater Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript" 
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+
+<b>The Rogers&ndash;Slater Bailey pairs: Table B</b>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<br>
+Let $b = q^{-n}$ and $e=a$ in <a href="6-psi-6-sum.html">Bailey's 
+${}_6\psi_6$-sum. </a>
+
+ <br><br>
+Then
+\[ \sum_{r=0}^n \frac{(1-aq^{2r})(-1)^r q^{r(r+1)/2} (a,c,d;q)_r a^r}
+{(1-a)(aq;q)_{n+r} (q;q)_{n-r} (q, aq/c, aq/d; q)_r c^r d^r}
+= \frac{(\frac{aq}{cd};q)_n}{ (q, aq/c, aq/d; q)_n}. 
+\]
+<br>
+
+<center>
+<table border="1">
+  <thead>
+    <tr>
+      <th>Label</th>
+      <th>$a$</th>
+      <th>$c$</th>
+      <th>$d$</th>
+      <th>$\beta_n$</th>
+      <th>$\alpha_r$</th>
+      <th>B.P.<br>rel. to</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>B(1)</td>
+      <td>$q$</td>
+      <td>$\infty$</td>
+      <td>$\infty$</td>
+      <td>$1/(q;q)_n$</td>
+      <td>$(-1)^r q^{3r^2/2} (q^{r/2} + q^{-r/2})$</td>
+      <td>$1$</td>
+    </tr>
+    <tr>
+      <td>B(2)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>$q^n/(q;q)_n$</td>
+      <td>$(-1)^r q^{3r^2/2} (q^{3r/2} + q^{-3r/2})$</td>
+      <td>$1$</td>
+    </tr>
+    <tr>
+      <td>B(3)</td> 
+      <td>$q$</td>
+      <td>$\infty$</td>
+      <td>$\infty$</td>
+      <td>$1/(q;q)_n$</td>
+      <td>$(-1)^r q^{r(3r+1)/2} (1-q^{2r+1})/(1-q)$</td>
+      <td>$q$</td>
+    </tr>
+    <tr>
+      <td>B(4)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>$q^n/(q;q)_n$
+      <td>$(-1)^r \left\{ q^{(3r+2)(r-1)/2}(1-q^r)
+            + q^{(3r+5)r/2} (1-q^{r+1})\right\}/(1-q)$</td>
+      <td>$q$</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<br>
+<br>
+Identities associated with the Bailey pairs in the preceding table
+<br>
+
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>BP</th>
+      <th><a href="pBL.html">p-Bailey lemma</a></th>
+      <th><a href="podBL.html">pod-Bailey lemma</a></th>
+      <th><a href="op1BL.html">op1-Bailey lemma</a></th>
+      <th><a href="op2BL.html">op2-Bailey lemma</a></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>B(1)</td>
+      <td><a href="5.10010.html">5:10010</a></td>
+      <td><a href="8.10010010.html">8:10010010</a></td>
+      <td><a href="4.2a20.html">4:2a20</a></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>B(2)</td>
+      <td><a href="5.01100.html">5:01100</a></td>
+      <td><a href="8.00111000.html">8:00111000</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>B(3)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td><a href="4.1110.html">4:1110</a></td>
+    </tr>
+    <tr>
+      <td>B(4)</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+</center>
+
+</body>
+</html>
+
+<br>
+<br>
+<b>References</b>
+<ul>
+<li> L. J. Slater, A new proof of Rogers's transformations of infinite series,
+Proc. London Math. Soc. (2) 53 (1951) 460&ndash;475
+<a href="https://doi.org/10.1112/plms/s2-53.6.460">DOI</a>
+</li>
+
+<li> L. J. Slater, Further identities of the Rogers&ndash;Ramanujan type,
+Proc. London Math. Soc. (2) 54 (1952) 147&ndash;167
+<a href="https://doi.org/10.1112/plms/s2-54.2.147">DOI</a>
+</li>
+
+
+</ul>
+
+</body>

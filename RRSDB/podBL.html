@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Rogers&ndash;Ramanujan&ndash;Slater Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript"
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+</head>
+<body>
+<p>
+The pod-Bailey lemma is a limiting case $
+(\rho_2, n\to\infty$, $\rho_1 =
+-\sqrt{q}$,
+with $a$ specialized, then $q$ replaced by $q^2$ throughout) of the 
+<a href="StrongBaileyLemma.html">strong Bailey lemma</a> 
+and is so named because of
+the infinite product prefactor on the righthand side is the generating function
+for $pod(n)$, the function that counts the number of partitions
+of $n$ in which no odd part is repeated. 
+
+</p>
+<p> If $\big(\alpha_n(a,q), \beta_n(a,q)\big)$ 
+form a <a href="BaileyPairDef.html">Bailey pair</a> relative to $a=1$,
+then
+\[ \sum_{n=0}^\infty q^{n^2} (-q;q^2)_n \beta_n(1,q^2) = 
+\frac{(-q;q^2)_\infty}{(q^2;q^2)_\infty}
+\sum_{r=0}^\infty q^{r^2} \alpha_r(1,q^2). \]
+
+</p>
+
+<p> If $\big(\alpha_n(a,q), \beta_n(a,q)\big)$
+form a <a href="BaileyPairDef.html">Bailey pair</a> relative to $a=q$,
+then
+\[ \sum_{n=0}^\infty q^{n^2+2n} \beta_n(q^2,q^2) = 
+\frac{(-q;q^2)_\infty}{(q^4;q^2)_\infty}
+\sum_{r=0}^\infty \frac{ q^{r^2+2r}}{1+q^{2r+1}} \alpha_r(q^2,q^2). \]
+
+</p>
+
+<p> If $a$ is left unspecialized, we have the apod-Bailey lemma:
+
+\[ \sum_{n=0}^\infty a^n q^{n^2} (-q;q^2)_n \beta_n(a,q^2) =
+\frac{(-aq;q^2)_\infty}
+{(aq^2;q^2)_\infty} \sum_{r=0}^\infty 
+\frac{a^r q^{r^2} (-q;q^2)_r}{ (-aq;q^2)_r } \alpha_r(a,q^2),
+\] for any Bailey pair $\big(\alpha_n(a,q), \beta_n(a,q)\big)$ relative to
+$a$.  Notice here that the prefactor on the right hand side is
+\[ \frac{(-aq;q^2)_\infty}{(aq^2;q^2)_\infty} = 
+\sum_{n=0}^\infty \sum_{m=0}^\infty 
+pod(n,m) a^m q^n, \] where $pod(n,m)$ denotes the number of partitions of $n$
+of length $m$ in which no odd part is repeated.
+
+
+</p>
+</body>

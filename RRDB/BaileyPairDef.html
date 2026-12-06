@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rogers--Ramanujan Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript"
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+</head>
+<body>
+A pair of sequences of functions $\big( \alpha_n(a,q), \beta_n(a,q)
+\big)$ form a <i>Bailey pair relative to $a$</i> if
+
+\[ \beta_n(a,q) = \sum_{r=0}^n \frac{\alpha_r(a,q)}{(q;q)_{n-r} (aq;q)_{n+r}}.
+\]
+for $n= 0,1,2,3,\dots$.
+
+
+<br>
+
+An alternate form, often useful in computations, is given by
+\[ \beta_n(a,q) = \frac{1}{(q;q)_n (aq;q)_n}
+  \sum_{r=0}^n \frac{(q^{-n};q)_r}{(aq^{n+1};q)_r} (-1)^r q^{nr -r(r-1)/2}
+  \alpha_r(a,q). \]
+
+</body>

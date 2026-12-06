@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rogers--Ramanujan Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript" 
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+</head>
+<body>
+
+<p>
+<b> 
+<a href="UCN.html">Uniform catalog number</a>
+</b> 1:1<br>
+
+
+
+<b><span style="color:blue;" 
+title="The equation number of the identity as it appears in
+L. J. Slater, Further identities of the Rogers--Ramanujan type,
+Proc. London Math. Soc. (2) 54 (1952) 147--167.">Slater number</span>
+</b> n/a 
+</p>
+<p>
+</p>
+<p> 
+<b>Product forms</b>
+$$ \Pi(q):=\frac{1}{(q;q)_\infty} 
+= \prod_{n=1}^\infty \frac{1}{1-q^n}
+= \frac{e^{i\pi\tau/12}}{\eta(\tau)}
+.$$
+
+</p>
+<p>
+<b>Series forms</b>
+$$ \Sigma(q):= 
+\sum_{n=0}^\infty \frac{q^{n^2}}{(q;q)_n^2}  
+=: \sum_{n=0}^\infty a(n) q^n $$ 
+$$
+= 1+q+2 q^2+3 q^3+5 q^4+7 q^5+11 q^6+15 q^7+22 q^8+30 q^9+42 q^{10}+56 q^{11}+77 q^{12}+101
+   q^{13}+135 q^{14}+176 q^{15}+231 q^{16}+297 q^{17}+385 q^{18}+490 q^{19}+627
+   q^{20}+792 q^{21}+1002 q^{22}+1255 q^{23}+1575 q^{24}+1958 q^{25}+2436 q^{26}+3010
+   q^{27}+3718 q^{28}+4565 q^{29}+5604 q^{30}+6842 q^{31}+8349 q^{32}+10143 q^{33}+12310
+   q^{34}+14883 q^{35}+17977 q^{36}+21637 q^{37}+26015 q^{38}+31185 q^{39}+37338
+   q^{40}+44583 q^{41}+53174 q^{42}+63261 q^{43}+75175 q^{44}+89134 q^{45}+105558
+   q^{46}+124754 q^{47}+147273 q^{48}+173525 q^{49}+204226 q^{50}+239943 q^{51}+281589
+   q^{52}+329931 q^{53}+386155 q^{54}+451276 q^{55}+526823 q^{56}+614154 q^{57}+715220
+   q^{58}+831820 q^{59}+966467 q^{60}+1121505 q^{61}+1300156 q^{62}+1505499
+   q^{63}+1741630 q^{64}+2012558 q^{65}+2323520 q^{66}+2679689 q^{67}+3087735
+   q^{68}+3554345 q^{69}+4087968 q^{70}+4697205 q^{71}+5392783 q^{72}+6185689
+   q^{73}+7089500 q^{74}+8118264 q^{75}+9289091 q^{76}+10619863 q^{77}+12132164
+   q^{78}+13848650 q^{79}+15796476 q^{80}+18004327 q^{81}+20506255 q^{82}+23338469
+   q^{83}+26543660 q^{84}+30167357 q^{85}+34262962 q^{86}+38887673 q^{87}+44108109
+   q^{88}+49995925 q^{89}+O\left(q^{90}\right)
+$$
+
+</p>
+
+<p><b>Identity</b> $\Sigma(q) = \Pi(q)$ due to Jacobi (1829, p. 180, Eq.(2)).
+</p>
+
+<p><b>Bailey pair</b> <br>    
+Insert <a href="BaileyPairDef.html">
+Bailey pair</a> $\Big(\alpha_n(1,q), \beta_n(1,q)\Big)$, into the
+<a href="PBL.html">pentagonal Bailey lemma</a>, where
+\[ \alpha_n(x,q) = \frac{ q^{n^2} (x;q)_{n}^2  (1-xq^{2n})}
+{(1-x) (q;q)_n^2}  \]
+ and
+\[ \beta_n(x,q) = \frac{1}{(q;q)_n^2} . \] 
+</p>
+<p>
+<b> Asymptotic formula for coefficient of $q^n$ </b>
+$$ a(n) \sim \frac{1}{4n\sqrt{3}} 
+\exp \left( \pi \sqrt{  \frac{2n}{3}} \right) $$ as $n\to\infty$. 
+Due to Hardy and Ramanujan (1918, p. 79, Eq. (1.41))
+.
+</p>
+
+<p><b>Combinatorial interpretations of $a(n)$</b>
+<ul>
+  <li>the number of partitions of $n$</li> 
+</li>
+</ul>
+More available at <b>OEIS</b>
+<a href="https://oeis.org/A000041">A000041</a> 
+</p>
+
+
+<p>
+<b>References</b>
+<ol>
+ <li> G. H. Hardy and S. Ramanujan, Asymptotic Formulae in Combinatory
+Analysis, Proc. London Math. Soc. 17 (1918) 75-115</li>
+ <li> C. Jacobi, Fundamenta Nova Theoriae Functionum Ellipticarum,
+Regiomonti, Sumtibus fractrum Borntr&auml;ger,
+K&ouml;nigsberg, 1829.</li>
+
+</ol>
+</p>
+</body>
+</html>
+
+

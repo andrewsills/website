@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Rogers--Ramanujan Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript"
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+</head>
+<body>
+<p>
+<p> If $\big(\alpha_n(a,q), \beta_n(s,q)\big)$ 
+form a <a href="BaileyPairDef.html">Bailey pair</a> relative to $a$,
+then
+\[ \frac{1}{(aq/\rho_1, aq/\rho_2;q)_n }
+\sum_{j=0}^n  \frac{(\rho_1,\rho_2;q)_j (\frac{aq}{\rho_1 \rho_2} ;q)_{n-j} }
+{(q;q)_{n-j} }
+\left( \frac{aq}{\rho_1 \rho_2}  \right)^j
+\beta_j(a,q) 
+= 
+\sum_{r=0}^n \frac{(\rho_1,\rho_2;q)_r }
+{(q;q)_{n-r} (aq;q)_{n+r} (aq/\rho_1, aq/\rho_2;q)_r } 
+\left( \frac{aq}{\rho_1 \rho_2}  \right)^r
+ \alpha_r(a,q). \]
+
+Equivalently, if $\big(\alpha_n(a,q), \beta_n(a,q)\big)$
+form a <a href="BaileyPairDef.html">Bailey pair</a> relative to $a$,
+then
+so does $\big(\alpha'_n(a,q), \beta'_n(s,q)\big)$, where
+\[ \alpha'_r(a,q) = \frac{(\rho_1,\rho_2;q)_r}{(aq/\rho_1, aq\rho_2;q)_r} 
+\left( \frac{aq}{\rho_1 \rho_2} \right)^r \alpha_r(a,q) 
+\]
+and
+\[ \beta'_n(a,q) = \frac{1}{(aq/\rho_1, aq/\rho_2;q)_n}
+\sum_{j=0}^n \frac{(\rho_1,\rho_2;q)_j ( \frac{aq}{\rho_1 \rho_2} ;q)_{n-j} }
+{(q;q)_{n-j} } \left( \frac{aq}{\rho_1 \rho_2}   \right)^j \beta_j(a,q).
+\]
+</p>
+This latter formulation gives rise to the <i>Bailey chain</i>, as
+every Bailey pair immediately implies infinitely many others. 
+
+<p>
+<b>References</b>
+<ol>
+  <li> G. E. Andrews, Multiple series Rogers&ndash;Ramanujan type identities,
+Pacific J. Math. 114 (1984) 267&ndash;283.</li>
+  <li> W. N. Bailey, Identities of the Rogers&ndash;Ramanujan type,
+Proc. London Math. Soc. (2) 50 (1948) 1&ndash;10.</li>
+</ol>
+</p>
+
+</body>
+</html>

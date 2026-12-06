@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Rogers&ndash;Ramanujan&ndash;Slater Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript" 
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+</head>
+<body>
+
+<b>Ramanujan's theta functions</b>
+<br><br>
+For $|ab|<1$,
+\[ f(a,b) := \sum_{n=-\infty}^\infty a^{n(n+1)/2} b^{n(n-1)/2}. \]
+
+By the <a href="JTP.html">triple product identity</a>,
+\[ f(a,b) = (-a, -b, ab; ab)_\infty. \]
+<br>
+Ramanujan defined three special cases of $f(a,b)$ as follows:
+
+\[ \varphi(q) := f(q,q) = \frac{(-q;-q)_\infty}{(q;-q)_\infty} \]
+\[ f(-q) :=  f(-q, -q^2) = (q;q)_\infty, \] 
+\[ \psi(q) := f(q,q^3) = \frac{(q^2;q^2)_\infty}{(q;q^2)_\infty}.\]
+
+Note that the reciprocals of the three functions above are important as
+generating functions:
+
+\[ \frac{1}{\varphi(-q)} = \frac{(-q;q)_\infty}{(q;q)_\infty} =
+\sum_{n=0}^\infty \bar{p}(n) q^n, \]
+\[ \frac{1}{f(-q)} = \frac{1}{(q;q)_\infty} = \sum_{n=0}^\infty p(n) q^n , \]
+\[ \frac{1}{\psi(-q)} = 
+\frac{(-q;q^2)_\infty}{(q^2;q^2)_\infty} \sum_{n=0}^\infty pod(n) q^n, \]
+where $p(n)$ denotes the number of unrestricted <a href="PartitionDef.html">
+partitions</a> of $n$, $\bar{p}(n)$ denotes the number of
+<a href="OverpartitionDef.html">overpartitions</a> of $n$, and
+$pod(n)$ denotes the number of <a href="PartitionDef.html">partitions</a>
+of $n$ in which no odd part is repeated.
+ 
+
+
+
+
+
+</body>

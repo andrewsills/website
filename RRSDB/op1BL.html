@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Rogers&ndash;Ramanujan&ndash;Slater Database</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    tex2jax: {inlineMath: [["$","$"],["\\(","\\)"]]}
+  });
+</script>
+<script type="text/javascript"
+src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+
+</head>
+<body>
+<p>
+The first op-Bailey lemma is a limiting case $
+(\rho_2, n\to\infty$, $\rho_1 =
+-{1}$,
+with $a$ specialized) of the 
+<a href="StrongBaileyLemma.html">strong Bailey lemma</a> 
+and is so named because of
+the infinite product prefactor on the righthand side is the generating function
+for $\overline{p}(n)$, 
+the function that counts the number of <a href="OverpartitionDef.html">
+overpartitions</a>
+of $n$. 
+
+</p>
+<p> If $\big(\alpha_n(a,q), \beta_n(a,q)\big)$ 
+form a <a href="BaileyPairDef.html">Bailey pair</a> relative to $a=1$,
+then
+\[ \sum_{n=0}^\infty q^{n(n+1)/2} (-1;q)_n \beta_n(1,q) = 
+2\frac{(-q;q)_\infty}{(q;q)_\infty}
+\sum_{r=0}^\infty \frac{ q^{r(r+1)/2}}{1+q^r} \alpha_r(1,q). \]
+
+</p>
+
+
+<p> If $a$ is left unspecialized, we have the aop-Bailey lemma:
+
+\[ \sum_{n=0}^\infty a^n q^{n(n+1)/2} (-1;q)_n \beta_n(a,q) =
+\frac{(-aq;q)_\infty}
+{(aq;q)_\infty} \sum_{r=0}^\infty 
+\frac{a^r q^{r(r+1)/2} (-1;q)_r}{ (-aq;q)_r } \alpha_r(a,q),
+\] for any Bailey pair $\big(\alpha_n(a,q), \beta_n(a,q)\big)$ relative to
+$a$.  Notice here that the prefactor on the right hand side is
+\[ \frac{(-aq;q)_\infty}{(aq;q)_\infty} = \sum_{n=0}^\infty \sum_{m=0}^\infty 
+\overline{p}(n,m) a^m q^n, \] where 
+$\overline{p}(n,m)$ denotes the number of overpartitions of $n$
+of length $m$.
+
+
+</p>
+</body>
