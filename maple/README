@@ -1,0 +1,21 @@
+APPENDIX 2 of
+COMPUTER ASSISTED EXPLORATIONS OF ROGERS-RAMANUJAN TYPE IDENTITIES
+A dissertation submitted in partial fulfillment of the
+requirements for the degree of doctor of philosophy in
+the Graduate School 
+at the University of Kentucky
+
+by
+
+Andrew Victor Sills
+
+Lexington, Kentucky
+
+This CD ROM contains the following files which run on the computer algebra system
+Maple V, release 3:
+- RRtools, the Rogers-Ramanujan tool package, described in Chapter Seven of this dissertation.
+- recpf, the recurrence proof package, described in Chapter Eight of this dissertation.
+- 81 Maple worksheets which contain proofs of the identities presented in Chapter Three.  The titles of these worksheets are of the form rp*.mws.  For example, the proof of identity 3.122 is contained in the file rp122.mws.  Identities 3.114, 3.115, and 3.116 are proved simultaneously, and thus the proof appears in the file rp114-116.mws.
+- The Maple worksheets rpB79_96.mws and and rpB94_99.mws, which contain the proofs of the identities presented in Chapter Six.
+
+The files are all text files and should be readable on the Maple system regardless of platform (IBM, Apple or Unix).

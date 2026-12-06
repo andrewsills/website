@@ -1,0 +1,717 @@
+{VERSION 5 0 "IBM INTEL LINUX" "5.0" }
+{USTYLETAB {CSTYLE "Maple Input" -1 0 "Courier" 1 12 255 0 0 1 0 1 0 
+2 1 2 0 0 0 1 }{CSTYLE "2D Output" -1 20 "Times" 1 12 0 0 255 1 0 0 0 
+2 2 1 0 0 0 1 }{CSTYLE "_cstyle4" -1 204 "Times" 1 12 0 0 0 1 2 2 2 2 
+2 2 0 0 0 1 }{CSTYLE "_cstyle5" -1 205 "Times" 1 12 0 0 0 1 1 2 2 2 2 
+2 0 0 0 1 }{PSTYLE "Normal" -1 0 1 {CSTYLE "" -1 -1 "Times" 1 12 0 0 
+0 1 2 2 2 2 2 2 0 0 0 1 }1 0 0 0 0 0 2 0 2 0 2 2 -1 1 }{PSTYLE "Headin
+g 1" -1 3 1 {CSTYLE "" -1 -1 "MS Serif" 1 18 0 0 0 0 0 1 0 2 2 2 0 0 
+0 1 }1 0 0 -1 8 4 1 0 1 0 2 2 -1 1 }{PSTYLE "Heading 2" -1 4 1 
+{CSTYLE "" -1 -1 "MS Serif" 1 16 0 0 0 0 0 1 0 2 2 2 0 0 0 1 }1 0 0 
+-1 8 2 1 0 1 0 2 2 -1 1 }{PSTYLE "Heading 3" -1 5 1 {CSTYLE "" -1 -1 "
+MS Serif" 1 14 0 0 0 0 1 1 0 2 2 2 0 0 0 1 }1 0 0 -1 0 0 1 0 1 0 2 2 
+-1 1 }{PSTYLE "Maple Output" -1 11 1 {CSTYLE "" -1 -1 "" 0 1 0 0 0 0 
+0 0 0 0 0 0 0 0 0 0 }3 3 0 -1 -1 -1 1 0 1 0 2 2 -1 1 }{PSTYLE "" 11 
+12 1 {CSTYLE "" -1 -1 "" 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }1 0 0 -1 -1 
+-1 0 0 0 0 0 0 -1 0 }{PSTYLE "_pstyle1" -1 200 1 {CSTYLE "" -1 -1 "" 
+0 1 0 0 0 0 0 0 0 2 2 2 0 0 0 1 }0 0 0 -1 -1 -1 1 0 1 0 2 2 -1 1 }
+{PSTYLE "_pstyle4" -1 203 1 {CSTYLE "" -1 -1 "Times" 1 12 0 0 0 1 2 2 
+2 2 2 2 1 0 0 1 }1 0 0 0 0 0 2 0 2 0 2 2 -1 1 }}
+{SECT 0 {PARA 200 "" 1 "" {TEXT -1 0 "" }}{PARA 0 "" 0 "" {TEXT -1 0 "
+" }}{SECT 1 {PARA 3 "" 0 "" {TEXT -1 29 "Loading the GoodDyson package
+" }}{PARA 0 "" 0 "" {TEXT -1 0 "" }}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 
+1 0 15 "read GoodDyson;" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%UFirst~dra
+ft:~Feb.~19,~2004:~tested~for~Maple~8~and~9G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%HThis~is~the~version~of~August~31,~2004.G" }}{PARA 11 
+"" 1 "" {XPPMATH 20 "6#%\"~G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%CThis
+~is~GoodDyson,~a~Maple~packageG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%Tt
+hat~conjectures~formulas~inspired~by~variations~ofG" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#%NFreeman~Dyson's~1962~constant~term~conjectureG" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%`oand~automatically~supplies~proofs~i
+nspired~by~I.~J.~Good's~1970~proofG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6
+#%7of~Dyson's~conjecture.G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%!G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%gnIt~accompanies~the~article~:~Distur
+bing~the~Dyson~ConjectureG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%1(In~a~
+GOOD~Way)~G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%Cby~Drew~Sills~and~Dor
+on~ZeilbergerG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%\"~G" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6#%QThe~most~current~version~is~available~on~WWW~a
+t:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%Q~http://www.math.rutgers.edu/
+|irasills/papers.htmlG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%_oPlease~re
+port~all~bugs~to:~asills~at~math~dot~rutgers~dot~edu~and/orG" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#%Gzeilberg~at~math~dot~rutgers~dot~edu~.G" }
+}{PARA 11 "" 1 "" {XPPMATH 20 "6#%YFor~general~help,~and~a~list~of~the
+~available~functions,G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%jn~type~\"e
+zra();\".~For~specific~help~type~\"ezra(procedure_name)\"~G" }}}}
+{SECT 1 {PARA 3 "" 0 "" {TEXT -1 15 "GuessDysonCoeff" }}{PARA 0 "" 0 "
+" {TEXT -1 89 "To have Maple conjecture the coefficient of  x^2 * y^(-
+1) * z^(-1)  in the expansion of  " }}{PARA 0 "" 0 "" {TEXT -1 71 "((1
+-y/x)*(1-z/x))^a1*((1-x/y)*(1-z/y))^a2  * ((1-x/z)(1-y/z))^a3, enter" 
+}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 25 "GuessDysonCoeff(2,-1,-1);
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#*.%#a2G\"\"\",(F%F%%#a1GF%%#a3GF%!
+\"\"F(F%,(F%F%F'F%F$F%F),*\"\"#F%F(F%F$F%*&F,F%F'F%F%F%,&F%F%F'F%F)" }
+}}{PARA 203 "" 0 "" {TEXT 204 181 "The output represents the rational \+
+function multiple of the multinomial coefficient.  Thus, in this case \+
+the requested coefficient is the output times (a1+a2+a3)!/(a1! * a2! *
+ a3!)." }{TEXT -1 0 "" }}{PARA 0 "" 0 "" {TEXT -1 0 "" }}}{SECT 1 
+{PARA 3 "" 0 "" {TEXT -1 13 "GetDysonCoeff" }}{PARA 203 "" 0 "" {TEXT 
+204 244 "`GetDysonCoeff` is similar to `GuessDysonCoeff` except that i
+t first checks to see if the requested coefficient has been previously
+ calculated and stored.  If so, the earlier result is retrieved; if no
+t, the requested coefficient is calculated." }}{PARA 0 "" 0 "" {TEXT 
+-1 0 "" }}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 22 "GetDysonCoeff(1,1,
+-2);" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#**%#a3G\"\"\",(F%F%%#a1GF%%#a2
+GF%!\"\",(\"\"#F%F'F%F(F%F),(*&F+F%F$F%F%F(F%F'F%F%" }}}}{SECT 0 
+{PARA 3 "" 0 "" {TEXT -1 10 "WritePaper" }}{SECT 1 {PARA 4 "" 0 "" 
+{TEXT -1 10 "3-var case" }}{PARA 0 "" 0 "" {TEXT -1 0 "" }}{PARA 5 "" 
+0 "" {TEXT -1 0 "" }{TEXT 204 122 "To have Maple write a paper, includ
+ing an automatically generated analog of I.J. Good's proof of Dyson's \+
+conjecture, enter" }{TEXT -1 0 "" }}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 
+1 0 20 "WritePaper(2,-1,-1);" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%FA~TH
+EOREM~BASED~ON~A~VARIATION~OF~THEG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#
+/%\"NG\"\"$" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%BCASE~OF~THE~1962~DYSO
+N~CONJECTUREG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%4by~Shalosh~B.~Ekhad
+G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%H===============================
+========G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%(THEOREMG" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6$%3The~coefficient~ofG*(%#x1G\"\"#%#x2G!\"\"%#x3G
+F(" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%4in~the~expansion~ofG" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#*.),&\"\"\"F&*&%#x1GF&%#x2G!\"\"F*%#a2GF&),&
+F&F&*&F)F&F(F*F*%#a1GF&),&F&F&*&F(F&%#x3GF*F*%#a3GF&),&F&F&*&F3F&F(F*F
+*F/F&),&F&F&*&F)F&F3F*F*F4F&),&F&F&*&F3F&F)F*F*F+F&" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#%%is:~G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#*6%#a2G\"
+\"\",(F%F%%#a1GF%%#a3GF%!\"\"F(F%,(F%F%F'F%F$F%F),*\"\"#F%F(F%F$F%*&F,
+F%F'F%F%F%,&F%F%F'F%F)-%*factorialG6#,(F'F%F$F%F(F%F%-F06#F'F)-F06#F$F
+)-F06#F(F)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%J======================
+===================G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%'PROOF:G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%(Define:G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6$-%#CTG6#%\"XG%9=~the~constant~term~of~XG" }}{PARA 12 "
+" 1 "" {XPPMATH 20 "6#/-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G%#
+a3G7%%#b1G%#b2G%#b3G*4)F+,$F3!\"\"\"\"\")F,,$F4F9F:)F-,$F5F9F:),&F:F:*
+&F+F:F,F9F9F0F:),&F:F:*&F,F:F+F9F9F/F:),&F:F:*&F+F:F-F9F9F1F:),&F:F:*&
+F-F:F+F9F9F/F:),&F:F:*&F,F:F-F9F9F1F:),&F:F:*&F-F:F,F9F9F0F:" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#/-&%\"FG6#\"\"#6%7$%#x1G%#x2G7$%#a1G%#a2G7$%
+#b1G%#b2G**)F+,$F1!\"\"\"\"\")F,,$F2F6F7),&F7F7*&F+F7F,F6F6F/F7),&F7F7
+*&F,F7F+F6F6F.F7" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7
+%%#a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G-%#CTG6#-&%\"FGF'6%7%%#x1G%#x2G%#x3GF
+*F." }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"#6$7$%#a1G%#a2G7$
+%#b1G%#b2G-%#CTG6#-&%\"FGF'6%7$%#x1G%#x2GF*F-" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/-&%\"dG6#\"\"$6$7%%#a1G%#a2G%#a3G7%\"\"#!\"\"F0*6F,\"
+\"\",(F2F2F+F2F-F2F0F-F2,(F2F2F+F2F,F2F0,*F/F2F-F2F,F2*&F/F2F+F2F2F2,&
+F2F2F+F2F0-%*factorialG6#,(F+F2F,F2F-F2F2-F96#F+F0-F96#F,F0-F96#F-F0" 
+}}{PARA 11 "" 1 "" {XPPMATH 20 "6#%I----------------------------------
+------G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%jnIt~is~easily~verified~th
+at~we~have~the~following~recursion,~forG" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6&2\"\"\"%#a1G2F$%#a2G2F$%#a3G%\"~G" }}{PARA 12 "" 1 "" {XPPMATH 
+20 "6#/-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G%#a3G7%%#b1G%#b2G%
+#b3G,(-F%6%F*7%,&F/\"\"\"F;!\"\"F0F1F2F;-F%6%F*7%F/,&F;F<F0F;F1F2F;-F%
+6%F*7%F/F0,&F;F<F1F;F2F;" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%jnand~thu
+s,~by~applying~the~constant~term~operator~to~both~sides,G" }}{PARA 12 
+"" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G%
+#a3G7%%#b1G%#b2G%#b3G,(-F%6%F*7%,&F/\"\"\"F;!\"\"F0F1F2F;-F%6%F*7%F/,&
+F;F<F0F;F1F2F;-F%6%F*7%F/F0,&F;F<F1F;F2F;" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%H---------------------------------------G" }}{PARA 11 
+"" 1 "" {XPPMATH 20 "6#%[oBy~explicit~series~expansion,~we~obtain~the~
+boundary~conditions:G" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%
+\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%\"\"!%#a2G%#a3G7%\"\"#!\"\"F7-F%6#*&-&
+F)6#F66%7$F/F07$F3F47$F2F2\"\"\",,**F6F7F0F7F/FBF4FBF7**F6F7F0F7F/FBF4
+F6FB**F6F7F0FBF/F7F3FBF7**F6F7F0FBF/F7F3F6FB*&F3FBF4FBFBFB" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%
+%#a1G\"\"!%#a3G7%\"\"#!\"\"F7-F%6#F3" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#/-%#CTG6#-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G\"\"!7%\"\"#!
+\"\"F7-F%6#F4" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%)and~thusG" }}{PARA 
+12 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%\"\"!%#a2G%#a3G7%\"\"#!\"
+\"F0,,*&#\"\"\"F/F4*&-&F&6#F/6$7$F,F-7$F4F0F4F-F4F4F0*&#F4F/F4*&F6F4)F
+-F/F4F4F4*&#F4F/F4*&-F76$F:7$F0F4F4F,F4F4F0*&F=F4*&FCF4)F,F/F4F4F4*(-F
+76$F:7$F+F+F4F,F4F-F4F4" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#
+\"\"$6$7%%#a1G\"\"!%#a3G7%\"\"#!\"\"F0F," }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6#/-&%\"cG6#\"\"$6$7%%#a1G%#a2G\"\"!7%\"\"#!\"\"F0F-" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6#%I----------------------------------------G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%3Initial~condition:G" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%\"\"!F+F+7%\"\"#!\"\"F.F+" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%I------------------------------------
+----G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%%*Since~theG-&%\"dG6#\"\"$6$7
+%%#a1G%#a2G%#a3G7%\"\"#!\"\"F0%Rsatisfy~the~same~recursions,~boundary~
+conditions,G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%%=and~initial~conditio
+n~as~theG-&%\"cG6#\"\"$6$7%%#a1G%#a2G%#a3G7%\"\"#!\"\"F0%4the~result~f
+ollows.G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%en=======================
+===================================G" }}}}{SECT 1 {PARA 4 "" 0 "" 
+{TEXT -1 10 "2-var case" }}{EXCHG {PARA 203 "" 0 "" {TEXT 204 142 "For
+ n=2 variables, the `WritePaper` procedure is considerably more terse,
+ since the requested result follows easily from the binomial theorem.
+" }}}{PARA 0 "" 0 "" {TEXT -1 0 "" }}{EXCHG {PARA 0 "> " 0 "" 
+{MPLTEXT 1 0 17 "WritePaper(3,-3);" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#
+%9By~the~binomial~theorem,G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6$%3The~c
+oefficient~ofG*&%#x1G\"\"$%#x2G!\"$" }}{PARA 11 "" 1 "" {XPPMATH 20 "6
+#%4in~the~expansion~ofG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#*&),&\"\"\"
+F&*&%#x1GF&%#x2G!\"\"F*%#a2GF&),&F&F&*&F)F&F(F*F*%#a1GF&" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6#%&~is~:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#,$-%
+)binomialG6$,&%#a1G\"\"\"%#a2GF),&F(F)\"\"$F)!\"\"" }}}}{SECT 1 {PARA 
+4 "" 0 "" {TEXT -1 14 "4 or more vars" }}{EXCHG {PARA 203 "" 0 "" 
+{TEXT 204 473 "For n>3 variables, the `WritePaper` procedure will gene
+rate much more output than in the n=3 case, because the recursions dep
+end on expressions in n-1 variables, which must also verified.  Thus, \+
+the requested result is labeled as a theorem, then the procedure recur
+sively calls itself to verify the formulas required for the theorem, a
+nd labels all subresults as 'lemma'.  Note that the calculation of a 4
+-variable result takes considerably longer than a 3-variable result." 
+}}}{PARA 0 "" 0 "" {TEXT -1 0 "" }}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 
+1 0 22 "WritePaper(1,1,-1,-1);" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%FA~
+THEOREM~BASED~ON~A~VARIATION~OF~THEG" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#/%\"NG\"\"%" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%BCASE~OF~THE~1962~DY
+SON~CONJECTUREG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%4by~Shalosh~B.~Ekh
+adG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%H=============================
+==========G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%(THEOREMG" }}{PARA 11 
+"" 1 "" {XPPMATH 20 "6$%3The~coefficient~ofG**%#x1G\"\"\"%#x2GF&%#x3G!
+\"\"%#x4GF)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%4in~the~expansion~ofG
+" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#*:),&\"\"\"F&*&%#x1GF&%#x2G!\"\"F*
+%#a2GF&),&F&F&*&F)F&F(F*F*%#a1GF&),&F&F&*&F(F&%#x3GF*F*%#a3GF&),&F&F&*
+&F3F&F(F*F*F/F&),&F&F&*&F(F&%#x4GF*F*%#a4GF&),&F&F&*&F;F&F(F*F*F/F&),&
+F&F&*&F)F&F3F*F*F4F&),&F&F&*&F3F&F)F*F*F+F&),&F&F&*&F)F&F;F*F*F<F&),&F
+&F&*&F;F&F)F*F*F+F&),&F&F&*&F3F&F;F*F*F<F&),&F&F&*&F;F&F3F*F*F4F&" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%%is:~G" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6#*8%#a3G\"\"\",*F%F%%#a1GF%%#a2GF%%#a4GF%!\"\"F)F%,*F%F%F'F%F(F%F
+$F%F*,,\"\"#F%F)F%F$F%*&F-F%F(F%F%*&F-F%F'F%F%F%,(F%F%F'F%F(F%F*-%*fac
+torialG6#,*F'F%F(F%F$F%F)F%F%-F26#F'F*-F26#F(F*-F26#F$F*-F26#F)F*" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%J====================================
+=====G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%'PROOF:G" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#%(Define:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6$-%#CTG6
+#%\"XG%9=~the~constant~term~of~XG" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/
+-&%\"FG6#\"\"%6%7&%#x1G%#x2G%#x3G%#x4G7&%#a1G%#a2G%#a3G%#a4G7&%#b1G%#b
+2G%#b3G%#b4G*B)F+,$F5!\"\"\"\"\")F,,$F6F<F=)F-,$F7F<F=)F.,$F8F<F=),&F=
+F=*&F+F=F,F<F<F1F=),&F=F=*&F,F=F+F<F<F0F=),&F=F=*&F+F=F-F<F<F2F=),&F=F
+=*&F-F=F+F<F<F0F=),&F=F=*&F+F=F.F<F<F3F=),&F=F=*&F.F=F+F<F<F0F=),&F=F=
+*&F,F=F-F<F<F2F=),&F=F=*&F-F=F,F<F<F1F=),&F=F=*&F,F=F.F<F<F3F=),&F=F=*
+&F.F=F,F<F<F1F=),&F=F=*&F-F=F.F<F<F3F=),&F=F=*&F.F=F-F<F<F2F=" }}
+{PARA 12 "" 1 "" {XPPMATH 20 "6#/-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#
+a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G*4)F+,$F3!\"\"\"\"\")F,,$F4F9F:)F-,$F5F9
+F:),&F:F:*&F+F:F,F9F9F0F:),&F:F:*&F,F:F+F9F9F/F:),&F:F:*&F+F:F-F9F9F1F
+:),&F:F:*&F-F:F+F9F9F/F:),&F:F:*&F,F:F-F9F9F1F:),&F:F:*&F-F:F,F9F9F0F:
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"%6$7&%#a1G%#a2G%#a3G
+%#a4G7&%#b1G%#b2G%#b3G%#b4G-%#CTG6#-&%\"FGF'6%7&%#x1G%#x2G%#x3G%#x4GF*
+F/" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%%#a1G%#a2G%#a
+3G7%%#b1G%#b2G%#b3G-%#CTG6#-&%\"FGF'6%7%%#x1G%#x2G%#x3GF*F." }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#/-&%\"dG6#\"\"%6$7&%#a1G%#a2G%#a3G%#a4G7&\"
+\"\"F0!\"\"F1*8F-F0,*F0F0F+F0F,F0F.F0F1F.F0,*F0F0F+F0F,F0F-F0F1,,\"\"#
+F0F.F0F-F0*&F6F0F,F0F0*&F6F0F+F0F0F0,(F0F0F+F0F,F0F1-%*factorialG6#,*F
++F0F,F0F-F0F.F0F0-F;6#F+F1-F;6#F,F1-F;6#F-F1-F;6#F.F1" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#%I----------------------------------------G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%jnIt~is~easily~verified~that~we~have~
+the~following~recursion,~forG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6'2\"\"
+\"%#a1G2F$%#a2G2F$%#a3G2F$%#a4G%\"~G" }}{PARA 12 "" 1 "" {XPPMATH 20 "
+6#/-&%\"FG6#\"\"%6%7&%#x1G%#x2G%#x3G%#x4G7&%#a1G%#a2G%#a3G%#a4G7&%#b1G
+%#b2G%#b3G%#b4G,*-F%6%F*7&,&F0\"\"\"F>!\"\"F1F2F3F4F>-F%6%F*7&F0,&F>F?
+F1F>F2F3F4F>-F%6%F*7&F0F1,&F>F?F2F>F3F4F>-F%6%F*7&F0F1F2,&F>F?F3F>F4F>
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%jnand~thus,~by~applying~the~const
+ant~term~operator~to~both~sides,G" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/
+-&%\"cG6#\"\"%6%7&%#x1G%#x2G%#x3G%#x4G7&%#a1G%#a2G%#a3G%#a4G7&%#b1G%#b
+2G%#b3G%#b4G,*-F%6%F*7&,&F0\"\"\"F>!\"\"F1F2F3F4F>-F%6%F*7&F0,&F>F?F1F
+>F2F3F4F>-F%6%F*7&F0F1,&F>F?F2F>F3F4F>-F%6%F*7&F0F1F2,&F>F?F3F>F4F>" }
+}{PARA 11 "" 1 "" {XPPMATH 20 "6#%H-----------------------------------
+----G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%[oBy~explicit~series~expansi
+on,~we~obtain~the~boundary~conditions:G" }}{PARA 12 "" 1 "" {XPPMATH 
+20 "6#/-%#CTG6#-&%\"FG6#\"\"%6%7&%#x1G%#x2G%#x3G%#x4G7&\"\"!%#a2G%#a3G
+%#a4G7&\"\"\"F8!\"\"F9-F%6#*&-&F)6#\"\"$6%7%F/F0F17%F4F5F67%F3F3F3F8,(
+*(F/F9F0F8F6F8F9*(F1F8F/F9F5F8F9**F1F8F0F8F/!\"#F4F8F9F8" }}{PARA 12 "
+" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%\"FG6#\"\"%6%7&%#x1G%#x2G%#x3G%#x4G7
+&%#a1G\"\"!%#a3G%#a4G7&\"\"\"F8!\"\"F9-F%6#*&-&F)6#\"\"$6%7%F.F0F17%F3
+F5F67%F4F4F4F8,(*(F.F9F0F8F6F8F9*(F1F8F.F9F5F8F9**F1F8F0F8F.!\"#F3F8F9
+F8" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%\"FG6#\"\"%6%7&%#x1G
+%#x2G%#x3G%#x4G7&%#a1G%#a2G\"\"!%#a4G7&\"\"\"F8!\"\"F9-F%6#F5" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%\"FG6#\"\"%6%7&%#x1G%#x2G%
+#x3G%#x4G7&%#a1G%#a2G%#a3G\"\"!7&\"\"\"F8!\"\"F9-F%6#F6" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6#%)and~thusG" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/
+-&%\"cG6#\"\"%6$7&\"\"!%#a2G%#a3G%#a4G7&\"\"\"F0!\"\"F1,(*&-&F&6#\"\"$
+6$7%F,F-F.7%F1F0F+F0F.F0F1*&-F56$F97%F1F+F0F0F-F0F1*&-F56$F97%!\"#F0F0
+F0F,F0F1" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"%6$7&%#a1G\"
+\"!%#a3G%#a4G7&\"\"\"F0!\"\"F1,(*&-&F&6#\"\"$6$7%F+F-F.7%F1F0F,F0F.F0F
+1*&-F56$F97%F1F,F0F0F-F0F1*&-F56$F97%!\"#F0F0F0F+F0F1" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"%6$7&%#a1G%#a2G\"\"!%#a4G7&\"\"\"F0!
+\"\"F1F-" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"%6$7&%#a1G%#
+a2G%#a3G\"\"!7&\"\"\"F0!\"\"F1F." }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%I
+----------------------------------------G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%3Initial~condition:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#/-&%\"cG6#\"\"%6$7&\"\"!F+F+F+7&\"\"\"F-!\"\"F.F+" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#%I----------------------------------------G" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6%%*Since~theG-&%\"dG6#\"\"%6$7&%#a1G%#a2G%#a3
+G%#a4G7&\"\"\"F0!\"\"F1%Rsatisfy~the~same~recursions,~boundary~conditi
+ons,G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%%=and~initial~condition~as~th
+eG-&%\"cG6#\"\"%6$7&%#a1G%#a2G%#a3G%#a4G7&\"\"\"F0!\"\"F1%4the~result~
+follows.G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%en======================
+====================================G" }}{PARA 11 "" 1 "" {XPPMATH 20 
+"6#%N...once~the~following~lemmas~are~established:G" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#%H=======================================G" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#%&LEMMAG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6$
+%3The~coefficient~ofG*&%#x2G\"\"\"%#x1G!\"\"" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%4in~the~expansion~ofG" }}{PARA 11 "" 1 "" {XPPMATH 20 
+"6#*.),&\"\"\"F&*&%#x1GF&%#x2G!\"\"F*%#a2GF&),&F&F&*&F)F&F(F*F*%#a1GF&
+),&F&F&*&F(F&%#x3GF*F*%#a3GF&),&F&F&*&F3F&F(F*F*F/F&),&F&F&*&F)F&F3F*F
+*F4F&),&F&F&*&F3F&F)F*F*F+F&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%%is:~
+G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#,$*.%#a1G\"\"\",(F&F&%#a2GF&%#a3G
+F&!\"\"-%*factorialG6#,(F%F&F(F&F)F&F&-F,6#F%F*-F,6#F(F*-F,6#F)F*F*" }
+}{PARA 11 "" 1 "" {XPPMATH 20 "6#%J===================================
+======G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%'PROOF:G" }}{PARA 11 "" 1 
+"" {XPPMATH 20 "6#%(Define:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6$-%#CTG
+6#%\"XG%9=~the~constant~term~of~XG" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#
+/-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G*4
+)F+,$F3!\"\"\"\"\")F,,$F4F9F:)F-,$F5F9F:),&F:F:*&F+F:F,F9F9F0F:),&F:F:
+*&F,F:F+F9F9F/F:),&F:F:*&F+F:F-F9F9F1F:),&F:F:*&F-F:F+F9F9F/F:),&F:F:*
+&F,F:F-F9F9F1F:),&F:F:*&F-F:F,F9F9F0F:" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6#/-&%\"FG6#\"\"#6%7$%#x1G%#x2G7$%#a1G%#a2G7$%#b1G%#b2G**)F+,$F1!
+\"\"\"\"\")F,,$F2F6F7),&F7F7*&F+F7F,F6F6F/F7),&F7F7*&F,F7F+F6F6F.F7" }
+}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%%#a1G%#a2G%#a3G7%%
+#b1G%#b2G%#b3G-%#CTG6#-&%\"FGF'6%7%%#x1G%#x2G%#x3GF*F." }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"#6$7$%#a1G%#a2G7$%#b1G%#b2G-%#CTG6#-
+&%\"FGF'6%7$%#x1G%#x2GF*F-" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"dG
+6#\"\"$6$7%%#a1G%#a2G%#a3G7%!\"\"\"\"\"\"\"!,$*.F+F0,(F0F0F,F0F-F0F/-%
+*factorialG6#,(F+F0F,F0F-F0F0-F66#F+F/-F66#F,F/-F66#F-F/F/" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#%I----------------------------------------G
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%jnIt~is~easily~verified~that~we~h
+ave~the~following~recursion,~forG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6&2
+\"\"\"%#a1G2F$%#a2G2F$%#a3G%\"~G" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/-
+&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G,(-F
+%6%F*7%,&F/\"\"\"F;!\"\"F0F1F2F;-F%6%F*7%F/,&F;F<F0F;F1F2F;-F%6%F*7%F/
+F0,&F;F<F1F;F2F;" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%jnand~thus,~by~ap
+plying~the~constant~term~operator~to~both~sides,G" }}{PARA 12 "" 1 "" 
+{XPPMATH 20 "6#/-&%\"cG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G%#a3G7%%#
+b1G%#b2G%#b3G,(-F%6%F*7%,&F/\"\"\"F;!\"\"F0F1F2F;-F%6%F*7%F/,&F;F<F0F;
+F1F2F;-F%6%F*7%F/F0,&F;F<F1F;F2F;" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%
+H---------------------------------------G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%[oBy~explicit~series~expansion,~we~obtain~the~boundary
+~conditions:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%\"FG6#\"
+\"$6%7%%#x1G%#x2G%#x3G7%\"\"!%#a2G%#a3G7%!\"\"\"\"\"F2-F%6#F2" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%\"FG6#\"\"$6%7%%#x1G%#x2G%
+#x3G7%%#a1G\"\"!%#a3G7%!\"\"\"\"\"F3-F%6#*&-&F)6#\"\"#6%7$F.F07$F2F47$
+F3F3F7,&*(F.F7F0F6F4F7F6F2F6F7" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-%#
+CTG6#-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G\"\"!7%!\"\"\"\"\"F4
+-F%6#*(-&F)6#\"\"#6%7$F.F/7$F2F37$F4F4F7F.F7F/F6" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%)and~thusG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG
+6#\"\"$6$7%\"\"!%#a2G%#a3G7%!\"\"\"\"\"F+F+" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%%#a1G\"\"!%#a3G7%!\"\"\"\"\"F,,&*&-&
+F&6#\"\"#6$7$F+F-7$F0F/F0F-F0F/*&-F46$F87$F,F,F0F+F0F/" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%%#a1G%#a2G\"\"!7%!\"\"\"\"\"F--
+&F&6#\"\"#6$7$F+F,7$F0F/" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%I--------
+--------------------------------G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%
+3Initial~condition:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"
+$6$7%\"\"!F+F+7%!\"\"\"\"\"F+F+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%I-
+---------------------------------------G" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6%%*Since~theG-&%\"dG6#\"\"$6$7%%#a1G%#a2G%#a3G7%!\"\"\"\"\"\"\"!%
+Rsatisfy~the~same~recursions,~boundary~conditions,G" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6%%=and~initial~condition~as~theG-&%\"cG6#\"\"$6$7%%#a1
+G%#a2G%#a3G7%!\"\"\"\"\"\"\"!%4the~result~follows.G" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#%en==================================================
+========G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%H=======================
+================G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%&LEMMAG" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6$%3The~coefficient~ofG*&%#x3G\"\"\"%#x1
+G!\"\"" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%4in~the~expansion~ofG" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#*.),&\"\"\"F&*&%#x1GF&%#x2G!\"\"F*%#a2
+GF&),&F&F&*&F)F&F(F*F*%#a1GF&),&F&F&*&F(F&%#x3GF*F*%#a3GF&),&F&F&*&F3F
+&F(F*F*F/F&),&F&F&*&F)F&F3F*F*F4F&),&F&F&*&F3F&F)F*F*F+F&" }}{PARA 11 
+"" 1 "" {XPPMATH 20 "6#%%is:~G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#,$*.
+%#a1G\"\"\",(F&F&%#a2GF&%#a3GF&!\"\"-%*factorialG6#,(F%F&F(F&F)F&F&-F,
+6#F%F*-F,6#F(F*-F,6#F)F*F*" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%J======
+===================================G" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#%'PROOF:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%(Define:G" }}{PARA 11 
+"" 1 "" {XPPMATH 20 "6$-%#CTG6#%\"XG%9=~the~constant~term~of~XG" }}
+{PARA 12 "" 1 "" {XPPMATH 20 "6#/-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#
+a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G*4)F+,$F3!\"\"\"\"\")F,,$F4F9F:)F-,$F5F9
+F:),&F:F:*&F+F:F,F9F9F0F:),&F:F:*&F,F:F+F9F9F/F:),&F:F:*&F+F:F-F9F9F1F
+:),&F:F:*&F-F:F+F9F9F/F:),&F:F:*&F,F:F-F9F9F1F:),&F:F:*&F-F:F,F9F9F0F:
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"FG6#\"\"#6%7$%#x1G%#x2G7$%#a
+1G%#a2G7$%#b1G%#b2G**)F+,$F1!\"\"\"\"\")F,,$F2F6F7),&F7F7*&F+F7F,F6F6F
+/F7),&F7F7*&F,F7F+F6F6F.F7" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG
+6#\"\"$6$7%%#a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G-%#CTG6#-&%\"FGF'6%7%%#x1G%
+#x2G%#x3GF*F." }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"#6$7$%#
+a1G%#a2G7$%#b1G%#b2G-%#CTG6#-&%\"FGF'6%7$%#x1G%#x2GF*F-" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6#/-&%\"dG6#\"\"$6$7%%#a1G%#a2G%#a3G7%!\"\"\"\"!\"
+\"\",$*.F+F1,(F1F1F,F1F-F1F/-%*factorialG6#,(F+F1F,F1F-F1F1-F66#F+F/-F
+66#F,F/-F66#F-F/F/" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%I--------------
+--------------------------G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%jnIt~i
+s~easily~verified~that~we~have~the~following~recursion,~forG" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6&2\"\"\"%#a1G2F$%#a2G2F$%#a3G%\"~G" }}{PARA 
+12 "" 1 "" {XPPMATH 20 "6#/-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a
+2G%#a3G7%%#b1G%#b2G%#b3G,(-F%6%F*7%,&F/\"\"\"F;!\"\"F0F1F2F;-F%6%F*7%F
+/,&F;F<F0F;F1F2F;-F%6%F*7%F/F0,&F;F<F1F;F2F;" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%jnand~thus,~by~applying~the~constant~term~operator~to~
+both~sides,G" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6%7%%#x
+1G%#x2G%#x3G7%%#a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G,(-F%6%F*7%,&F/\"\"\"F;!
+\"\"F0F1F2F;-F%6%F*7%F/,&F;F<F0F;F1F2F;-F%6%F*7%F/F0,&F;F<F1F;F2F;" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%H------------------------------------
+---G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%[oBy~explicit~series~expansio
+n,~we~obtain~the~boundary~conditions:G" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6#/-%#CTG6#-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%\"\"!%#a2G%#a3G7%!\"
+\"F2\"\"\"-F%6#F2" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%\"FG6
+#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G\"\"!%#a3G7%!\"\"F3\"\"\"-F%6#*(-&F)6#
+\"\"#6%7$F.F07$F2F47$F3F3F7F.F7F0F6" }}{PARA 11 "" 1 "" {XPPMATH 20 "6
+#/-%#CTG6#-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G\"\"!7%!\"\"F4
+\"\"\"-F%6#*&-&F)6#\"\"#6%7$F.F/7$F2F37$F4F4F7,&*(F.F7F/F6F3F7F6F2F6F7
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%)and~thusG" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%\"\"!%#a2G%#a3G7%!\"\"F+\"\"\"F+" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%%#a1G\"\"!%#a3G7%!
+\"\"F,\"\"\"-&F&6#\"\"#6$7$F+F-7$F0F/" }}{PARA 11 "" 1 "" {XPPMATH 20 
+"6#/-&%\"cG6#\"\"$6$7%%#a1G%#a2G\"\"!7%!\"\"F-\"\"\",&*&-&F&6#\"\"#6$7
+$F+F,7$F0F/F0F,F0F/*&-F46$F87$F-F-F0F+F0F/" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%I----------------------------------------G" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#%3Initial~condition:G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%\"\"!F+F+7%!\"\"F+\"\"\"F+" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#%I----------------------------------------G
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%%*Since~theG-&%\"dG6#\"\"$6$7%%#a1
+G%#a2G%#a3G7%!\"\"\"\"!\"\"\"%Rsatisfy~the~same~recursions,~boundary~c
+onditions,G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%%=and~initial~condition
+~as~theG-&%\"cG6#\"\"$6$7%%#a1G%#a2G%#a3G7%!\"\"\"\"!\"\"\"%4the~resul
+t~follows.G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%en====================
+======================================G" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6#%H=======================================G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%&LEMMAG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6$%3The~coeff
+icient~ofG*(%#x1G!\"#%#x2G\"\"\"%#x3GF(" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6#%4in~the~expansion~ofG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#*.),&
+\"\"\"F&*&%#x1GF&%#x2G!\"\"F*%#a2GF&),&F&F&*&F)F&F(F*F*%#a1GF&),&F&F&*
+&F(F&%#x3GF*F*%#a3GF&),&F&F&*&F3F&F(F*F*F/F&),&F&F&*&F)F&F3F*F*F4F&),&
+F&F&*&F3F&F)F*F*F+F&" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%%is:~G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#*2%#a1G\"\"\",(F%F%%#a2GF%%#a3GF%!\"\"
+,(\"\"#F%F'F%F(F%F),(F(F%F'F%*&F+F%F$F%F%F%-%*factorialG6#,(F$F%F'F%F(
+F%F%-F/6#F$F)-F/6#F'F)-F/6#F(F)" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%J=
+========================================G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%'PROOF:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%(Define:G
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6$-%#CTG6#%\"XG%9=~the~constant~term
+~of~XG" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/-&%\"FG6#\"\"$6%7%%#x1G%#x2
+G%#x3G7%%#a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G*4)F+,$F3!\"\"\"\"\")F,,$F4F9F
+:)F-,$F5F9F:),&F:F:*&F+F:F,F9F9F0F:),&F:F:*&F,F:F+F9F9F/F:),&F:F:*&F+F
+:F-F9F9F1F:),&F:F:*&F-F:F+F9F9F/F:),&F:F:*&F,F:F-F9F9F1F:),&F:F:*&F-F:
+F,F9F9F0F:" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"FG6#\"\"#6%7$%#x1G
+%#x2G7$%#a1G%#a2G7$%#b1G%#b2G**)F+,$F1!\"\"\"\"\")F,,$F2F6F7),&F7F7*&F
++F7F,F6F6F/F7),&F7F7*&F,F7F+F6F6F.F7" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#/-&%\"cG6#\"\"$6$7%%#a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G-%#CTG6#-&%\"FGF'
+6%7%%#x1G%#x2G%#x3GF*F." }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#
+\"\"#6$7$%#a1G%#a2G7$%#b1G%#b2G-%#CTG6#-&%\"FGF'6%7$%#x1G%#x2GF*F-" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"dG6#\"\"$6$7%%#a1G%#a2G%#a3G7%!
+\"#\"\"\"F0*2F+F0,(F0F0F,F0F-F0!\"\",(\"\"#F0F,F0F-F0F3,(F-F0F,F0*&F5F
+0F+F0F0F0-%*factorialG6#,(F+F0F,F0F-F0F0-F96#F+F3-F96#F,F3-F96#F-F3" }
+}{PARA 11 "" 1 "" {XPPMATH 20 "6#%I-----------------------------------
+-----G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%jnIt~is~easily~verified~tha
+t~we~have~the~following~recursion,~forG" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6&2\"\"\"%#a1G2F$%#a2G2F$%#a3G%\"~G" }}{PARA 12 "" 1 "" {XPPMATH 
+20 "6#/-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G%#a3G7%%#b1G%#b2G%
+#b3G,(-F%6%F*7%,&F/\"\"\"F;!\"\"F0F1F2F;-F%6%F*7%F/,&F;F<F0F;F1F2F;-F%
+6%F*7%F/F0,&F;F<F1F;F2F;" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%jnand~thu
+s,~by~applying~the~constant~term~operator~to~both~sides,G" }}{PARA 12 
+"" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G%
+#a3G7%%#b1G%#b2G%#b3G,(-F%6%F*7%,&F/\"\"\"F;!\"\"F0F1F2F;-F%6%F*7%F/,&
+F;F<F0F;F1F2F;-F%6%F*7%F/F0,&F;F<F1F;F2F;" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%H---------------------------------------G" }}{PARA 11 
+"" 1 "" {XPPMATH 20 "6#%[oBy~explicit~series~expansion,~we~obtain~the~
+boundary~conditions:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%
+\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%\"\"!%#a2G%#a3G7%!\"#\"\"\"F7-F%6#F2" 
+}}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%\"FG6#\"\"$6%7%%#x1G%#x2
+G%#x3G7%%#a1G\"\"!%#a3G7%!\"#\"\"\"F7-F%6#*&-&F)6#\"\"#6%7$F.F07$F2F47
+$F3F3F7,&*(F0F6F.F>F4F7!\"\"*(F0FEF.F7F2F7FEF7" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/-%#CTG6#-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G
+\"\"!7%!\"#\"\"\"F7-F%6#*&-&F)6#\"\"#6%7$F.F/7$F2F37$F4F4F7,&*(F/F6F.F
+>F3F7!\"\"*(F/FEF.F7F2F7FEF7" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%)and~
+thusG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%\"\"!%#a2G
+%#a3G7%!\"#\"\"\"F0F+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"
+\"$6$7%%#a1G\"\"!%#a3G7%!\"#\"\"\"F0,&*&-&F&6#\"\"#6$7$F+F-7$F6F/F0F-F
+0!\"\"*&-F46$F87$F0F:F0F+F0F:" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%
+\"cG6#\"\"$6$7%%#a1G%#a2G\"\"!7%!\"#\"\"\"F0,&*&-&F&6#\"\"#6$7$F+F,7$F
+6F/F0F,F0!\"\"*&-F46$F87$F0F:F0F+F0F:" }}{PARA 11 "" 1 "" {XPPMATH 20 
+"6#%I----------------------------------------G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%3Initial~condition:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "
+6#/-&%\"cG6#\"\"$6$7%\"\"!F+F+7%!\"#\"\"\"F.F+" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%I----------------------------------------G" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6%%*Since~theG-&%\"dG6#\"\"$6$7%%#a1G%#a2G%#a3
+G7%!\"#\"\"\"F0%Rsatisfy~the~same~recursions,~boundary~conditions,G" }
+}{PARA 11 "" 1 "" {XPPMATH 20 "6%%=and~initial~condition~as~theG-&%\"c
+G6#\"\"$6$7%%#a1G%#a2G%#a3G7%!\"#\"\"\"F0%4the~result~follows.G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%en===================================
+=======================G" }}}}}{SECT 1 {PARA 3 "" 0 "" {TEXT -1 10 "Tu
+rboDyson" }}{EXCHG {PARA 203 "" 0 "" {TEXT 204 112 "Let b = [b1,b2,b3,
+...,bn] be an n-dimension vector whose components sum to zero.  The ve
+ctor b is said to be in " }{TEXT 205 15 "canonical form " }{TEXT 204 
+58 "if its components are in nondecreasing order.  Define the " }
+{TEXT 205 11 "complexity " }{TEXT 204 346 "of b to be the sum of its p
+ositive components. `TurboDyson(n,C)` exploits symmetries and algebrai
+c relations to find (and store) the coefficients of x1^b1 * x2^b2 * . \+
+. . * xn^bn for all vectors b of complexity less than or equal to C.  \+
+Every time the coefficient corresponding to a new canonical vector is \+
+calculated, screen output is generated." }}}{PARA 0 "" 0 "" {TEXT -1 
+0 "" }}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 16 "TurboDyson(3,4);" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6%7%\"\"!F$F$%$-->G\"\"\"" }}{PARA 11 "
+" 1 "" {XPPMATH 20 "6%7%!\"\"\"\"\"\"\"!%$-->G,$*&%#a1GF%,(F%F%%#a2GF%
+%#a3GF%F$F$" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%%@Canonical~vectors~of~
+complexityG\"\"#7%7%!\"#\"\"!F$7%F'\"\"\"F*7%!\"\"F,F$" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6%7%!\"#\"\"\"F%%$-->G**%#a1GF%,(F%F%%#a2GF%%#a3GF%!
+\"\",(\"\"#F%F*F%F+F%F,,(F+F%F*F%*&F.F%F(F%F%F%" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6%7%!\"#\"\"!\"\"#%$-->G,$*,%#a1G\"\"\",2F+F+%#a2GF+%#a3G
+F+F*!\"\"*&F*F+F-F+F+*&F*F+F.F+F/*$)F-F&F+F+*&F-F+F.F+F+F+,&F+F+F.F+F/
+,(F&F+F-F+F.F+F/,(F+F+F-F+F.F+F/F/" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%
+7%!\"\"F$\"\"#%$-->G*.%#a1G\"\"\"%#a2GF),*F%F)*&F%F)%#a3GF)F)F(F)F*F)F
+),&F)F)F-F)F$,(F)F)F*F)F-F)F$,(F)F)F(F)F-F)F$" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6%%@Canonical~vectors~of~complexityG\"\"$7%7%!\"$\"\"!F$7
+%F'\"\"\"\"\"#7%!\"#!\"\"F$" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%7%!\"$
+\"\"\"\"\"#%$-->G*0%#a1GF%,&F)F%F%!\"\"F%,(F%F%%#a2GF%%#a3GF%F+,(F&F%F
+-F%F.F%F+,(\"\"$F%F-F%F.F%F+,2*&F&F%F.F%F+*&F&F%)F.F&F%F+F-F+*&F-F%F.F
+%F+*$)F-F&F%F%*&F1F%F)F%F+*(F1F%F)F%F.F%F+*&F)F%F-F%F%F%,&F%F%F.F%F+" 
+}}{PARA 12 "" 1 "" {XPPMATH 20 "6%7%!\"$\"\"!\"\"$%$-->G*.%#a1G\"\"\",
+:\"\"#!\"\"*(F&F*)F)F,F*%#a2GF*F**&F/F*%#a3GF*F-*(F&F*F)F*)F0F,F*F***F
+&F*F)F*F2F*F0F*F**&F&F*F)F*F**&F&F*F0F*F-*&F,F*F2F*F-*(F&F*F)F*F2F*F**
+(F&F*F0F*F2F*F-*$F/F*F-*&F&F*F4F*F-F*,(F*F*F0F*F2F*F-,(F,F*F0F*F2F*F-,
+(F&F*F0F*F2F*F-,&F*F*F2F*F-" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%7%!\"#!
+\"\"\"\"$%$-->G,$*0%#a1G\"\"\"%#a2GF+,4*$)F,\"\"#F+F%*&F0F+)F*F0F+F+*&
+F,F+%#a3GF+F%*&F*F+F,F+F+*(F&F+F*F+F4F+F+F0F%*&F0F+F*F+F+*&F0F+F4F+F%*
+&F0F+F,F+F%F+,&F+F+F4F+F%,(F0F+F,F+F4F+F%,(F+F+F,F+F4F+F%,(F+F+F*F+F4F
++F%F%" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%%@Canonical~vectors~of~comple
+xityG\"\"%7'7%!\"%\"\"!F$7%F'\"\"\"\"\"$7%F'\"\"#F-7%!\"$!\"\"F$7%!\"#
+F2F$" }}{PARA 12 "" 1 "" {XPPMATH 20 "6%7%!\"%\"\"\"\"\"$%$-->G,$*2%#a
+1GF%,&F*F%F%!\"\"F%,(F%F%%#a2GF%%#a3GF%F,,(\"\"#F%F.F%F/F%F,,(F&F%F.F%
+F/F%F,,(\"\"%F%F.F%F/F%F,,D*&\"\"'F%F/F%F%*&F7F%)F/F1F%F%*&F1F%F.F%F%*
+(F&F%F.F%F/F%F%*&F.F%F9F%F%*&F&F%)F.F1F%F,*(F1F%F>F%F/F%F%*$)F.F&F%F%*
+&\"\")F%F*F%F%*(\"\"&F%F*F%F/F%F%*(F&F%F*F%F9F%F,*(F&F%F*F%F.F%F,**F1F
+%F*F%F/F%F.F%F%*(FEF%F*F%F>F%F%*&F4F%)F*F1F%F,*(F4F%FKF%F/F%F,*(F4F%FK
+F%F.F%F%F%,&F%F%F/F%F,F," }}{PARA 12 "" 1 "" {XPPMATH 20 "6%7%!\"%\"\"
+!\"\"%%$-->G*2%#a1G\"\"\",ho\"#7!\"\"*&\"\"'F*)%#a3G\"\"#F*F-*(\"#AF*)
+F)F2F*%#a2GF*F**(\"#8F*)F6F2F*F1F*F-*(\"#6F*F6F*F0F*F-*(\"#=F*F5F*F1F*
+F-*(F;F*F)F*F0F*F**(\"#MF*F)F*F9F*F***\"#TF*F)F*F1F*F6F*F**&F4F*F)F*F*
+*&F4F*F6F*F-*&F=F*F1F*F-*(F8F*F)F*F6F*F**(\"#LF*F)F*F1F*F**(FHF*F6F*F1
+F*F-*&F,F*F5F*F-*&F2F*)F6\"\"$F*F-*&F2F*)F)FMF*F**(F/F*F5F*F0F*F-*(F,F
+*F5F*F9F*F-*(FMF*FOF*F1F*F**(F8F*FOF*F6F*F-**F/F*F5F*F0F*F6F*F-**F&F*F
+5F*F9F*F1F*F-**F/F*FOF*F1F*F6F*F-**F2F*F)F*FLF*F1F*F**$)F6F&F*F-*(F2F*
+FLF*F1F*F-*(F2F*F5F*FLF*F**&FOF*F0F*F**&FOF*F9F*F**&F)F*FYF*F**&F9F*F0
+F*F-**\"#<F*F)F*F6F*F0F*F***F[oF*F)F*F9F*F1F*F**(F)F*F9F*F0F*F***F2F*F
+5F*F6F*F1F*F-*&\"#BF*F9F*F-F*,&F*F*F1F*F-,(F2F*F6F*F1F*F-,(FMF*F6F*F1F
+*F-,(F&F*F6F*F1F*F-,&F2F*F1F*F-,(F*F*F6F*F1F*F-" }}{PARA 12 "" 1 "" 
+{XPPMATH 20 "6%7%!\"%\"\"#F%%$-->G,$*2%#a1G\"\"\",fo*(\"\"%F*)F)F%F*%#
+a2GF*F**(F-F*F.F*%#a3GF*F**(\"\"'F*F)F*)F1F%F*F**(F3F*F)F*)F/F%F*F***
+\"\")F*F)F*F1F*F/F*F**&F3F*F)F*!\"\"*&\"\"$F*F/F*F:*&F<F*F1F*F:*(F-F*F
+)F*F/F*F**(F-F*F)F*F1F*F**(F-F*F/F*F1F*F:*&\"#7F*F.F*F**&F<F*)F/F<F*F*
+*&F3F*)F)F<F*F:*(\"\"(F*F.F*F4F*F:*(FHF*F.F*F6F*F:*(\"\"&F*FFF*F1F*F:*
+(FKF*FFF*F/F*F:*(F-F*F)F*FDF*F:**FKF*F.F*F4F*F/F*F:**FKF*F.F*F6F*F1F*F
+:**F3F*FFF*F1F*F/F*F:*(F)F*FDF*F1F*F:*(F)F*)F1F<F*F/F*F:*&FDF*F1F*F**&
+F.F*FSF*F**&F.F*FDF*F**&FFF*F4F*F**&FFF*F6F*F**(F%F*F6F*F4F*F**&F/F*FS
+F*F**(F-F*F)F*FSF*F:**FKF*F)F*F/F*F4F*F***FKF*F)F*F6F*F1F*F***F%F*F)F*
+F6F*F4F*F:**F%F*F.F*F/F*F1F*F**&F<F*FSF*F*F*,&F*F*F1F*F:,(F%F*F/F*F1F*
+F:,(F<F*F/F*F1F*F:,(F-F*F/F*F1F*F:,&F*F*F/F*F:,(F*F*F/F*F1F*F:F:" }}
+{PARA 12 "" 1 "" {XPPMATH 20 "6%7%!\"$!\"\"\"\"%%$-->G,$*4%#a1G\"\"\"%
+#a2GF+,V\"\")F%*&F&F+)%#a3G\"\"#F+F%*(\"\"&F+)F,F2F+F1F+F%*(F&F+F,F+F0
+F+F%*(F.F+)F*F2F+F1F+F%*(F.F+F*F+F0F+F+*(\"\"'F+F*F+F5F+F+**\"#6F+F*F+
+F1F+F,F+F+*&\"#8F+F*F+F+*&F=F+F,F+F%*&\"#7F+F1F+F%*(\"#5F+F*F+F,F+F+*(
+\"#BF+F*F+F1F+F+*(F?F+F,F+F1F+F%*&F2F+F8F+F+*$)F,\"\"$F+F%*&\"\"(F+)F*
+FKF+F%*(F&F+F8F+F0F+F%*(F2F+F8F+F5F+F+*(FKF+FNF+F1F+F%*&FNF+F,F+F+*&F*
+F+FJF+F+**F&F+F*F+F,F+F0F+F+**F4F+F*F+F5F+F1F+F+**F2F+F8F+F,F+F1F+F+*&
+F.F+F5F+F%F+,&F+F+F1F+F%,&F2F+F1F+F%,(FKF+F,F+F1F+F%,(F2F+F,F+F1F+F%,(
+F+F+F,F+F1F+F%,(F+F+F*F+F1F+F%F%" }}{PARA 12 "" 1 "" {XPPMATH 20 "6%7%
+!\"#F$\"\"%%$-->G*4%#a1G\"\"\"%#a2GF),fnF%F)*&\"\"#F))%#a3GF-F)F)*(\"
+\"'F))F(F-F)F*F)F)*(F1F))F*F-F)F/F)!\"\"*(\"\"$F)F*F)F.F)F5*(F1F)F2F)F
+/F)F5*(F7F)F(F)F.F)F5*(F1F)F(F)F4F)F)**\"#7F)F(F)F/F)F*F)F)*&F7F)F(F)F
+5*&F7F)F*F)F5*&F1F)F/F)F)*(F%F)F(F)F*F)F)*(\"\"(F)F(F)F/F)F5*(FBF)F*F)
+F/F)F5*&F1F)F2F)F5*&F7F))F*F7F)F5*&F7F))F(F7F)F5*&F2F)F.F)F5*(F-F)F2F)
+F4F)F)*&FHF)F/F)F5*&FHF)F*F)F)*&F(F)FFF)F)*&FFF)F/F)F5*&F4F)F.F)F5**F1
+F)F(F)F*F)F.F)F)**\"\"&F)F(F)F4F)F/F)F)**FRF)F2F)F*F)F/F)F)*&F1F)F4F)F
+5F),&F)F)F/F)F5,&F-F)F/F)F5,(F-F)F*F)F/F)F5,(F-F)F(F)F/F)F5,(F)F)F*F)F
+/F)F5,(F)F)F(F)F/F)F5" }}}{EXCHG {PARA 203 "" 0 "" {TEXT 204 161 "Noti
+ce that if we later require the coefficients corresponding to vectors \+
+of complexity at most 5, only the newly calculated results will genera
+te screen output:" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 16 "TurboD
+yson(3,5);" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%7%\"\"!F$F$%$-->G\"\"\"
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%7%!\"\"\"\"\"\"\"!%$-->G,$*&%#a1GF
+%,(F%F%%#a2GF%%#a3GF%F$F$" }}{PARA 11 "" 1 "" {XPPMATH 20 "6%%@Canonic
+al~vectors~of~complexityG\"\"#7%7%!\"#\"\"!F$7%F'\"\"\"F*7%!\"\"F,F$" 
+}}{PARA 11 "" 1 "" {XPPMATH 20 "6%%@Canonical~vectors~of~complexityG\"
+\"$7%7%!\"$\"\"!F$7%F'\"\"\"\"\"#7%!\"#!\"\"F$" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6%%@Canonical~vectors~of~complexityG\"\"%7'7%!\"%\"\"!F$7
+%F'\"\"\"\"\"$7%F'\"\"#F-7%!\"$!\"\"F$7%!\"#F2F$" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6%%@Canonical~vectors~of~complexityG\"\"&7'7%!\"&\"\"!F$7
+%F'\"\"\"\"\"%7%F'\"\"#\"\"$7%!\"%!\"\"F$7%!\"$!\"#F$" }}{PARA 12 "" 
+1 "" {XPPMATH 20 "6%7%!\"&\"\"\"\"\"%%$-->G,$*8%#a1GF%,&F*F%F%!\"\"F%,
+&\"\"#F,F*F%F%,(F%F%%#a2GF%%#a3GF%F,,(F.F%F0F%F1F%F,,(\"\"$F%F0F%F1F%F
+,,(F&F%F0F%F1F%F,,(\"\"&F%F0F%F1F%F,,fn*&\"#OF%)F1F.F%F,*(\"#@F%)F*F.F
+%F0F%F,*(\"\"*F%)F0F.F%F1F%F,*(\"#:F%F0F%F;F%F,*(FCF%F>F%F1F%F%*(F4F%F
+*F%F;F%F,*(\"#FF%F*F%FAF%F,**\"#=F%F*F%F1F%F0F%F,*&\"#IF%F*F%F,*&\"\"'
+F%F0F%F,*&\"#CF%F1F%F,*(F7F%F*F%F0F%F%*(\"#PF%F*F%F1F%F,*(\"#<F%F0F%F1
+F%F,*&\"#5F%F>F%F%*&FMF%)F0F4F%F,*(F7F%F>F%F;F%F%*&F>F%FAF%F%*(F.F%F*F
+%FXF%F%*$)F0F&F%F%*(F.F%FXF%F1F%F,*(\"\"(F%FAF%F;F%F,*(F&F%F0F%)F1F4F%
+F,*(F&F%F*F%F\\oF%F%**FVF%F*F%F0F%F;F%F,**\"#7F%F*F%FAF%F1F%F,**FVF%F>
+F%F0F%F1F%F,*&F`oF%F\\oF%F,*&\"#6F%FAF%F%F%,&F.F%F1F%F,,&F%F%F1F%F,F,
+" }}{PARA 12 "" 1 "" {XPPMATH 20 "6%7%!\"&\"\"!\"\"&%$-->G,$*4%#a1G\"
+\"\",`q\"#[F+*&\"#CF+)%#a3G\"\"#F+F+*(\"#vF+)F*F2F+%#a2GF+!\"\"*(\"#qF
++)F6F2F+F1F+F+*(\"#]F+F6F+F0F+F+*(\"$0\"F+F5F+F1F+F+*(F<F+F*F+F0F+F7*(
+\"$&>F+F*F+F:F+F7**\"$X#F+F*F+F1F+F6F+F7**\"#5F+)F*\"\"$F+F0F+F6F+F7**
+F&F+F5F+F:F+F0F+F+**FEF+F5F+)F6FGF+F1F+F+*&\"$+\"F+F*F+F7*&FLF+F6F+F+*
+&\"#sF+F1F+F+*(FLF+F*F+F6F+F7*(\"$]\"F+F*F+F1F+F7*(FRF+F6F+F1F+F+*&F9F
++F5F+F+**FEF+F1F+)F*\"\"%F+F6F+F7*&\"#?F+FJF+F+*&FYF+FFF+F7*(\"#NF+F5F
++F0F+F+*(\"$5\"F+F5F+F:F+F+*(\"#IF+FFF+F1F+F7*(FLF+FFF+F6F+F+*(FEF+F*F
++FJF+F7**\"#bF+F5F+F0F+F6F+F+**FfnF+F5F+F:F+F1F+F+**FYF+FFF+F1F+F6F+F+
+**FjnF+F*F+FJF+F1F+F7*&FEF+)F6FWF+F+*(FYF+FJF+F1F+F+*(FYF+F5F+FJF+F7*(
+FEF+FFF+F0F+F7*(FjnF+FFF+F:F+F7*(\"#:F+F*F+FcoF+F7*(FEF+F:F+F0F+F+**\"
+#&*F+F*F+F6F+F0F+F7**F>F+F*F+F:F+F1F+F7**FioF+F*F+F:F+F0F+F7**\"#&)F+F
+5F+F6F+F1F+F+*(FGF+F1F+FVF+F+*(\"#DF+F6F+FVF+F7*&F2F+FVF+F+*&FhnF+F:F+
+F+*(F&F+F5F+FcoF+F+*(FEF+FFF+FJF+F+*&F0F+FVF+F+*(F&F+F:F+FVF+F+F+,(F+F
++F6F+F1F+F7,(F2F+F6F+F1F+F7,(FGF+F6F+F1F+F7,(FWF+F6F+F1F+F7,(F&F+F6F+F
+1F+F7,&F2F+F1F+F7,&F+F+F1F+F7F7" }}{PARA 12 "" 1 "" {XPPMATH 20 "6%7%!
+\"&\"\"$\"\"#%$-->G*8%#a1G\"\"\",&F)F*F*!\"\"F*,&F&F,F)F*F*,(F*F*%#a2G
+F*%#a3GF*F,,(F&F*F/F*F0F*F,,(F%F*F/F*F0F*F,,(\"\"%F*F/F*F0F*F,,(\"\"&F
+*F/F*F0F*F,,Z*&F&F*)F0F&F*F,*(\"\"*F*)F)F&F*F/F*F,*&)F/F&F*F0F*F,*&F/F
+*F9F*F**(F6F*F<F*F0F*F,*(F6F*F)F*F9F*F,*(\"#8F*F)F*F>F*F,**\"\"'F*F)F*
+F0F*F/F*F,*&\"#5F*F)F*F**&FEF*F/F*F**&F4F*F0F*F**(F4F*F)F*F/F*F,*(F&F*
+F)F*F0F*F,*(FEF*F/F*F0F*F**&FGF*F<F*F,*&FEF*)F/F%F*F,*(F6F*F<F*F9F*F**
+&F<F*F>F*F**&F)F*FOF*F**(F%F*FOF*F0F*F,*(F4F*F>F*F9F*F,*&F/F*)F0F%F*F*
+*(\"\"(F*F)F*FVF*F***F6F*F)F*F/F*F9F*F,**\"#6F*F)F*F>F*F0F*F,**FGF*F<F
+*F/F*F0F*F,*&F4F*FVF*F,*&F&F*)F0F4F*F*F*,&F*F*F0F*F,,&F*F*F/F*F," }}
+{PARA 12 "" 1 "" {XPPMATH 20 "6%7%!\"&\"\"#\"\"$%$-->G*4%#a1G\"\"\",hq
+*(F%F*)%#a2GF%F*%#a3GF*F**(F%F*F.F*)F/F%F*!\"\"*(\"#EF*F)F*F1F*F2*(\"
+\"%F*F)F*F-F*F2**\"#IF*F)F*F/F*F.F*F2**\"#6F*)F)F&F*F1F*F.F*F2**\"\"&F
+*F;F*F/F*F-F*F2**F6F*)F)F%F*F-F*F1F*F2*(F?F*)F.F&F*F/F*F**&\"#?F*F)F*F
+**&\"\")F*F.F*F**&\"#7F*F/F*F**(\"#;F*F)F*F.F*F2*(F4F*F)F*F/F*F2*(FGF*
+F.F*F/F*F**&\"#]F*F?F*F2**F&F*F?F*)F/F&F*F.F*F2**\"#5F*F/F*)F)F6F*F.F*
+F2*&FEF*FAF*F2*&\"#SF*F;F*F**(\"#TF*F?F*F1F*F**(\"#BF*F?F*F-F*F**(FYF*
+F;F*F/F*F**(\"#8F*F;F*F.F*F**(F4F*F)F*FAF*F***\"#KF*F?F*F1F*F.F*F***FI
+F*F?F*F-F*F/F*F***\"#CF*F;F*F/F*F.F*F***F&F*F)F*FAF*F/F*F2**\"\"*F*F)F
+*FOF*F.F*F**&F6F*)F.F6F*F**(F%F*FAF*F/F*F**(F_oF*F?F*FOF*F2*(\"#DF*F?F
+*FAF*F2*(FIF*F;F*F1F*F2*(FCF*F;F*F-F*F2*(\"\"'F*F)F*FaoF*F2*(FEF*F-F*F
+1F*F2*(FioF*F.F*FOF*F2*(FCF*F)F*FOF*F***\"#>F*F)F*F.F*F1F*F2**FfnF*F)F
+*F-F*F/F*F2**FGF*F)F*F-F*F1F*F***F6F*F?F*F.F*F/F*F**&FGF*FOF*F2*(F_oF*
+F/F*FRF*F2*(F=F*F.F*FRF*F2*&FQF*FRF*F2*&F6F*F-F*F2*(F%F*F?F*FaoF*F**&F
+;F*FOF*F**(\"\"(F*F;F*FAF*F**&F1F*FRF*F**(F=F*F-F*FRF*F*F*,(F*F*F.F*F/
+F*F2,(F%F*F.F*F/F*F2,(F&F*F.F*F/F*F2,(F6F*F.F*F/F*F2,(F=F*F.F*F/F*F2,&
+F*F*F/F*F2,&F*F*F.F*F2" }}{PARA 12 "" 1 "" {XPPMATH 20 "6%7%!\"%!\"\"
+\"\"&%$-->G*6%#a1G\"\"\"%#a2GF*,^p\"#CF**&\"#7F*)%#a3G\"\"#F*F**(\"\"'
+F*)F)F2F*F+F*F**(\"#DF*)F+F2F*F1F*F**(\"#<F*F+F*F0F*F**(\"#aF*F5F*F1F*
+F**(\"#FF*F)F*F0F*F%*(\"#UF*F)F*F8F*F%**\"#lF*F)F*F1F*F+F*F%*&\"#[F*F)
+F*F%*&\"#SF*F+F*F**&\"#OF*F1F*F**(\"#\\F*F)F*F+F*F%*(\"#\")F*F)F*F1F*F
+%*(\"#^F*F+F*F1F*F**&F/F*F5F*F**&\"\")F*)F+\"\"$F*F**&F-F*)F)FSF*F**(
+\"#?F*F5F*F0F*F**(F&F*FUF*F1F*F%*&FUF*F+F*F%*(\"#5F*F)F*FRF*F%**FenF*F
+5F*F0F*F+F*F***F/F*F5F*F8F*F1F*F***FenF*FUF*F1F*F+F*F***F2F*F)F*FRF*F1
+F*F%*$)F+\"\"%F*F**(F2F*FRF*F1F*F**(F2F*F5F*FRF*F**(F&F*FUF*F0F*F%*(\"
+\"(F*FUF*F8F*F**&F)F*F[oF*F%*&F8F*F0F*F***F>F*F)F*F+F*F0F*F%**\"#PF*F)
+F*F8F*F1F*F%*(F)F*F8F*F0F*F%**F\\oF*F5F*F+F*F1F*F**(F\\oF*F1F*)F)F\\oF
+*F%*(F\\oF*F+F*FjoF*F**&F/F*FjoF*F%*&\"#NF*F8F*F*F*,&F*F*F1F*F%,(F2F*F
++F*F1F*F%,(FSF*F+F*F1F*F%,(F\\oF*F+F*F1F*F%,&F2F*F1F*F%,(F*F*F+F*F1F*F
+%,(F*F*F)F*F1F*F%" }}{PARA 12 "" 1 "" {XPPMATH 20 "6%7%!\"$!\"#\"\"&%$
+-->G,$*6%#a1G\"\"\"%#a2GF+,`p\"\")!\"\"*&\"\"%F+)%#a3G\"\"#F+F/*(\"\"'
+F+)F*F4F+F,F+F/*(\"#=F+)F,F4F+F3F+F+*(F&F+F,F+F2F+F+*&F7F+F3F+F/*(\"\"
+*F+F*F+F2F+F+*(\"#?F+F*F+F:F+F/**\"#JF+F*F+F3F+F,F+F/*&\"#7F+F*F+F+*&F
+1F+F,F+F+*&FDF+F3F+F/*(\"#6F+F*F+F,F+F/*(\"#BF+F*F+F3F+F+*(FHF+F,F+F3F
++F+*&\"\"(F+F7F+F+*&FDF+)F,\"\"$F+F+*&F6F+)F*FPF+F/*(F1F+F7F+F2F+F/*(F
+4F+F7F+F:F+F+*(F>F+FRF+F3F+F/*(\"#5F+FRF+F,F+F+*(FHF+F*F+FOF+F/**FWF+F
+7F+F2F+F,F+F+**F&F+F7F+F:F+F3F+F+**FHF+FRF+F3F+F,F+F+**FMF+F*F+FOF+F3F
++F/*&F4F+)F,F1F+F+*(FMF+FOF+F3F+F+*&F7F+FOF+F/*&FRF+F2F+F/*(F1F+FRF+F:
+F+F+*(F4F+F*F+FhnF+F/*(F&F+F:F+F2F+F+**\"#:F+F*F+F,F+F2F+F/**FJF+F*F+F
+:F+F3F+F/**F&F+F*F+F:F+F2F+F/**F>F+F7F+F,F+F3F+F+*&F3F+)F*F1F+F/*(FPF+
+F,F+FeoF+F+*&F&F+FeoF+F/*&\"#9F+F:F+F+F+,&F+F+F3F+F/,&F4F+F3F+F/,(FPF+
+F,F+F3F+F/,(F4F+F,F+F3F+F/,(F4F+F*F+F3F+F/,(F+F+F,F+F3F+F/,(F+F+F*F+F3
+F+F/F/" }}}{EXCHG {PARA 203 "" 0 "" {TEXT 204 456 "Depending on the sp
+eed of your system, it may have taken several minutes to execute the p
+receeding operation.  Now that that work has been accomplished, it nee
+d not be repeated.  For example if we want to generate a paper stating
+ and proving a theorem about, say, the coefficient of x^(-3) * y^(-2) \+
+* z^5 in the three-dimensional Dyson product ((1-y/x)*(1-z/x))^a1 * ((
+1-x/y)*(1-z/y))^a2  * ((1-x/z)(1-y/z))^a3, the required result is reca
+lled immediately." }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 20 "WriteP
+aper(-3,-2,5);" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%FA~THEOREM~BASED~ON
+~A~VARIATION~OF~THEG" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/%\"NG\"\"$" }
+}{PARA 11 "" 1 "" {XPPMATH 20 "6#%BCASE~OF~THE~1962~DYSON~CONJECTUREG
+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%4by~Shalosh~B.~EkhadG" }}{PARA 
+11 "" 1 "" {XPPMATH 20 "6#%H=======================================G" 
+}}{PARA 11 "" 1 "" {XPPMATH 20 "6#%(THEOREMG" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6$%3The~coefficient~ofG*(%#x1G!\"$%#x2G!\"#%#x3G\"\"&" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%4in~the~expansion~ofG" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#*.),&\"\"\"F&*&%#x1GF&%#x2G!\"\"F*%#a2GF&),&F&F&*&
+F)F&F(F*F*%#a1GF&),&F&F&*&F(F&%#x3GF*F*%#a3GF&),&F&F&*&F3F&F(F*F*F/F&)
+,&F&F&*&F)F&F3F*F*F4F&),&F&F&*&F3F&F)F*F*F+F&" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%%is:~G" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#,$*>%#a1G\"
+\"\"%#a2GF&,`p\"\")!\"\"*&\"\"%F&)%#a3G\"\"#F&F**(\"\"'F&)F%F/F&F'F&F*
+*(\"#=F&)F'F/F&F.F&F&*(\"\"&F&F'F&F-F&F&*&F2F&F.F&F**(\"\"*F&F%F&F-F&F
+&*(\"#?F&F%F&F5F&F***\"#JF&F%F&F.F&F'F&F**&\"#7F&F%F&F&*&F,F&F'F&F&*&F
+@F&F.F&F**(\"#6F&F%F&F'F&F**(\"#BF&F%F&F.F&F&*(FDF&F'F&F.F&F&*&\"\"(F&
+F2F&F&*&F@F&)F'\"\"$F&F&*&F1F&)F%FLF&F**(F,F&F2F&F-F&F**(F/F&F2F&F5F&F
+&*(F:F&FNF&F.F&F**(\"#5F&FNF&F'F&F&*(FDF&F%F&FKF&F***FSF&F2F&F-F&F'F&F
+&**F7F&F2F&F5F&F.F&F&**FDF&FNF&F.F&F'F&F&**FIF&F%F&FKF&F.F&F**&F/F&)F'
+F,F&F&*(FIF&FKF&F.F&F&*&F2F&FKF&F**&FNF&F-F&F**(F,F&FNF&F5F&F&*(F/F&F%
+F&FZF&F**(F7F&F5F&F-F&F&**\"#:F&F%F&F'F&F-F&F***FFF&F%F&F5F&F.F&F***F7
+F&F%F&F5F&F-F&F***F:F&F2F&F'F&F.F&F&*&F.F&)F%F,F&F**(FLF&F'F&FaoF&F&*&
+F7F&FaoF&F**&\"#9F&F5F&F&F&,&F&F&F.F&F*,&F/F&F.F&F*,(FLF&F'F&F.F&F*,(F
+/F&F'F&F.F&F*,(F/F&F%F&F.F&F*,(F&F&F'F&F.F&F*,(F&F&F%F&F.F&F*-%*factor
+ialG6#,(F%F&F'F&F.F&F&-F^p6#F%F*-F^p6#F'F*-F^p6#F.F*F*" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#%J=========================================G" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%'PROOF:G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#%(Define:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6$-%#CTG6#%
+\"XG%9=~the~constant~term~of~XG" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/-&
+%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G*4)F+
+,$F3!\"\"\"\"\")F,,$F4F9F:)F-,$F5F9F:),&F:F:*&F+F:F,F9F9F0F:),&F:F:*&F
+,F:F+F9F9F/F:),&F:F:*&F+F:F-F9F9F1F:),&F:F:*&F-F:F+F9F9F/F:),&F:F:*&F,
+F:F-F9F9F1F:),&F:F:*&F-F:F,F9F9F0F:" }}{PARA 11 "" 1 "" {XPPMATH 20 "6
+#/-&%\"FG6#\"\"#6%7$%#x1G%#x2G7$%#a1G%#a2G7$%#b1G%#b2G**)F+,$F1!\"\"\"
+\"\")F,,$F2F6F7),&F7F7*&F+F7F,F6F6F/F7),&F7F7*&F,F7F+F6F6F.F7" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%%#a1G%#a2G%#a3G7%%#
+b1G%#b2G%#b3G-%#CTG6#-&%\"FGF'6%7%%#x1G%#x2G%#x3GF*F." }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"#6$7$%#a1G%#a2G7$%#b1G%#b2G-%#CTG6#-
+&%\"FGF'6%7$%#x1G%#x2GF*F-" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/-&%\"dG
+6#\"\"$6$7%%#a1G%#a2G%#a3G7%!\"$!\"#\"\"&,$*>F+\"\"\"F,F4,`p\"\")!\"\"
+*&\"\"%F4)F-\"\"#F4F7*(\"\"'F4)F+F;F4F,F4F7*(\"#=F4)F,F;F4F-F4F4*(F1F4
+F,F4F:F4F4*&F>F4F-F4F7*(\"\"*F4F+F4F:F4F4*(\"#?F4F+F4FAF4F7**\"#JF4F+F
+4F-F4F,F4F7*&\"#7F4F+F4F4*&F9F4F,F4F4*&FKF4F-F4F7*(\"#6F4F+F4F,F4F7*(
+\"#BF4F+F4F-F4F4*(FOF4F,F4F-F4F4*&\"\"(F4F>F4F4*&FKF4)F,F(F4F4*&F=F4)F
++F(F4F7*(F9F4F>F4F:F4F7*(F;F4F>F4FAF4F4*(FEF4FXF4F-F4F7*(\"#5F4FXF4F,F
+4F4*(FOF4F+F4FVF4F7**FgnF4F>F4F:F4F,F4F4**F1F4F>F4FAF4F-F4F4**FOF4FXF4
+F-F4F,F4F4**FTF4F+F4FVF4F-F4F7*&F;F4)F,F9F4F4*(FTF4FVF4F-F4F4*&F>F4FVF
+4F7*&FXF4F:F4F7*(F9F4FXF4FAF4F4*(F;F4F+F4F^oF4F7*(F1F4FAF4F:F4F4**\"#:
+F4F+F4F,F4F:F4F7**FQF4F+F4FAF4F-F4F7**F1F4F+F4FAF4F:F4F7**FEF4F>F4F,F4
+F-F4F4*&F-F4)F+F9F4F7*(F(F4F,F4F[pF4F4*&F1F4F[pF4F7*&\"#9F4FAF4F4F4,&F
+4F4F-F4F7,&F;F4F-F4F7,(F(F4F,F4F-F4F7,(F;F4F,F4F-F4F7,(F;F4F+F4F-F4F7,
+(F4F4F,F4F-F4F7,(F4F4F+F4F-F4F7-%*factorialG6#,(F+F4F,F4F-F4F4-Fhp6#F+
+F7-Fhp6#F,F7-Fhp6#F-F7F7" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%I--------
+--------------------------------G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%
+jnIt~is~easily~verified~that~we~have~the~following~recursion,~forG" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6&2\"\"\"%#a1G2F$%#a2G2F$%#a3G%\"~G" }}
+{PARA 12 "" 1 "" {XPPMATH 20 "6#/-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%%#
+a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G,(-F%6%F*7%,&F/\"\"\"F;!\"\"F0F1F2F;-F%6
+%F*7%F/,&F;F<F0F;F1F2F;-F%6%F*7%F/F0,&F;F<F1F;F2F;" }}{PARA 11 "" 1 "
+" {XPPMATH 20 "6#%jnand~thus,~by~applying~the~constant~term~operator~t
+o~both~sides,G" }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6%7%%
+#x1G%#x2G%#x3G7%%#a1G%#a2G%#a3G7%%#b1G%#b2G%#b3G,(-F%6%F*7%,&F/\"\"\"F
+;!\"\"F0F1F2F;-F%6%F*7%F/,&F;F<F0F;F1F2F;-F%6%F*7%F/F0,&F;F<F1F;F2F;" 
+}}{PARA 11 "" 1 "" {XPPMATH 20 "6#%H----------------------------------
+-----G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%[oBy~explicit~series~expans
+ion,~we~obtain~the~boundary~conditions:G" }}{PARA 11 "" 1 "" {XPPMATH 
+20 "6#/-%#CTG6#-&%\"FG6#\"\"$6%7%%#x1G%#x2G%#x3G7%\"\"!%#a2G%#a3G7%!\"
+$!\"#\"\"&-F%6#F2" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%\"FG6
+#\"\"$6%7%%#x1G%#x2G%#x3G7%%#a1G\"\"!%#a3G7%!\"$!\"#\"\"&-F%6#F3" }}
+{PARA 12 "" 1 "" {XPPMATH 20 "6#/-%#CTG6#-&%\"FG6#\"\"$6%7%%#x1G%#x2G%
+#x3G7%%#a1G%#a2G\"\"!7%!\"$!\"#\"\"&-F%6#*&-&F)6#\"\"#6%7$F.F/7$F2F37$
+F4F4\"\"\",hn*,\"\"(FD\"#C!\"\"F/F6F.F+F3F+FI**\"$?\"FIF/F?F.F7F2F8FI*
+*\"#7FIF/F?F.F7F2\"\"%FD**F8FIF/F6F.F+F3FDFI*,F8FDFMFIF/F6F.F+F3F?FD**
+FMFIF/F6F.F+F3FNFD**FKFIF/F6F.F+F3F8FI*,F8FDFMFIF/F?F.F7F2F?FD*,FGFDFH
+FIF/F?F.F7F2F+FI**F8FIF/F?F.F7F2FDFI*(FNFIF2F?F3FDFI*(\"\"'FIF2FDF3F?F
+I*(FXFIF2FDF3FDFD*(FNFIF2F?F3F?FD*(FMFIF2F+F3FDFD*(FMFIF2F+F3F?FI*,FNF
+IF/F7F.F?F2FDF3FDFD*.\"#6FDFHFIF/F7F.F?F2FDF3F?FI*,FNFIF/F7F.F?F2FDF3F
++FD*,FHFIF/F7F.F?F2FDF3FNFI*,FMFIF/FIF.FDF2FDF3F+FD*,FNFIF/FDF.FIF2F+F
+3FDFD*,FHFIF/FDF.FIF2FNF3FDFI*,FXFIF/FIF.FDF2F?F3FDFI*,FNFIF/FDF.FIF2F
+DF3FDFD*.FinFDFHFIF/FDF.FIF2F?F3FDFI*,FNFIF/FIF.FDF2F?F3F?FD*,FMFIF/FI
+F.FDF2F?F3F+FI*,FNFIF/FIF.FDF2FDF3F?FI*,FXFIF/FIF.FDF2FDF3FDFDFD" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#%)and~thusG" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%\"\"!%#a2G%#a3G7%!\"$!\"#\"\"&F+" }}
+{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%%#a1G\"\"!%#a3G7%!
+\"$!\"#\"\"&F," }}{PARA 12 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"\"$6$7%%
+#a1G%#a2G\"\"!7%!\"$!\"#\"\"&,hn*&#\"\"(\"#C\"\"\"*&-&F&6#\"\"#6$7$F+F
+,7$F(F/F7)F,F(F7F7!\"\"*&#F7\"$?\"F7*&-F:6$F>7$F0F<F7)F+F1F7F7FA*&#F7
+\"#7F7*&FFF7)F+\"\"%F7F7F7*&#F7F1F7*&F9F7F,F7F7FA*&#F1FLF7*&F9F7)F,F<F
+7F7F7*&FKF7*&F9F7)F,FOF7F7F7*&#F7FDF7*&F9F7)F,F1F7F7FA*&FTF7*&FFF7)F+F
+<F7F7F7*&#F5F6F7*&FFF7)F+F(F7F7FA*&#F7F1F7*&FFF7F+F7F7FA*&#F7FOF7*(-F:
+6$F>7$F7FAF7FjnF7FVF7F7F7*&#F7FLF7*(FeoF7FjnF7F@F7F7FA*&#F7FOF7*(FeoF7
+F+F7FVF7F7FA*&#F7\"\"'F7*(FeoF7F+F7F,F7F7F7*&#F7F6F7*(-F:6$F>7$FAF7F7F
+NF7F,F7F7FA*&#F7F`pF7*(FeoF7FjnF7F,F7F7FA*&FcoF7*(FepF7F+F7F,F7F7F7*&#
+\"#6F6F7*(FepF7FjnF7F,F7F7FA*&FcoF7*(-F:6$F>7$F<F0F7F+F7F,F7F7F7*&#F_q
+F6F7*(FcqF7F+F7FVF7F7FA*&FcoF7*(FcqF7F+F7F@F7F7F7*&#F7F6F7*(FcqF7F+F7F
+YF7F7FA*&FKF7*(FeoF7F+F7F@F7F7F7*&FcoF7*(FepF7F^oF7F,F7F7F7*&#F7FOF7*(
+-F:6$F>7$F-F-F7FjnF7F,F7F7FA*&#F7F`pF7*(FerF7F+F7FVF7F7FA*&F_pF7*(FerF
+7F+F7F,F7F7F7*&FcoF7*(FerF7FjnF7FVF7F7F7*&FKF7*(FerF7F^oF7F,F7F7F7*&#F
+7FLF7*(FerF7F^oF7FVF7F7FA" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%I-------
+---------------------------------G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#
+%3Initial~condition:G" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#/-&%\"cG6#\"
+\"$6$7%\"\"!F+F+7%!\"$!\"#\"\"&F+" }}{PARA 11 "" 1 "" {XPPMATH 20 "6#%
+I----------------------------------------G" }}{PARA 11 "" 1 "" 
+{XPPMATH 20 "6%%*Since~theG-&%\"dG6#\"\"$6$7%%#a1G%#a2G%#a3G7%!\"$!\"#
+\"\"&%Rsatisfy~the~same~recursions,~boundary~conditions,G" }}{PARA 11 
+"" 1 "" {XPPMATH 20 "6%%=and~initial~condition~as~theG-&%\"cG6#\"\"$6$
+7%%#a1G%#a2G%#a3G7%!\"$!\"#\"\"&%4the~result~follows.G" }}{PARA 11 "" 
+1 "" {XPPMATH 20 "6#%en===============================================
+===========G" }}}{EXCHG {PARA 0 "> " 0 "" {MPLTEXT 1 0 0 "" }}}}{PARA 
+200 "" 0 "" {TEXT -1 0 "" }}}{MARK "7 0" 0 }{VIEWOPTS 1 1 0 1 1 1803 
+1 1 1 1 }{PAGENUMBERS 0 1 2 33 1 1 }
