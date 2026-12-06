@@ -1,0 +1,70 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath}
+
+\newcommand{\phibar}{\bar{\phi}}
+
+\title{A Formula for a generalization of the\\Fibonacci sequence}
+
+\begin{document}
+\maketitle
+Recall that the the geometric series sums as follows:
+\begin{equation} \label{gs}
+  \sum_{n=0}^\infty r^n = \frac{1}{1-r}
+\end{equation}
+when $|r|<1$.
+%Let us define $\phi$ to be
+%\[ \phi:= \frac{b+\sqrt{b^2+4c}}{2c} .\]
+%Let us denote 
+%\[ \bar{\phi} := \frac{b-\sqrt{b^2+4c}}{2c}. \]
+%Note that \begin{equation} \label{phiphibar}
+%\phi\bar{\phi} = -\frac{1}{c}.
+%\end{equation}
+
+ Let us define a sequence $\{ a_n \}_{n=0}^\infty$ by
+  \begin{equation} \label{fib} a_0 = 0, \qquad a_1 = 1, \qquad 
+  a_{n+1} = b a_n + c a_{n-1} \mbox{ for $n\geq 1$}, 
+ \end{equation}
+ where $b$ and $c$ are arbitrary constants.
+Thus for $b=c=1$, we obtain the Fibonacci sequence, while for
+$b=2$, $c=1$, we obtain the Pell sequence.
+
+Let us denote by $\mathcal A(x)$ the generating function for 
+$\{ a_n \}$.
+
+\[ \mathcal{A}(x):= \sum_{n=0}^\infty a_n x^n. \]
+Multiply~\eqref{fib} by $x^n$ and sum over $n\geq 1$ to 
+obtain
+\[ \sum_{n=1}^\infty a_{n+1} x^n = b\sum_{n=1}^\infty a_n x^n +
+c\sum_{n=1}^\infty a_{n-1} x^n .\]
+This is equivalent to
+\[
+\frac{1}{x} \big( \mathcal{A}(x) - a_0 - a_1 x \big) = b\mathcal{A}(x) + c x \mathcal{A}(x).
+\]
+
+
+Thus, \begin{align*}
+&\qquad\quad\frac{\mathcal{A}(x) - x}{x}  = b\mathcal{A}(x) + c x \mathcal{A}(x) \\
+&\implies \mathcal{A}(x) - x = b x\mathcal{A}(x) + c x^2 \mathcal{A}(x) \\
+&\implies \mathcal{A}(x) -b x\mathcal{A}(x) - c x^2 \mathcal{A}(x)  = x \\
+&\implies (1- b x- c x^2)\mathcal{A}(x) = x\\
+&\implies \mathcal{A}(x) = \frac{x}{1- b x- c x^2}.
+\end{align*}
+So, \begin{align*}
+\sum_{n=0}^\infty a_n x^n &= \mathcal{A}(x) \\
+&= \frac{x}{1- b x- c x^2} \\
+&= - \frac{x}{c x^2 + b x-1} \\
+& = -\frac{x}{(x+\frac{b+\sqrt{b^2+4c}}{2c} )(x+  \frac{b-\sqrt{b^2+4c}}{2c})} \\
+&=   \frac{ (b-\sqrt{b^2+4c}) c}{\sqrt{b^2+4c}(2xc + b - \sqrt{b^2+4c})} 
+-  \frac{ (b+\sqrt{b^2+4c}) c}{\sqrt{b^2+4c}(2xc + b + \sqrt{b^2+4c})} \\
+ &\qquad\qquad\qquad\mbox{  (by partial fractions)} \\
+ &= \frac{c}{\sqrt{b^2+4c}} \sum_{n\geq 0} \left( \frac{-2c}{b-\sqrt{b^2+4c}}\right)^n x^n
+ - \frac{c}{\sqrt{b^2+4c}} \sum_{n\geq 0} \left( \frac{-2c}{b+\sqrt{b^2+4c}}\right)^n x^n \\
+ &\qquad\qquad\qquad\mbox{(by~\eqref{gs}).}
+\end{align*}
+Compare coefficients of $x^n$ in the extremes to find that
+\[ a_n =   \frac{c}{\sqrt{b^2+4c}} \Bigg(  \left(\frac{-2c}{b-\sqrt{b^2+4c}}\right)^n 
+- \left(  \frac{-2c}{b+\sqrt{b^2+4c}} \right)^n \Bigg).\]
+
+Thanks to Dongyu for pointing out an incorrect sign in the earlier version.
+
+\end{document}

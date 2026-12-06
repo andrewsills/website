@@ -1,0 +1,72 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath}
+
+\newcommand{\phibar}{\bar{\phi}}
+
+\title{A Formula for the Fibonacci Numbers}
+
+\begin{document}
+\maketitle
+Recall that the the geometric series sums as follows:
+\begin{equation} \label{gs}
+  \sum_{n=0}^\infty r^n = \frac{1}{1-r}
+\end{equation}
+when $|r|<1$.
+The \emph{golden ratio} $\phi$ is defined as 
+\[ \phi:= \frac{1+\sqrt{5}}{2} .\]
+Let us denote 
+\[ \bar{\phi} := \frac{1-\sqrt{5}}{2}. \]
+Note that \begin{equation} \label{phiphibar}
+\phi\bar{\phi} = -1.
+\end{equation}
+
+ The Fibonacci numbers may be defined recursively by
+ \begin{equation} \label{fib} F_0 = 0, \qquad F_1 = 1, \qquad F_{n+1} = F_n + F_{n-1} \mbox{ for $n\geq 1$}. 
+ \end{equation}
+
+Let us denote by $\mathcal F(x)$ the generating function for the
+Fibonacci sequence:
+\[ \mathcal{F}(x):= \sum_{n=0}^\infty F_n x^n. \]
+Multiply~\eqref{fib} by $x^n$ and sum over $n\geq 1$ to 
+obtain
+\[ \sum_{n=1}^\infty F_{n+1} x^n = \sum_{n=1}^\infty F_n x^n +
+\sum_{n=1}^\infty F_{n-1} x^n .\]
+This is equivalent to
+\[
+\frac{1}{x} \big( \mathcal{F}(x) - F_0 - F_1 x \big) = \mathcal{F}(x) + x \mathcal{F}(x).
+\]
+
+
+Thus, \begin{align*}
+&\qquad\quad\frac{\mathcal{F}(x) - x}{x}  = \mathcal{F}(x) + x \mathcal{F}(x) \\
+&\implies \mathcal{F}(x) - x = x\mathcal{F}(x) + x^2 \mathcal{F}(x) \\
+&\implies \mathcal{F}(x) - x\mathcal{F}(x) - x^2 \mathcal{F}(x)  = x \\
+&\implies (1-x-x^2)\mathcal{F}(x) = x\\
+&\implies \mathcal{F}(x) = \frac{x}{1-x-x^2}.
+\end{align*}
+So, \begin{align*}
+\sum_{n=0}^\infty F_n x^n &= \mathcal{F}(x) \\
+&= \frac{x}{1-x-x^2} \\
+&= - \frac{x}{x^2+x-1} \\
+& = -\frac{x}{(x+\phi)(x+\bar{\phi})} \\
+&= \frac{ \frac{2}{\sqrt{5}} - \phi }{x+\phi } - \frac{ \frac{2}{\sqrt{5}} + \phibar  }{x+\phibar } \mbox{  (by partial fractions)} \\
+&= \frac{ \phibar\left( \frac{2}{\sqrt{5}} - \phi \right)}
+{\phibar(x+\phi) }
+ - \frac{ \phi \left(\frac{2}{\sqrt{5}} + \phibar\right)  }{\phi(x+\phibar )} \\
+&= \frac{ \frac{2}{\sqrt{5}} \phibar + 1  }{ x\phibar - 1} 
+- \frac{ \frac{2}{\sqrt{5}} \phi - 1}{ x\phi - 1} \\
+&= \frac{ \frac{2}{\sqrt{5}}\phi - 1}{1- x\phi } 
+- \frac{ \frac{2}{\sqrt{5}} \phibar + 1  }{ 1-x\phibar } 
+\\
+& =\frac{ \frac{1}{\sqrt{5}} }{1-x\phi } - \frac{ \frac{1}{\sqrt{5}} }{ 1-x\phibar }\\
+&= \frac{1}{\sqrt{5}} \left( \frac{1}{1-\phi x} - \frac{1}{ 1 - \phibar x } \right)\\
+& = \frac{1}{\sqrt{5}} \sum_{n=0}^\infty (\phi x)^n - \sum_{n=0}^\infty (\phibar x)^n \mbox{ (by~\eqref{gs}) }\\
+&= \sum_{n=0}^\infty \frac{\phi^n - \phibar^n}{\sqrt{5}} x^n.
+\end{align*}
+Compare coefficients of $x^n$ in the extremes to find that
+\[ F_n = \frac{ \phi^n - \phibar^n }{\sqrt{5}} 
+= \frac{ \left( \frac{1+\sqrt{5}}{2} \right)^n 
+- \left( \frac{1-\sqrt{5}}{2} \right)^n }{\sqrt{5}}.\]
+
+
+\end{document}
