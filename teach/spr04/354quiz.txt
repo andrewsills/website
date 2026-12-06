@@ -1,0 +1,12 @@
+01:640:354:05 Linear Optimization
+Spring 2004
+
+Quiz and Exam  Dates 
+
+Type   Date       Time       Coverage 
+------------------------------------------------------
+Quiz  Tues Feb 2  in class   1.1, 1.2, 1.3 
+Exam  Thur Feb 19 in class   Chapters 1-2
+Exam  Tues Mar 30 in class   3.1, 3.2, 3.3, 3.5, 4.1, 4.3, dynamic programming 
+Final Tues May 11 8-11 PM    comprehensive 
+ 

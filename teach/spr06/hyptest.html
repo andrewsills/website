@@ -1,0 +1,158 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2//EN">
+<HTML>
+<HEAD>
+   <TITLE></TITLE>
+   <META NAME="Author" CONTENT="">
+   <META NAME="GENERATOR" CONTENT="User-Agent: Mozilla/3.01Gold (Macintosh; I; PPC)">
+</HEAD>
+<BODY>
+
+<CENTER><P><B><FONT SIZE=+1>Introduction to Hypothesis Testing</FONT></B></P></CENTER>
+
+<!--
+<P><I><FONT SIZE=+1>Note: Due to the limitations of HTML, this on-line
+version of the class notes from 7/28/97contains some differences from those
+distributed in class. Greek letters are represented by their names (alpha,
+mu, sigma, etc.). Sample mean is sometimes referred to as &quot;x bar,&quot;
+since it is not possible (as far as I know) to write an &quot;x&quot; with
+a bar over it in HTML, thesquare root symbol is replaced by &quot;SQRT,&quot;
+&quot;less than or equal to&quot; is represented by &quot;&lt;=,&quot;
+&quot;not equal to&quot; by &quot;&lt;&gt;&quot;, etc. Ihope that this
+minimizes any confusion.--- D.S.</FONT></I></P>
+-->
+
+<P><FONT SIZE=+1>A hypothesis test is a statistical procedure by which
+a statement about a population parameter is rejected or not rejected based
+on sample data.</FONT></P>
+
+<P><FONT SIZE=+1><b>Example</b>: A cereal box packaging plant manager
+suspects that the machine which packages 15 ounce boxes of corn flakes
+may be malfunctioning. Since it is impossible to weigh the contents of
+every box of cereal packaged by this machine, a sample of size n=10 boxes
+are selected and carefully weighed. The average of the sample is 14.90
+ounces with a standard deviation of 0.14142 ounces. The manager wants to
+decide from this data whether or not there is cause for concern.</FONT></P>
+
+<P><FONT SIZE=+1>Every hypothesis test has two hypotheses: </FONT></P>
+
+<P><FONT SIZE=+1>1. The null hypothesis (H</FONT><SUB>0</SUB><FONT SIZE=+1>),
+and <BR>
+2. The alternative hypothesis (H</FONT><SUB>1</SUB><FONT SIZE=+1>).</FONT></P>
+
+<P><FONT SIZE=+1>The <B>null hypothesis</B> is variously referred to as
+the &quot;hypothesis of no change&quot; or the &quot;status quo&quot; hypothesis
+or the &quot;conventional wisdom&quot; hypothesis. The null hypothesis
+is presumed to be correct unless there is overwhelming evidence to the
+contrary.</FONT></P>
+
+<P><FONT SIZE=+1>For example, in our criminal justice system, the defendant is presumed
+not guilty, unless there is overwhelming evidence to the contrary. Thus,
+the null hypothesis is that a defendant is not guilty.</FONT></P>
+
+<P><FONT SIZE=+1>In our cereal example, the null hypothesis is that the
+true mean weight of the cereal boxes is 15 ounces. This is denoted</FONT></P>
+
+<P><FONT SIZE=+1>H</FONT><SUB>0</SUB><FONT SIZE=+1>: &mu; = 15</FONT></P>
+
+<P><FONT SIZE=+1>The alternative hypothesis is also called the &quot;research
+hypothesis.&quot; It is the hypothesis that the researcher is trying to
+gather information in favor of. In order to reject the null hypothesis
+in favor of the alternative, overwhelming evidence must be demonstrated.</FONT></P>
+
+<P><FONT SIZE=+1>In our cereal box example, the alternative hypothesis
+is</FONT></P>
+
+<P><FONT SIZE=+1>H</FONT><SUB>1</SUB><FONT SIZE=+1>: &mu; &ne;15</FONT></P>
+
+<P><FONT SIZE=+1>So, our hypotheses are formulated as follows:</FONT></P>
+
+<P><FONT SIZE=+1>H</FONT><SUB>0</SUB><FONT SIZE=+1>: &mu; = 15 <BR>
+H</FONT><SUB>1</SUB><FONT SIZE=+1>: &mu; &ne; 15</FONT></P>
+
+<P><FONT SIZE=+1>There are two possible situations: either </FONT></P>
+
+<UL>
+<P><FONT SIZE=+1>(1) H</FONT><SUB>0 </SUB><FONT SIZE=+1>is true, or <BR>
+(2) H</FONT><SUB>0 </SUB><FONT SIZE=+1>is false. </FONT></P>
+</UL>
+
+<P><FONT SIZE=+1>We don't know which is the case, and we will <I>never
+</I>know for sure. All we can do is make our most reasonable guess and
+hope for the best.</FONT></P>
+
+<P><FONT SIZE=+1>There are two possible decisions we can make: either</FONT></P>
+
+<UL>
+<P><FONT SIZE=+1>(1) Reject H</FONT><SUB>0</SUB><FONT SIZE=+1>, or <BR>
+(2) Fail to reject H</FONT><SUB>0</SUB><FONT SIZE=+1>.</FONT></P>
+</UL>
+
+<P><FONT SIZE=+1>So, there are four possible outcomes.</FONT></P>
+
+<UL>
+<P><FONT SIZE=+1>(1) We reject H</FONT><SUB>0 </SUB><FONT SIZE=+1>when
+it is false. (That's good.) <BR>
+(2) We fail to reject H</FONT><SUB>0 </SUB><FONT SIZE=+1>when it is true.
+(That's also good.) <BR>
+(3) We reject H</FONT><SUB>0 </SUB><FONT SIZE=+1>when it is true. (That's
+bad; this is a <B>type I error</B>.) <BR>
+(4) We fail to reject H</FONT><SUB>0 </SUB><FONT SIZE=+1>when it is false.
+(That's bad; this is a <B>type II error</B>.)</FONT></P>
+</UL>
+
+<P><FONT SIZE=+1>We denote the probability of a type I error by &alpha; (yes,
+this is the same &alpha; that we saw with confidence intervals) and the probability
+of a type II error by &beta;.</FONT></P>
+
+<P><FONT SIZE=+1>Consider the type I and type II errors and their consequences
+for the cereal example, and the criminal justice example.</FONT></P>
+
+<P><FONT SIZE=+1>Now, the best estimator for &mu; is the sample mean, which
+in this case is 14.90.  Since 14.90&ne;15, we have <i>some</i> 
+evidence against the null hypothesis
+and in favor of the alternative, but is this <i>enough</i>
+evidence to reject the null hypothesis? In
+other words, 14.90 does not equal 15, but is 14.90 different enough from
+15 to consider this overwhelming evidence against the null hypothesis?</FONT></P>
+
+<P><FONT SIZE=+1>In order to decide whether or not to reject 
+H<sub>0</sub> in an objective
+fashion, we define a <B>test statistic</B>.</FONT></P>
+
+<P><FONT SIZE=+1>T.S. = ( x bar - &mu;</FONT><SUB>0</SUB><FONT SIZE=+1>)
+/ ( s / n<sup>&frac12;</sup>) </FONT></P>
+
+<P><FONT SIZE=+1>The test statistic tells us by how many standard errors
+the sample mean differs from the hypothesized value of &mu;. </FONT></P>
+
+<P><FONT SIZE=+1>We set our &alpha;, (the probability of making a type I
+error) which is also called the <B>significance level</B> of the hypothesis
+test, and compare the test statistic to the <B>critical value</B>(s) that
+correspond to the level of the test.</FONT></P>
+
+<P><FONT SIZE=+1>The hypothesis test formulated above is called a <B>two-tailed
+test</B> because the null hypothesis would be rejected for sufficiently
+large or sufficiently small values of the sample mean. The test was formulated
+this way because the manager was concerned with the consequences of having
+too much or too little cereal in the boxes, on average.</FONT></P>
+
+<P><FONT SIZE=+1>Someone else, say a consumer advocate, would have a different
+agenda. The consumer advocate would only be interested in demonstrating
+that there was too little cereal, on average, in the 15 ounces boxes. In
+this case, we would formulate a <B>one-tailed test</B>, and in particular
+a <B>left-tailed test</B>, where the null hypothesis would only be rejected
+for sufficiently small values of the sample mean.</FONT></P>
+
+<P><FONT SIZE=+1>H</FONT><SUB>0</SUB><FONT SIZE=+1>: &mu; &ge; 15 <BR>
+H</FONT><SUB>1</SUB><FONT SIZE=+1>: &mu; &lt; 15</FONT></P>
+
+<P><FONT SIZE=+1>A <B>right-tailed test</B> would look like this:</FONT></P>
+
+<P><FONT SIZE=+1>H</FONT><SUB>0</SUB><FONT SIZE=+1>: &mu; &le; 15 <BR>
+H</FONT><SUB>1</SUB><FONT SIZE=+1>: &mu; &gt;15 </FONT></P>
+<FONT SIZE=+1></FONT>
+<CENTER><P><FONT SIZE=+1>| <A HREF="index.html">Home</A> | 
+</FONT></P></CENTER>
+
+</BODY>
+</HTML>
