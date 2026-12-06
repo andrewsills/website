@@ -1,0 +1,295 @@
+print(`Working version of Sept 30, 2011`);
+
+pmngf1:=proc(m,x) local k; 1/mul(1-x^k,k=1..m) end proc:
+
+pmngf:=proc(m,x) local i,h,k;
+(-1)^m/mul( numtheory:-cyclotomic(i,x)^(floor(m/i) )     ,i=1..m)
+#(-1)^m/ mul(mul( (x-exp(2*Pi*I*h/k))^(floor(m/k)), h in RRS(k)), k=1..m)
+#(-1)^m/mul(mul((x-cos(2*Pi*h/k)-I*sin(2*Pi*h/k))^(floor(m/k)), h in RRS(k)), k=1..m)
+end proc:
+
+SymbolicDegree:=proc(term);
+## for a term of the form -x^p or x^p, returns p.
+op(-1,term/TermCoeff(term))
+end proc:
+
+TermCoeff:=proc(term);
+## for a term of the form a*x^p or x^p, returns a or 1 respectively.
+if type(term,`*`) then op(1,term) else 1 fi 
+end proc:
+
+pmngfopf:=proc(m,x);
+convert(pmngf(m,x),parfrac)
+end proc:
+
+Chkgf:=proc(m,x,h,k) ;
+evalc(
+taylor( (x-cos(2*Pi*h/k)-sin(2*Pi*h/k)*I)^(floor(m/k)) * pmngf(m,x), 
+   x=cos(2*Pi*h/k) + I*sin(2*Pi*h/k), m)
+)
+end proc:
+
+C01formula:=proc(m,r) local eq,init,adjust,j,rr,rcf;
+#rcf:=[(-1)^m/m!];
+rcf:=[];
+for rr from 1 to r do
+   eq:= -add( C[0,1,m-rr+y,m]*binomial(m,y), y=1..rr)=C[0,1,m-rr,m-1];
+   adjust:= { seq( C[0,1,m-y+1,m] = op(y,rcf) ,y=1..rr-1)  };
+   adjust:= {op(adjust), C[0,1,m-rr,m-1]=f(m-1), C[0,1,m-rr+1,m]=f(m)};
+   eq:= subs(adjust,eq);
+   init:=f(rr)=coeff(Chkgf(rr,x,0,1),x-RootOf1(0,1),rr-1);
+   rcf:=[op(rcf), rsolve({eq,init},f(m))];
+od;
+rcf
+end proc: 
+
+
+C12EvenFormula:=proc(n,R) local eq,init,adjust,j,r,rcf,y;
+#rcf:=[1/2^(2*n)/n!];
+rcf:=[];
+for j from 1 to R do
+   eq:= add(  (-1)^(r+1)
+      *expand(binomial(4*n-1,r)+binomial(2*n,r)-binomial(2*n-1,r) )
+      *C[1,2,n-j+r,2*n], r=1..j)=C[1,2,n-j,2*n-2];
+   adjust:= {seq( C[1,2,n-y+1,2*n] = op(y,rcf), y=1..j-1)};
+   adjust:= {op(adjust), C[1,2,n-j,2*n-2]=f(n-1), C[1,2,n-j+1,2*n]=f(n)};
+   eq:= subs(adjust,eq);
+   init:= f(j)=coeff(Chkgf(2*j,x,1,2),x-RootOf1(1,2),j-1);
+   rcf:=[op(rcf), rsolve({eq,init},f(n))];
+od;
+rcf
+end proc:
+
+C12OddFormula:=proc(n,R) local eq,init,adjust,j,r,rcf,y;
+#rcf:= [1/2^(2*n+1)/n!];
+rcf:=[];
+for j from 1 to R do
+   eq:= add(  (-1)^(r+1)
+      *expand(binomial(4*n+1,r)-binomial(2*n+1,r)+binomial(2*n,r) )
+      *C[1,2,n-j+r,2*n+1], r=1..j)=C[1,2,n-j,2*n-1];
+   adjust:= {seq( C[1,2,n-y+1,2*n+1] = op(y,rcf), y=1..j-1)};
+   adjust:= {op(adjust), C[1,2,n-j,2*n-1]=f(n-1), C[1,2,n-j+1,2*n+1]=f(n)};
+   eq:= subs(adjust,eq);
+   print(eq);
+   init:= f(j)=coeff(Chkgf(2*j+1,x,1,2),x-RootOf1(1,2),j-1);
+   rcf:=[op(rcf), rsolve({eq,init},f(n))];
+od;
+rcf
+end proc:
+
+SeriesExpansionCoeffs:=proc(h,k,r,n,s) local len,ex,i,x,signs,powers;
+##  
+  ex:=expand(mul( (1-x^(k*n-k+i+r)), i=1..k ));
+  ex:=simplify(ex,power,symbolic) - 1;
+  #print(ex);
+  signs:= [ seq(TermCoeff(op(i,ex) ), i=1..nops(ex)) ];
+  powers:=[ seq(SymbolicDegree(op(i,ex)), i=1..nops(ex))];
+  if k=1 then signs:=[-1]; powers:=[n] fi:
+  if k=1 then len:=1 else len:=nops(ex) fi:
+  #print(signs);
+  #print(powers);
+  add( op(i,signs)*binomial( op(i,powers),s )
+         * evalc( RootOf1(h,k)^(subs(n=0,op(i,powers))-s mod k) )   
+     ,i=1..len ) 
+end proc:
+
+RecEqn:= proc(h,k,r,n,j,C) local eq,rr;
+  eq:=  
+   add(  expand(SeriesExpansionCoeffs(h,k,r,n,rr)) *C[h,k,n-j+rr,k*n+r],
+     rr=1..j) = C[h,k,n-j,k*n-k+r];
+  if j=1 then eq:= simplify(eq) fi:
+  eq 
+end proc: 
+
+## Finds a formula for the Rademacher coefficient C[h,k,n-R](k*n+r)
+ChkFormula:=proc(h,k,r,n,R) local C; option remember:
+op(R+1, ChkFormulaList(h,k,r,n,R+1) )
+end proc:
+
+## Returns a list a formulas for C[h,k,n-j](k*n+r) for j=0..R-1
+ChkFormulaList:=proc(h,k,r,n,R) local eq,init,adjust,j,rcf,y;
+option remember:
+if gcd(h,k)>1 then RETURN(`ERROR: h and k must be relatively prime`) fi:
+if r>= k then RETURN(`ERROR: r must be in the range 0,1,2,...,k-1`) fi:
+rcf:=[ ];
+for j from 1 to R do
+  eq:= RecEqn(h,k,r,n,j,C);
+  adjust:={seq( C[h,k,n-y+1,k*n+r]=op(y,rcf),y=1..j-1)};
+  adjust:={op(adjust), C[h,k,n-j,k*n-k+r]=f(n-1), C[h,k,n-j+1,k*n+r]=f(n)};
+  eq:= subs(adjust,eq);
+  init:= f(j) = coeff(Chkgf(k*j+r,x,h,k),x-RootOf1(h,k),j-1);
+  rcf:=[op(rcf), rsolve({eq,init}, f(n)) ]
+od;
+rcf
+end proc:
+
+RootOf1:=proc(h,k); cos(2*Pi*h/k) + I*sin(2*Pi*h/k) end proc:
+
+RadCoeffs2:=proc(m,c) local opfd,x,i,h,k,l,hh,rc,bigeqlhs,bigeqrhs,system,
+  unknowns,soln;
+opfd:=pmngfopf(m,x);
+rc:={};
+for k from 1 to m do
+   for l from 1 to floor(m/k) do
+         unknowns:= {seq( c[h,k,l,m], h in RRS(k) ) };
+         bigeqlhs:= coeff(opfd,numtheory:-cyclotomic(k,x),-l);
+         bigeqlhs:= collect(expand(bigeqlhs),x);
+         bigeqrhs:= add( c[h,k,l,m] *  
+           mul( (x - RootOf1(hh,k) )^l , hh in {op(RRS(k))} minus {h}), 
+              h in RRS(k) );
+         bigeqrhs:= collect(expand(bigeqrhs),x);
+         system:= {seq( coeff(bigeqlhs,x,j)= coeff(bigeqrhs,x,j)  
+            ,j=0..numtheory:-phi(k)-1)};
+         soln:= solve(system,unknowns);
+         soln:=evalc(soln):
+         soln:=simplify(soln):
+         soln:=evalc(soln):
+         rc:= {op(rc), soln};
+   od
+od;
+{seq(op(rc[i]),i=1..nops(rc) )}
+end proc:
+
+## RRS(m) returns a reduced residue system modulo m
+RRS:=proc(k) local h, tmp; 
+tmp:=[];
+for h from 0 to k-1 do
+  if igcd(h,k)=1 then tmp:=[op(tmp), h] fi
+od;
+tmp
+end proc:
+
+PartialFractionForm:=proc(m,x,rho,C) local h,k;
+add(
+   add(
+     add(
+      C[ h, k, l] / (x-rho[h,k])^l 
+     , h in RRS(k))  
+   , l=1..floor(m/k))
+, k=1..m)
+end proc:
+
+pfeq:= proc(m,x,C) local h,hh,k,kk;
+(-1)^m=
+add(
+  add( 
+     add(
+        C[h,k,l,m] * mul(numtheory:-cyclotomic(kk,x)^(floor(m/kk)),kk=1..k-1)
+           *mul(numtheory:-cyclotomic(kk,x)^(floor(m/kk)),kk=k+1..m)
+           *mul((x-exp(2*Pi*I*hh/k))^(floor(m/k)), hh in RRS(k))
+           / (x-exp(2*Pi*I*h/k))^l 
+     ,h in RRS(k))
+  ,l=1..floor(m/k))
+,k=1..m)  
+end proc:
+
+freebies:= proc(m,C) local x,h,k,l,newsoln,solns;
+option remember;
+solns:={};
+for k from 1 to m do
+l:=floor(m/k);
+  for h in RRS(k) do 
+#   newsoln:= solve( {subs(x=exp(2*Pi*I*h/k), pfeq(m,x,C))},{C[h,k,l,m]});
+    newsoln:= {C[h,k,l,m] =
+      simplify(evalc(
+       simplify(
+        evalc( 
+         (-1)^m/coeff(subs(x=exp(2*Pi*I*h/k),rhs(pfeq(m,x,C))),C[h,k,l,m])
+         ) 
+       )))}
+    :
+#   newsoln:=simplify(evalc(newsoln));
+#   newsoln:= evalc(newsoln);
+#   newsoln:=simplify(newsoln); 
+   solns:= solns union newsoln;
+  od
+od:
+end proc:
+
+RadCoeffs1:=proc(m,C) local main,x,l,h,k,unknowns,easysubs,maineq,eqs,newsolns;
+option remember; 
+#if m<7 then 
+#  RETURN({seq(seq(seq( C[h,k,l,m] =
+#           subs(RCPC,C[h,k,l,m] ) 
+#  , l=1..floor(m/k)),h in RRS(k) ),k=1..m)});
+#fi: 
+unknowns:= {seq(seq(seq( C[h,k,l,m], l=1..floor(m/k)-1),h in RRS(k) ),k=1..m)};
+easysubs:= freebies(m,C);
+print(easysubs);
+main:= subs(easysubs, rhs(pfeq(m,x,C)));
+main:= collect(expand(main),x);
+eqs:=  {coeff(main,x,0)=(-1)^m} union
+       {seq(coeff(main,x,i)=0, i=1..m*(m+1)/2-1-add(numtheory:-phi(r),r=1..m))};
+print(eqs);
+#easysubs union simplify(solve(eqs,unknowns))
+newsolns:=solve(eqs,unknowns):
+newsolns:=evalc(newsolns):
+newsolns:=simplify(newsolns):
+easysubs union newsolns 
+end proc:
+
+BuildRCDB:=proc(beginm,finishm,filename) local i,rc,RCPC,newvals;
+rc:={};
+for i from beginm to finishm do
+  newvals:= RadCoeffs(i,C):
+  rc:= rc union newvals 
+od:
+RCPC:=rc;
+save RCPC, filename;
+end proc:
+
+RadCoeffs:=proc(m,C) local h,k,l,gf,new,ser,rc;
+rc:={};
+gf:= pmngf(m,x);
+for k from 1 to m do
+  for h in RRS(k) do
+    ser:=series(gf,x=cos(2*Pi*h/k)+I*sin(2*Pi*h/k),m);
+    ser:=evalc(ser);
+    for l from 1 to floor(m/k) do
+       new:= C[h,k,l,m]=coeff(ser, x-cos(2*Pi*h/k)-I*sin(2*Pi*h/k),-l);
+       rc:={op(rc),new}
+    od
+  od
+od;
+rc
+end proc:
+
+## Automatically generates a paper which states and proves
+## formulas for Rademacher coefficients C[h,k, n-j](k*n+r)
+## for j from 0 to R-1  
+HansTopDownAutoPaper:=proc(h,k,r,n,C,R) local t0,i,results,j;
+t0:=time();
+print(` TOP DOWN FORMULAS FOR SOME RADEMACHER COEFFICIENTS `):
+print(` by Tapuah I. Sefer, Georgia Southern University `):
+print(` Dedicated to my mentor, Professor Shalosh B. Ekhad `):
+print(` `):
+print(`Abstract: In this paper, I will prove formulas for several`):
+print(`Rademacher coefficients.`):
+print(` `):
+print(`Definition: Let`,C[h,k,l](N) ,` be the numerator of the term `):
+print(`whose denominator is, ` (x-exp(2*Pi*h*I/k))^l, `in the partial fraction`):
+print(`decomposition of`, Product( 1/(1-x^j), j=1..N)):
+results:=ChkFormulaList(h,k,r,n,R);
+print(`Definition: Let`, G[N]=(x-RootOf1(h,k))^(floor(N/k))/Product(1-x^j, j=1..N));
+print(`Thus G satsifies the following recurrence (R):`);
+print( mul(1-x^(j+r), j=1..k) * G[k*n+r] = (x-RootOf1(h,k)) * G[k*n-k+r] ):
+print(` Expand both sides of (R) as a Taylor series about x=`, RootOf1(h,k) ):
+
+for i from 1 to R do
+  print(`-------------------------------------------------------------------`):
+  print(`Theorem`, i):
+  print(C[h,k,n+1-i](k*n+r)= op(i,results)):
+  print(`Proof :`):
+  print(`Comparing coefficients of`, (x-RootOf1(h,k))^i, `on both sides of (R)` ):
+  print(`we obtain the recurrence (R1) :`):
+  print(RecEqn(h,k,r,n,i,C) ):
+  print(`Solve this recurrence (R1) with the initial condition`, 
+    C[h,k,i-i+1](k*i+r) = coeff(Chkgf(k*i+r,x,h,k),x-RootOf1(h,k),i-1)):
+  if i>1 then print(`taking into account the results of Theorems`, 
+     seq(j, j=1..i-1) ) fi:
+  print(`and the result follows.`) 
+od:
+print(`This paper was produced in`, time()-t0, `seconds of CPU time.`):
+end proc:
+
+
