@@ -1,0 +1,8 @@
+1) Have the student sign into My MathLab
+
+2) On the home page,above the courses already taken, the student will click on "enroll in another course" 
+
+3) Enter the course ID for the course.
+
+The student should NOT be prompted to type in a access code since he/she bought the access code for the textbook in a previous semester.
+

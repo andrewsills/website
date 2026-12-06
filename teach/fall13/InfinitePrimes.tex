@@ -1,0 +1,41 @@
+\documentclass[12pt]{article}
+\usepackage{amsthm,amsmath}
+
+\newtheorem*{thm}{Theorem}
+\newtheorem*{lem}{Lemma}
+\theoremstyle{definition}
+\newtheorem{df}{Definition}
+
+\begin{document}
+
+Throughout, we will let $a$, $b$, $n$, $m$, $j$, $k$, and $d$ denote integers.  
+\begin{df} The statement ``$m$ divides $n$" means that $\frac{n}{m}$ is an integer, or equivalently, that $n=mk$ for some $k$.   Other ways to express ``$m$ divides $n$" include ``$m$ is a divisor of $n$," 
+``$n$ is a multiple of $m$,"  ``$m$ is a factor of $n$"  and ``$m \vert n$."
+\end{df}
+
+\begin{df} An integer $p>1$ is called \emph{prime} if the only positive divisors of $p$ are $1$ and $p$.
+
+\end{df}
+
+\begin{lem}
+If $d$ divides both $a$ and $b$, then $d$ divides $a-b$.
+\end{lem}
+\begin{proof}
+  Suppose $d$ divides both $a$ and $b$.  Thus, $a=dj$ and $b=dk$ for some integers $j$ and $k$.
+Since $j$ and $k$ are integers, so is $j-k$.  Observe
+\[ a-b = dj - dk = d(j-k) .\]
+Thus $d$ divides $a-b$.
+\end{proof}
+
+\begin{thm}[Euclid] There are infinitely many primes.
+\end{thm}
+\begin{proof}
+Suppose that there are only finitely many primes.  This means that there are exactly $N$ primes for some positive integer $N$.  Let us denote the entire list of primes by $p_1, p_2, \dots, p_N$.
+Next, let the number $Q$ be one more than the product of all of the primes, i.e. let 
+$Q= 1 + p_1 p_2 \cdots p_N$.  Clearly, $Q$ is greater than any of the primes, and $Q>1$.  By the fundamental theorem of arithmetic, every integer greater than $1$ is either prime or a product of primes, and so $Q$ must have a prime divisor; let's call this prime divisor $p$.  Now, $p$ must be one of 
+$p_1, p_2, \dots, p_N$.  Thus $p = p_i$ for some $i \in \{ 1,2,3, \dots, N \}$.  So, we have that $p_i$ divides $Q$.  Also, it is clear that $p_i$ divides $p_1 p_2 \cdots p_N$.  By our lemma, 
+$p_i$ divides $Q - p_1p_2 \dots p_N$.    But  $Q - p_1p_2 \dots p_N=1$.  So, we are saying that $p_i$ divides $1$.  But the only positive divisor of $1$ is $1$ itself.  Thus $p_i=1$.  This contradicts the fact that $p_i$ is prime.  Thus the supposition that there are only finitely many primes is false.  Thus there are infinitely many primes.
+
+\end{proof}
+
+\end{document}
